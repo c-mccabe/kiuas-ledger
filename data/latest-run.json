@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-12-19T21:46:13.527Z",
+  "scraped_at_utc": "2026-12-20T05:46:11.277Z",
   "days_ahead": 7,
   "venues": [
     {
@@ -7,95 +7,95 @@
       "site": "Bermondsey",
       "platform": "bookee",
       "ok": true,
-      "seconds": 7.8,
+      "seconds": 5.6,
       "sessions": 19,
       "capacity": 285,
-      "booked": 46,
-      "fill": 16.1,
-      "raw_sessions": 26
+      "booked": 58,
+      "fill": 20.4,
+      "raw_sessions": 19
     },
     {
       "venue": "Sauna Social Club",
       "site": "Peckham",
       "platform": "bookee",
       "ok": true,
-      "seconds": 7.7,
-      "sessions": 60,
-      "capacity": 1256,
-      "booked": 468,
-      "fill": 37.3,
-      "raw_sessions": 79
+      "seconds": 5.6,
+      "sessions": 58,
+      "capacity": 1216,
+      "booked": 474,
+      "fill": 39,
+      "raw_sessions": 58
     },
     {
       "venue": "Community Sauna Baths",
       "site": "Hackney Wick",
       "platform": "periode",
       "ok": true,
-      "seconds": 123.9,
-      "sessions": 151,
-      "capacity": 3262,
-      "booked": 1529,
-      "fill": 46.9,
-      "raw_sessions": 151
+      "seconds": 78.7,
+      "sessions": 228,
+      "capacity": 4673,
+      "booked": 2097,
+      "fill": 44.9,
+      "raw_sessions": 228
     },
     {
       "venue": "Community Sauna Baths",
       "site": "Stratford",
       "platform": "periode",
       "ok": true,
-      "seconds": 145.7,
-      "sessions": 50,
-      "capacity": 1022,
-      "booked": 363,
-      "fill": 35.5,
-      "raw_sessions": 70
+      "seconds": 139.8,
+      "sessions": 49,
+      "capacity": 992,
+      "booked": 374,
+      "fill": 37.7,
+      "raw_sessions": 49
     },
     {
       "venue": "Community Sauna Baths",
       "site": "Walthamstow",
       "platform": "periode",
       "ok": true,
-      "seconds": 193.8,
-      "sessions": 99,
-      "capacity": 2525,
-      "booked": 1220,
-      "fill": 48.3,
-      "raw_sessions": 145
+      "seconds": 172.8,
+      "sessions": 121,
+      "capacity": 2428,
+      "booked": 1221,
+      "fill": 50.3,
+      "raw_sessions": 121
     },
     {
       "venue": "Community Sauna Baths",
       "site": "Camberwell",
       "platform": "periode",
       "ok": true,
-      "seconds": 217.5,
-      "sessions": 125,
-      "capacity": 2160,
+      "seconds": 232.2,
+      "sessions": 169,
+      "capacity": 2078,
       "booked": 1473,
-      "fill": 68.2,
-      "raw_sessions": 171
+      "fill": 70.9,
+      "raw_sessions": 169
     },
     {
       "venue": "Community Sauna Baths",
       "site": "Peckham",
       "platform": "periode",
       "ok": true,
-      "seconds": 217.4,
+      "seconds": 215.3,
       "sessions": 5,
       "capacity": 60,
-      "booked": 44,
-      "fill": 73.3,
-      "raw_sessions": 10
+      "booked": 47,
+      "fill": 78.3,
+      "raw_sessions": 5
     },
     {
       "venue": "Arc",
       "site": "Canary Wharf",
       "platform": "marianatek",
       "ok": true,
-      "seconds": 2.7,
+      "seconds": 1.9,
       "sessions": 43,
       "capacity": 1486,
-      "booked": 169,
-      "fill": 11.4,
+      "booked": 174,
+      "fill": 11.7,
       "raw_sessions": 43
     },
     {
@@ -103,11 +103,11 @@
       "site": "Battersea",
       "platform": "arketa",
       "ok": true,
-      "seconds": 0.8,
-      "sessions": 28,
-      "capacity": 668,
+      "seconds": 0.3,
+      "sessions": 35,
+      "capacity": 836,
       "booked": 2,
-      "fill": 0.3,
+      "fill": 0.2,
       "raw_sessions": 35
     },
     {
@@ -115,24 +115,24 @@
       "site": "Shoreditch",
       "platform": "momence",
       "ok": true,
-      "seconds": 0.9,
-      "sessions": 157,
-      "capacity": 942,
-      "booked": 334,
-      "fill": 35.5,
-      "raw_sessions": 157
+      "seconds": 0.7,
+      "sessions": 179,
+      "capacity": 1074,
+      "booked": 468,
+      "fill": 43.6,
+      "raw_sessions": 179
     },
     {
       "venue": "Reset Sauna",
       "site": "Islington",
       "platform": "momence-schedule",
       "ok": false,
-      "seconds": 0.2,
+      "seconds": 0.4,
       "sessions": 0,
       "capacity": 0,
       "booked": 0,
       "fill": null,
-      "error": "GET https://readonly-api.momence.com/host-plugins/host/74215/host-schedule/sessions?fromDate=2026-12-19T00%3A00%3A00%2B00%3A00&toDate=2026-12-26T00%3A00%3A00%2B00%3A00&pageSize=500&page=0&sessionTypes%5B%5D=course-class&sessionTypes%5B%5D=fitness&sessionTypes%5B%5D=retreat&sessionTypes%5B%5D=special"
+      "error": "GET https://readonly-api.momence.com/host-plugins/host/74215/host-schedule/sessions?fromDate=2026-12-20T00%3A00%3A00%2B00%3A00&toDate=2026-12-27T00%3A00%3A00%2B00%3A00&pageSize=500&page=0&sessionTypes%5B%5D=course-class&sessionTypes%5B%5D=fitness&sessionTypes%5B%5D=retreat&sessionTypes%5B%5D=special"
     },
     {
       "venue": "Waking Dreams",
@@ -144,42 +144,42 @@
       "capacity": 0,
       "booked": 0,
       "fill": null,
-      "error": "GET https://readonly-api.momence.com/host-plugins/host/31455/host-schedule/sessions?fromDate=2026-12-19T00%3A00%3A00%2B00%3A00&toDate=2026-12-26T00%3A00%3A00%2B00%3A00&pageSize=500&page=0&sessionTypes%5B%5D=course-class&sessionTypes%5B%5D=fitness&sessionTypes%5B%5D=retreat&sessionTypes%5B%5D=special"
+      "error": "GET https://readonly-api.momence.com/host-plugins/host/31455/host-schedule/sessions?fromDate=2026-12-20T00%3A00%3A00%2B00%3A00&toDate=2026-12-27T00%3A00%3A00%2B00%3A00&pageSize=500&page=0&sessionTypes%5B%5D=course-class&sessionTypes%5B%5D=fitness&sessionTypes%5B%5D=retreat&sessionTypes%5B%5D=special"
     },
     {
       "venue": "Urban Heat",
       "site": "Camberwell",
       "platform": "momence-schedule",
       "ok": false,
-      "seconds": 0.2,
+      "seconds": 0.4,
       "sessions": 0,
       "capacity": 0,
       "booked": 0,
       "fill": null,
-      "error": "GET https://readonly-api.momence.com/host-plugins/host/130322/host-schedule/sessions?fromDate=2026-12-19T00%3A00%3A00%2B00%3A00&toDate=2026-12-26T00%3A00%3A00%2B00%3A00&pageSize=500&page=0&sessionTypes%5B%5D=course-class&sessionTypes%5B%5D=fitness&sessionTypes%5B%5D=retreat&sessionTypes%5B%5D=specia"
+      "error": "GET https://readonly-api.momence.com/host-plugins/host/130322/host-schedule/sessions?fromDate=2026-12-20T00%3A00%3A00%2B00%3A00&toDate=2026-12-27T00%3A00%3A00%2B00%3A00&pageSize=500&page=0&sessionTypes%5B%5D=course-class&sessionTypes%5B%5D=fitness&sessionTypes%5B%5D=retreat&sessionTypes%5B%5D=specia"
     },
     {
       "venue": "Innervisions Alchemy",
       "site": "South Bermondsey",
       "platform": "momence-schedule",
       "ok": false,
-      "seconds": 0.2,
+      "seconds": 0.3,
       "sessions": 0,
       "capacity": 0,
       "booked": 0,
       "fill": null,
-      "error": "GET https://readonly-api.momence.com/host-plugins/host/117308/host-schedule/sessions?fromDate=2026-12-19T00%3A00%3A00%2B00%3A00&toDate=2026-12-26T00%3A00%3A00%2B00%3A00&pageSize=500&page=0&sessionTypes%5B%5D=course-class&sessionTypes%5B%5D=fitness&sessionTypes%5B%5D=retreat&sessionTypes%5B%5D=specia"
+      "error": "GET https://readonly-api.momence.com/host-plugins/host/117308/host-schedule/sessions?fromDate=2026-12-20T00%3A00%3A00%2B00%3A00&toDate=2026-12-27T00%3A00%3A00%2B00%3A00&pageSize=500&page=0&sessionTypes%5B%5D=course-class&sessionTypes%5B%5D=fitness&sessionTypes%5B%5D=retreat&sessionTypes%5B%5D=specia"
     },
     {
       "venue": "Saunos",
       "site": "Regent's Canal, Islington",
       "platform": "legitfit",
       "ok": true,
-      "seconds": 0.6,
+      "seconds": 0.8,
       "sessions": 60,
       "capacity": 479,
-      "booked": 70,
-      "fill": 14.6,
+      "booked": 80,
+      "fill": 16.7,
       "raw_sessions": 60
     },
     {
@@ -187,11 +187,11 @@
       "site": "Clapham Common",
       "platform": "legitfit",
       "ok": true,
-      "seconds": 0.6,
-      "sessions": 65,
-      "capacity": 780,
-      "booked": 78,
-      "fill": 10,
+      "seconds": 0.9,
+      "sessions": 74,
+      "capacity": 888,
+      "booked": 103,
+      "fill": 11.6,
       "raw_sessions": 74
     },
     {
@@ -199,7 +199,7 @@
       "site": "Fulham",
       "platform": "legitfit",
       "ok": true,
-      "seconds": 0.6,
+      "seconds": 0.9,
       "sessions": 0,
       "capacity": 0,
       "booked": 0,
@@ -211,7 +211,7 @@
       "site": "Putney",
       "platform": "legitfit",
       "ok": true,
-      "seconds": 0.6,
+      "seconds": 0.9,
       "sessions": 0,
       "capacity": 0,
       "booked": 0,
@@ -223,71 +223,71 @@
       "site": "Walthamstow",
       "platform": "bookasession",
       "ok": true,
-      "seconds": 1.3,
+      "seconds": 6,
       "sessions": 6,
       "capacity": 96,
-      "booked": 53,
-      "fill": 55.2,
-      "raw_sessions": 12
+      "booked": 49,
+      "fill": 51,
+      "raw_sessions": 6
     },
     {
       "venue": "Old Kent Road Sauna",
       "site": "Peckham",
       "platform": "bookasession",
       "ok": true,
-      "seconds": 1.5,
-      "sessions": 30,
-      "capacity": 480,
-      "booked": 42,
-      "fill": 8.8,
-      "raw_sessions": 39
+      "seconds": 5.9,
+      "sessions": 34,
+      "capacity": 544,
+      "booked": 47,
+      "fill": 8.6,
+      "raw_sessions": 34
     },
     {
       "venue": "Yogahome",
       "site": "Stoke Newington",
       "platform": "mindbody",
       "ok": true,
-      "seconds": 1.9,
+      "seconds": 1.8,
       "sessions": 35,
       "capacity": 175,
-      "booked": 11,
-      "fill": 6.3,
-      "raw_sessions": 43
+      "booked": 12,
+      "fill": 6.9,
+      "raw_sessions": 35
     },
     {
       "venue": "The Sanctuary &Soul",
       "site": "Shoreditch",
       "platform": "momence-schedule",
       "ok": false,
-      "seconds": 0.2,
+      "seconds": 0.4,
       "sessions": 0,
       "capacity": 0,
       "booked": 0,
       "fill": null,
-      "error": "GET https://readonly-api.momence.com/host-plugins/host/47026/host-schedule/sessions?fromDate=2026-12-19T00%3A00%3A00%2B00%3A00&toDate=2026-12-26T00%3A00%3A00%2B00%3A00&pageSize=500&page=0&sessionTypes%5B%5D=course-class&sessionTypes%5B%5D=fitness&sessionTypes%5B%5D=retreat&sessionTypes%5B%5D=special"
+      "error": "GET https://readonly-api.momence.com/host-plugins/host/47026/host-schedule/sessions?fromDate=2026-12-20T00%3A00%3A00%2B00%3A00&toDate=2026-12-27T00%3A00%3A00%2B00%3A00&pageSize=500&page=0&sessionTypes%5B%5D=course-class&sessionTypes%5B%5D=fitness&sessionTypes%5B%5D=retreat&sessionTypes%5B%5D=special"
     },
     {
       "venue": "Sweheat",
       "site": "Royal Docks",
       "platform": "acuity",
       "ok": true,
-      "seconds": 14.1,
-      "sessions": 47,
-      "capacity": 570,
-      "booked": 11,
-      "fill": 1.9,
-      "raw_sessions": 47
+      "seconds": 11,
+      "sessions": 46,
+      "capacity": 558,
+      "booked": 21,
+      "fill": 3.8,
+      "raw_sessions": 46
     },
     {
       "venue": "Revitalise Urban Spa",
       "site": "Hackney",
       "platform": "bsport",
       "ok": true,
-      "seconds": 0.7,
-      "sessions": 119,
-      "capacity": 1254,
+      "seconds": 0.8,
+      "sessions": 139,
+      "capacity": 1464,
       "booked": 22,
-      "fill": 1.8,
+      "fill": 1.5,
       "raw_sessions": 139
     },
     {
@@ -295,60 +295,60 @@
       "site": "Wandsworth",
       "platform": "lowlu",
       "ok": true,
-      "seconds": 0.7,
+      "seconds": 1,
       "sessions": 12,
       "capacity": 144,
-      "booked": 28,
-      "fill": 19.4,
-      "raw_sessions": 20
+      "booked": 36,
+      "fill": 25,
+      "raw_sessions": 12
     },
     {
       "venue": "Lowlu",
       "site": "Kentish Town",
       "platform": "lowlu",
       "ok": true,
-      "seconds": 0.8,
-      "sessions": 28,
-      "capacity": 728,
-      "booked": 294,
-      "fill": 40.4,
-      "raw_sessions": 40
+      "seconds": 1,
+      "sessions": 27,
+      "capacity": 702,
+      "booked": 306,
+      "fill": 43.6,
+      "raw_sessions": 27
     },
     {
       "venue": "Lowlu",
       "site": "Ilford",
       "platform": "lowlu",
       "ok": true,
-      "seconds": 0.8,
-      "sessions": 32,
-      "capacity": 448,
-      "booked": 12,
-      "fill": 2.7,
-      "raw_sessions": 45
+      "seconds": 1.1,
+      "sessions": 30,
+      "capacity": 420,
+      "booked": 7,
+      "fill": 1.7,
+      "raw_sessions": 30
     },
     {
       "venue": "Temz Floating Saunas",
       "site": "Teddington",
       "platform": "wunderbook",
       "ok": true,
-      "seconds": 50.6,
+      "seconds": 45,
       "sessions": 28,
       "capacity": 187,
-      "booked": 155,
-      "fill": 82.9,
-      "raw_sessions": 35
+      "booked": 156,
+      "fill": 83.4,
+      "raw_sessions": 28
     },
     {
       "venue": "Temz Floating Saunas",
       "site": "Hampton Court",
       "platform": "wunderbook",
       "ok": true,
-      "seconds": 50,
+      "seconds": 43.2,
       "sessions": 17,
       "capacity": 87,
       "booked": 77,
       "fill": 88.5,
-      "raw_sessions": 25
+      "raw_sessions": 17
     }
   ]
 }
