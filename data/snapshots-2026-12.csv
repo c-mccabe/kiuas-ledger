@@ -350684,3 +350684,1183 @@ scraped_at_utc,venue,site,platform,session_id,date,weekday,start_local,duration_
 2026-12-22T17:46:21.780Z,Yogahome,Stoke Newington,mindbody,163984,2026-12-24,Thu,09:00,60,Off Peak General Session,5,2,3,,2354,12
 2026-12-22T17:46:21.780Z,Yogahome,Stoke Newington,mindbody,164097,2026-12-24,Thu,10:15,60,Off Peak General Session,5,4,1,,2429,12
 2026-12-22T17:46:21.780Z,Yogahome,Stoke Newington,mindbody,164996,2026-12-24,Thu,11:30,60,Off-Peak Women only,5,0,5,,2504,12
+2026-12-22T19:46:20.227Z,Arc,Canary Wharf,marianatek,17961,2026-12-23,Wed,10:00,60,Relax - Pause & Unwind,42,4,38,0,854,
+2026-12-22T19:46:20.227Z,Arc,Canary Wharf,marianatek,17968,2026-12-23,Wed,11:10,70,Free Flow 70,50,4,46,0,924,
+2026-12-22T19:46:20.227Z,Arc,Canary Wharf,marianatek,17960,2026-12-23,Wed,12:30,60,Energise - Stretch & Recover,42,8,34,0,1004,
+2026-12-22T19:46:20.227Z,Arc,Canary Wharf,marianatek,17967,2026-12-23,Wed,13:45,70,Free Flow 70,25,4,21,0,1079,
+2026-12-22T19:46:20.227Z,Arc,Canary Wharf,marianatek,17966,2026-12-23,Wed,14:15,70,Free Flow 70,25,2,23,0,1109,
+2026-12-22T19:46:20.227Z,Arc,Canary Wharf,marianatek,17965,2026-12-23,Wed,15:45,70,Free Flow 70,25,1,24,0,1199,
+2026-12-22T19:46:20.227Z,Arc,Canary Wharf,marianatek,17964,2026-12-23,Wed,16:15,70,Free Flow 70,25,5,20,0,1229,
+2026-12-22T19:46:20.227Z,Arc,Canary Wharf,marianatek,17962,2026-12-23,Wed,17:45,60,Ground - Total Calm,42,24,18,0,1319,
+2026-12-22T19:46:20.227Z,Arc,Canary Wharf,marianatek,18123,2026-12-24,Thu,10:00,70,Free Flow 70,25,3,22,0,2294,
+2026-12-22T19:46:20.227Z,Arc,Canary Wharf,marianatek,17977,2026-12-24,Thu,10:30,70,Free Flow 70,25,1,24,0,2324,
+2026-12-22T19:46:20.227Z,Arc,Canary Wharf,marianatek,17980,2026-12-24,Thu,12:00,70,Comfort and Joy - A Christmas Eve Ritual,42,24,18,0,2414,
+2026-12-22T19:46:20.227Z,Arc,Canary Wharf,marianatek,17976,2026-12-24,Thu,13:30,70,Free Flow 70,50,1,49,0,2504,
+2026-12-22T19:46:20.227Z,Arc,Canary Wharf,marianatek,17975,2026-12-24,Thu,15:00,70,Silent Free Flow 70,50,6,44,0,2594,
+2026-12-22T19:46:20.227Z,Arc,Canary Wharf,marianatek,18010,2026-12-27,Sun,10:00,60,Energise - Stretch & Recover.,42,5,37,0,6614,
+2026-12-22T19:46:20.227Z,Arc,Canary Wharf,marianatek,18009,2026-12-27,Sun,11:30,60,Relax - Restorative Sound Bath.,42,8,34,0,6704,
+2026-12-22T19:46:20.227Z,Arc,Canary Wharf,marianatek,18012,2026-12-27,Sun,12:45,70,Free Flow 70,25,8,17,0,6779,
+2026-12-22T19:46:20.227Z,Arc,Canary Wharf,marianatek,18008,2026-12-27,Sun,13:15,70,Free Flow 70,25,8,17,0,6809,
+2026-12-22T19:46:20.227Z,Arc,Canary Wharf,marianatek,18028,2026-12-28,Mon,10:00,60,Energise - Stretch & Recover,42,2,40,0,8054,
+2026-12-22T19:46:20.227Z,Arc,Canary Wharf,marianatek,18034,2026-12-28,Mon,11:30,60,Relax - Restorative sound bath,42,5,37,0,8144,
+2026-12-22T19:46:20.227Z,Arc,Canary Wharf,marianatek,18033,2026-12-28,Mon,12:45,70,Free Flow 70,25,0,25,0,8219,
+2026-12-22T19:46:20.227Z,Arc,Canary Wharf,marianatek,18032,2026-12-28,Mon,13:15,70,Free Flow 70,25,1,24,0,8249,
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-22:18,2026-12-22,Tue,18:00,90,Sauna and Cold Plunge Weekday Camberwell,40,45,-5,,-106,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,AQ1T7l2egHAI9FTWbL9b:2026-12-22:18,2026-12-22,Tue,18:00,90,Members Weekday Priority Slots | Camberwell ,2,2,0,,-106,8.7
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-22:20,2026-12-22,Tue,20:00,90,Sauna and Cold Plunge Weekday Camberwell,38,39,-1,,14,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,AQ1T7l2egHAI9FTWbL9b:2026-12-22:20,2026-12-22,Tue,20:00,90,Members Weekday Priority Slots | Camberwell ,2,2,0,,14,8.7
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-23:7,2026-12-23,Wed,07:00,60,Sauna and Cold Plunge Weekday Camberwell,21,15,6,,674,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-23:7.5,2026-12-23,Wed,07:30,60,Sauna and Cold Plunge Weekday Camberwell,21,18,3,,704,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-23:8,2026-12-23,Wed,08:00,60,Sauna and Cold Plunge Weekday Camberwell,21,23,-2,,734,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-23:8.5,2026-12-23,Wed,08:30,60,Sauna and Cold Plunge Weekday Camberwell,21,22,-1,,764,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-23:9,2026-12-23,Wed,09:00,60,Sauna and Cold Plunge Weekday Camberwell,21,21,0,,794,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-23:9.5,2026-12-23,Wed,09:30,60,Sauna and Cold Plunge Weekday Camberwell,21,22,-1,,824,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-23:10,2026-12-23,Wed,10:00,60,Sauna and Cold Plunge Weekday Camberwell,21,22,-1,,854,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,om9WRoPRtKX1X11WTWLZ:2026-12-23:10,2026-12-23,Wed,10:00,120,Black Carers Sauna Circle | Camberwell,11,4,7,,854,0
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-23:10.5,2026-12-23,Wed,10:30,60,Sauna and Cold Plunge Weekday Camberwell,17,17,0,,884,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-23:11,2026-12-23,Wed,11:00,60,Sauna and Cold Plunge Weekday Camberwell,16,19,-3,,914,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-23:12,2026-12-23,Wed,12:00,90,Sauna and Cold Plunge Weekday Camberwell,40,40,0,,974,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-23:14,2026-12-23,Wed,14:00,90,Sauna and Cold Plunge Weekday Camberwell,40,42,-2,,1094,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hoeczP0SYDOnWy3qPgNG:2026-12-23:16,2026-12-23,Wed,16:00,90,Women's Over 50 Sauna | Camberwell,42,24,18,,1214,11.6
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-23:18,2026-12-23,Wed,18:00,90,Sauna and Cold Plunge Weekday Camberwell,38,39,-1,,1334,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,AQ1T7l2egHAI9FTWbL9b:2026-12-23:18,2026-12-23,Wed,18:00,90,Members Weekday Priority Slots | Camberwell ,2,1,1,,1334,8.7
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-23:20,2026-12-23,Wed,20:00,90,Sauna and Cold Plunge Weekday Camberwell,38,16,22,,1454,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,AQ1T7l2egHAI9FTWbL9b:2026-12-23:20,2026-12-23,Wed,20:00,90,Members Weekday Priority Slots | Camberwell ,2,1,1,,1454,8.7
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-24:7,2026-12-24,Thu,07:00,60,Sauna and Cold Plunge Weekday Camberwell,40,11,29,,2114,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-24:8,2026-12-24,Thu,08:00,60,Sauna and Cold Plunge Weekday Camberwell,40,40,0,,2174,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-24:9,2026-12-24,Thu,09:00,60,Sauna and Cold Plunge Weekday Camberwell,40,40,0,,2234,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,jzIOLMu1XTncBqy9T9jt:2026-12-24:10,2026-12-24,Thu,10:00,60,Women's Sauna | Camberwell,42,37,5,,2294,100
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,jzIOLMu1XTncBqy9T9jt:2026-12-24:11,2026-12-24,Thu,11:00,60,Women's Sauna | Camberwell,42,43,-1,,2354,100
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-24:12,2026-12-24,Thu,12:00,90,Sauna and Cold Plunge Weekday Camberwell,40,41,-1,,2414,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,275evrwKvC7lgbtPV6Td:2026-12-24:12,2026-12-24,Thu,12:00,90,Mothers Recharge- Mother Only | Camberwell,0,0,0,,2414,9.9
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,FCeOOzlEkhPjDjCiANcF:2026-12-24:12,2026-12-24,Thu,12:00,90,Mothers Recharge - Mother & Baby | Camberwell,0,0,0,,2414,9.9
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-24:14,2026-12-24,Thu,14:00,90,Sauna and Cold Plunge Weekday Camberwell,40,41,-1,,2534,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-24:16,2026-12-24,Thu,16:00,90,Sauna and Cold Plunge Weekday Camberwell,40,45,-5,,2654,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-24:18,2026-12-24,Thu,18:00,90,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,2774,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,AQ1T7l2egHAI9FTWbL9b:2026-12-24:18,2026-12-24,Thu,18:00,90,Members Weekday Priority Slots | Camberwell ,0,0,0,,2774,8.7
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-24:20,2026-12-24,Thu,20:00,90,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,2894,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,AQ1T7l2egHAI9FTWbL9b:2026-12-24:20,2026-12-24,Thu,20:00,90,Members Weekday Priority Slots | Camberwell ,0,0,0,,2894,8.7
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-25:7,2026-12-25,Fri,07:00,60,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,3554,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-25:7.5,2026-12-25,Fri,07:30,60,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,3584,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-25:8,2026-12-25,Fri,08:00,60,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,3614,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-25:8.5,2026-12-25,Fri,08:30,60,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,3644,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-25:9,2026-12-25,Fri,09:00,60,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,3674,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-25:9.5,2026-12-25,Fri,09:30,60,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,3704,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-25:10,2026-12-25,Fri,10:00,60,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,3734,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-25:10.5,2026-12-25,Fri,10:30,60,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,3764,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-25:11,2026-12-25,Fri,11:00,60,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,3794,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-25:12,2026-12-25,Fri,12:00,90,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,3854,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-25:14,2026-12-25,Fri,14:00,90,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,3974,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-25:16,2026-12-25,Fri,16:00,90,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,4094,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-25:18,2026-12-25,Fri,18:00,90,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,4214,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,AQ1T7l2egHAI9FTWbL9b:2026-12-25:18,2026-12-25,Fri,18:00,90,Members Weekday Priority Slots | Camberwell ,0,0,0,,4214,8.7
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-25:20,2026-12-25,Fri,20:00,90,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,4334,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,AQ1T7l2egHAI9FTWbL9b:2026-12-25:20,2026-12-25,Fri,20:00,90,Members Weekday Priority Slots | Camberwell ,0,0,0,,4334,8.7
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-26:7,2026-12-26,Sat,07:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,0,0,0,,4994,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-26:7,2026-12-26,Sat,07:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,0,0,0,,4994,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-26:7.5,2026-12-26,Sat,07:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,0,0,0,,5024,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-26:7.5,2026-12-26,Sat,07:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,0,0,0,,5024,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-26:8,2026-12-26,Sat,08:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,0,0,0,,5054,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-26:8,2026-12-26,Sat,08:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,0,0,0,,5054,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-26:8.5,2026-12-26,Sat,08:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,0,0,0,,5084,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-26:8.5,2026-12-26,Sat,08:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,0,0,0,,5084,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-26:9,2026-12-26,Sat,09:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,0,0,0,,5114,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-26:9,2026-12-26,Sat,09:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,0,0,0,,5114,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-26:9.5,2026-12-26,Sat,09:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,0,0,0,,5144,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-26:10,2026-12-26,Sat,10:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,0,0,0,,5174,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-26:10.5,2026-12-26,Sat,10:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,0,0,0,,5204,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-26:10.5,2026-12-26,Sat,10:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,0,0,0,,5204,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-26:11,2026-12-26,Sat,11:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,0,0,0,,5234,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-26:11,2026-12-26,Sat,11:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,0,0,0,,5234,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-26:11.5,2026-12-26,Sat,11:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,0,0,0,,5264,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-26:11.5,2026-12-26,Sat,11:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,0,0,0,,5264,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-26:12,2026-12-26,Sat,12:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,0,0,0,,5294,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-26:12,2026-12-26,Sat,12:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,0,0,0,,5294,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-26:12.5,2026-12-26,Sat,12:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,0,0,0,,5324,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-26:12.5,2026-12-26,Sat,12:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,0,0,0,,5324,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-26:13,2026-12-26,Sat,13:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,0,0,0,,5354,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-26:13,2026-12-26,Sat,13:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,0,0,0,,5354,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-26:13.5,2026-12-26,Sat,13:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,0,0,0,,5384,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-26:14.5,2026-12-26,Sat,14:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,0,0,0,,5444,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-26:14.5,2026-12-26,Sat,14:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,0,0,0,,5444,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-26:15,2026-12-26,Sat,15:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,0,0,0,,5474,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-26:15,2026-12-26,Sat,15:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,0,0,0,,5474,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-26:15.5,2026-12-26,Sat,15:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,0,0,0,,5504,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-26:15.5,2026-12-26,Sat,15:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,0,0,0,,5504,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-26:16,2026-12-26,Sat,16:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,0,0,0,,5534,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-26:16,2026-12-26,Sat,16:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,0,0,0,,5534,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-26:16.5,2026-12-26,Sat,16:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,0,0,0,,5564,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-26:16.5,2026-12-26,Sat,16:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,0,0,0,,5564,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-26:17,2026-12-26,Sat,17:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,0,0,0,,5594,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-26:18,2026-12-26,Sat,18:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,0,0,0,,5654,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-26:18,2026-12-26,Sat,18:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,0,0,0,,5654,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-26:18.5,2026-12-26,Sat,18:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,0,0,0,,5684,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-26:18.5,2026-12-26,Sat,18:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,0,0,0,,5684,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-26:19,2026-12-26,Sat,19:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,0,0,0,,5714,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-26:19,2026-12-26,Sat,19:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,0,0,0,,5714,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-26:19.5,2026-12-26,Sat,19:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,0,0,0,,5744,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-26:19.5,2026-12-26,Sat,19:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,0,0,0,,5744,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-26:20,2026-12-26,Sat,20:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,0,0,0,,5774,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-26:20,2026-12-26,Sat,20:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,0,0,0,,5774,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-26:20.5,2026-12-26,Sat,20:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,0,0,0,,5804,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-26:20.5,2026-12-26,Sat,20:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,0,0,0,,5804,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-26:21,2026-12-26,Sat,21:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,0,0,0,,5834,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-27:7,2026-12-27,Sun,07:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,0,38,,6434,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-27:7,2026-12-27,Sun,07:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,6434,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-27:7.5,2026-12-27,Sun,07:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,4,34,,6464,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-27:7.5,2026-12-27,Sun,07:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,6464,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-27:8,2026-12-27,Sun,08:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,4,34,,6494,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-27:8,2026-12-27,Sun,08:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,1,1,,6494,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-27:8.5,2026-12-27,Sun,08:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,6,32,,6524,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-27:8.5,2026-12-27,Sun,08:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,1,1,,6524,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-27:9,2026-12-27,Sun,09:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,11,27,,6554,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-27:9,2026-12-27,Sun,09:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,1,1,,6554,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-27:9.5,2026-12-27,Sun,09:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,11,27,,6584,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-27:9.5,2026-12-27,Sun,09:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,6584,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-27:10,2026-12-27,Sun,10:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,22,16,,6614,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-27:10,2026-12-27,Sun,10:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,1,1,,6614,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-27:10.5,2026-12-27,Sun,10:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,37,1,,6644,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-27:10.5,2026-12-27,Sun,10:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,1,1,,6644,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-27:11,2026-12-27,Sun,11:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,37,1,,6674,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-27:11,2026-12-27,Sun,11:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,6674,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-27:11.5,2026-12-27,Sun,11:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,30,8,,6704,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-27:11.5,2026-12-27,Sun,11:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,6704,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-27:12,2026-12-27,Sun,12:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,29,9,,6734,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-27:12,2026-12-27,Sun,12:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,1,1,,6734,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-27:12.5,2026-12-27,Sun,12:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,12,26,,6764,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-27:12.5,2026-12-27,Sun,12:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,1,1,,6764,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-27:13,2026-12-27,Sun,13:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,11,27,,6794,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-27:13,2026-12-27,Sun,13:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,6794,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-27:13.5,2026-12-27,Sun,13:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,6824,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-27:14.5,2026-12-27,Sun,14:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,24,14,,6884,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-27:14.5,2026-12-27,Sun,14:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,6884,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-27:15,2026-12-27,Sun,15:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,24,14,,6914,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-27:15,2026-12-27,Sun,15:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,1,1,,6914,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-27:15.5,2026-12-27,Sun,15:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,17,21,,6944,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-27:15.5,2026-12-27,Sun,15:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,1,1,,6944,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-27:16,2026-12-27,Sun,16:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,17,21,,6974,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-27:16,2026-12-27,Sun,16:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,6974,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-27:16.5,2026-12-27,Sun,16:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,13,25,,7004,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-27:16.5,2026-12-27,Sun,16:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,7004,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-27:17,2026-12-27,Sun,17:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,7034,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-27:18,2026-12-27,Sun,18:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,9,29,,7094,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-27:18,2026-12-27,Sun,18:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,7094,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-27:18.5,2026-12-27,Sun,18:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,9,29,,7124,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-27:18.5,2026-12-27,Sun,18:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,7124,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-27:19,2026-12-27,Sun,19:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,8,30,,7154,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-27:19,2026-12-27,Sun,19:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,7154,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-27:19.5,2026-12-27,Sun,19:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,3,35,,7184,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-27:19.5,2026-12-27,Sun,19:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,7184,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-27:20,2026-12-27,Sun,20:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,0,38,,7214,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-27:20,2026-12-27,Sun,20:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,7214,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-27:20.5,2026-12-27,Sun,20:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,0,38,,7244,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-27:20.5,2026-12-27,Sun,20:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,7244,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-27:21,2026-12-27,Sun,21:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,7274,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-28:7,2026-12-28,Mon,07:00,60,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,7874,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-28:7,2026-12-28,Mon,07:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,1,37,,7874,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-28:7,2026-12-28,Mon,07:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,7874,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-28:7.5,2026-12-28,Mon,07:30,60,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,7904,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-28:7.5,2026-12-28,Mon,07:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,1,37,,7904,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-28:7.5,2026-12-28,Mon,07:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,7904,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-28:8,2026-12-28,Mon,08:00,60,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,7934,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-28:8,2026-12-28,Mon,08:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,2,36,,7934,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-28:8,2026-12-28,Mon,08:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,7934,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-28:8.5,2026-12-28,Mon,08:30,60,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,7964,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-28:8.5,2026-12-28,Mon,08:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,4,34,,7964,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-28:8.5,2026-12-28,Mon,08:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,7964,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-28:9,2026-12-28,Mon,09:00,60,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,7994,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-28:9,2026-12-28,Mon,09:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,4,34,,7994,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-28:9,2026-12-28,Mon,09:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,7994,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-28:9.5,2026-12-28,Mon,09:30,60,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,8024,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-28:9.5,2026-12-28,Mon,09:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,16,22,,8024,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-28:9.5,2026-12-28,Mon,09:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,8024,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-28:10,2026-12-28,Mon,10:00,60,Sauna and Cold Plunge Weekday Camberwell,0,4,-4,,8054,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-28:10,2026-12-28,Mon,10:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,23,15,,8054,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-28:10,2026-12-28,Mon,10:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,8054,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-28:10.5,2026-12-28,Mon,10:30,60,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,8084,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-28:10.5,2026-12-28,Mon,10:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,26,12,,8084,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-28:10.5,2026-12-28,Mon,10:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,8084,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-28:11,2026-12-28,Mon,11:00,60,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,8114,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-28:11,2026-12-28,Mon,11:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,27,11,,8114,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-28:11,2026-12-28,Mon,11:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,8114,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-28:11.5,2026-12-28,Mon,11:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,27,11,,8144,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-28:11.5,2026-12-28,Mon,11:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,8144,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-28:12,2026-12-28,Mon,12:00,90,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,8174,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-28:12,2026-12-28,Mon,12:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,23,15,,8174,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,DmC9ngn4Ypzl57TeLsrI:2026-12-28:12,2026-12-28,Mon,12:00,90,Sauna For Addiction Recovery | Willow Camberwell,0,0,0,,8174,0
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-28:12,2026-12-28,Mon,12:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,8174,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-28:12.5,2026-12-28,Mon,12:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,18,20,,8204,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-28:12.5,2026-12-28,Mon,12:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,8204,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-28:13,2026-12-28,Mon,13:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,12,26,,8234,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-28:13,2026-12-28,Mon,13:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,1,1,,8234,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-28:13.5,2026-12-28,Mon,13:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,1,1,,8264,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-28:14,2026-12-28,Mon,14:00,90,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,8294,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-28:14.5,2026-12-28,Mon,14:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,14,24,,8324,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-28:14.5,2026-12-28,Mon,14:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,8324,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-28:15,2026-12-28,Mon,15:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,32,6,,8354,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-28:15,2026-12-28,Mon,15:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,8354,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-28:15.5,2026-12-28,Mon,15:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,36,2,,8384,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-28:15.5,2026-12-28,Mon,15:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,8384,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-28:16,2026-12-28,Mon,16:00,90,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,8414,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-28:16,2026-12-28,Mon,16:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,36,2,,8414,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-28:16,2026-12-28,Mon,16:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,8414,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-28:16.5,2026-12-28,Mon,16:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,35,3,,8444,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-28:16.5,2026-12-28,Mon,16:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,8444,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-28:17,2026-12-28,Mon,17:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,8474,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-28:18,2026-12-28,Mon,18:00,90,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,8534,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-28:18,2026-12-28,Mon,18:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,5,33,,8534,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,AQ1T7l2egHAI9FTWbL9b:2026-12-28:18,2026-12-28,Mon,18:00,90,Members Weekday Priority Slots | Camberwell ,0,0,0,,8534,8.7
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-28:18,2026-12-28,Mon,18:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,8534,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-28:18.5,2026-12-28,Mon,18:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,5,33,,8564,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-28:18.5,2026-12-28,Mon,18:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,8564,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-28:19,2026-12-28,Mon,19:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,3,35,,8594,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-28:19,2026-12-28,Mon,19:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,8594,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-28:19.5,2026-12-28,Mon,19:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,3,35,,8624,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-28:19.5,2026-12-28,Mon,19:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,8624,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,hE0uQQgfYwQ6nB3y44lx:2026-12-28:20,2026-12-28,Mon,20:00,90,Sauna and Cold Plunge Weekday Camberwell,0,0,0,,8654,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-28:20,2026-12-28,Mon,20:00,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,1,37,,8654,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,AQ1T7l2egHAI9FTWbL9b:2026-12-28:20,2026-12-28,Mon,20:00,90,Members Weekday Priority Slots | Camberwell ,0,0,0,,8654,8.7
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-28:20,2026-12-28,Mon,20:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,8654,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,J0BPWmpkZGVTEUylpf6i:2026-12-28:20.5,2026-12-28,Mon,20:30,60,Sauna and Cold Plunge Weekend/Holiday Camberwell,38,1,37,,8684,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-28:20.5,2026-12-28,Mon,20:30,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,8684,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Camberwell,periode,w7jJoVWImtbTWTx5Dxye:2026-12-28:21,2026-12-28,Mon,21:00,30,Members Weekend/Holiday Priority Slots | Camberwell ,2,0,2,,8714,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-22:18,2026-12-22,Tue,18:00,60,Sauna and Cold Plunge Peak Hackney Wick,52,56,-4,,-106,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-22:18,2026-12-22,Tue,18:00,30,Members Priority Slots | Hackney Wick,3,3,0,,-106,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-22:18.5,2026-12-22,Tue,18:30,60,Sauna and Cold Plunge Peak Hackney Wick,52,57,-5,,-76,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-22:18.5,2026-12-22,Tue,18:30,90,Private 7-Person Sauna | Gustava Hackney Wick,1,0,1,,-76,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-22:18.5,2026-12-22,Tue,18:30,30,Members Priority Slots | Hackney Wick,3,3,0,,-76,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-22:19,2026-12-22,Tue,19:00,60,Sauna and Cold Plunge Peak Hackney Wick,52,57,-5,,-46,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-22:19,2026-12-22,Tue,19:00,30,Members Priority Slots | Hackney Wick,3,4,-1,,-46,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-22:19.5,2026-12-22,Tue,19:30,60,Sauna and Cold Plunge Peak Hackney Wick,52,41,11,,-16,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-22:19.5,2026-12-22,Tue,19:30,30,Members Priority Slots | Hackney Wick,3,3,0,,-16,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-22:20,2026-12-22,Tue,20:00,60,Sauna and Cold Plunge Peak Hackney Wick,52,36,16,,14,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-22:20,2026-12-22,Tue,20:00,30,Members Priority Slots | Hackney Wick,3,3,0,,14,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-22:20.5,2026-12-22,Tue,20:30,60,Sauna and Cold Plunge Peak Hackney Wick,52,14,38,,44,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-22:20.5,2026-12-22,Tue,20:30,30,Members Priority Slots | Hackney Wick,3,2,1,,44,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-22:21,2026-12-22,Tue,21:00,30,Members Priority Slots | Hackney Wick,3,2,1,,74,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,iK3oKATa54QSMb6HqW4N:2026-12-23:7,2026-12-23,Wed,07:00,60,Sauna and Cold Plunge Off-peak Hackney Wick,20,6,14,,674,9.9
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,iK3oKATa54QSMb6HqW4N:2026-12-23:7.5,2026-12-23,Wed,07:30,60,Sauna and Cold Plunge Off-peak Hackney Wick,20,6,14,,704,9.9
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,iK3oKATa54QSMb6HqW4N:2026-12-23:8,2026-12-23,Wed,08:00,60,Sauna and Cold Plunge Off-peak Hackney Wick,41,19,22,,734,9.9
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,GbH0kPJC97eiOmu03yXb:2026-12-23:8,2026-12-23,Wed,08:00,60,Women's Sauna | Hackney Wick,16,0,16,,734,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,iK3oKATa54QSMb6HqW4N:2026-12-23:8.5,2026-12-23,Wed,08:30,60,Sauna and Cold Plunge Off-peak Hackney Wick,41,22,19,,764,9.9
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,iK3oKATa54QSMb6HqW4N:2026-12-23:9,2026-12-23,Wed,09:00,60,Sauna and Cold Plunge Off-peak Hackney Wick,41,22,19,,794,9.9
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,GbH0kPJC97eiOmu03yXb:2026-12-23:9,2026-12-23,Wed,09:00,60,Women's Sauna | Hackney Wick,16,1,15,,794,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,iK3oKATa54QSMb6HqW4N:2026-12-23:9.5,2026-12-23,Wed,09:30,60,Sauna and Cold Plunge Off-peak Hackney Wick,41,21,20,,824,9.9
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,iK3oKATa54QSMb6HqW4N:2026-12-23:10,2026-12-23,Wed,10:00,60,Sauna and Cold Plunge Off-peak Hackney Wick,41,22,19,,854,9.9
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,GbH0kPJC97eiOmu03yXb:2026-12-23:10,2026-12-23,Wed,10:00,60,Women's Sauna | Hackney Wick,16,3,13,,854,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-23:10,2026-12-23,Wed,10:00,90,Private 7-Person Sauna | Gustava Hackney Wick,1,1,0,,854,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,iK3oKATa54QSMb6HqW4N:2026-12-23:10.5,2026-12-23,Wed,10:30,60,Sauna and Cold Plunge Off-peak Hackney Wick,41,42,-1,,884,9.9
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,iK3oKATa54QSMb6HqW4N:2026-12-23:11,2026-12-23,Wed,11:00,60,Sauna and Cold Plunge Off-peak Hackney Wick,41,42,-1,,914,9.9
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,iK3oKATa54QSMb6HqW4N:2026-12-23:11.5,2026-12-23,Wed,11:30,60,Sauna and Cold Plunge Off-peak Hackney Wick,41,41,0,,944,9.9
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,iK3oKATa54QSMb6HqW4N:2026-12-23:12,2026-12-23,Wed,12:00,60,Sauna and Cold Plunge Off-peak Hackney Wick,41,38,3,,974,9.9
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-23:12,2026-12-23,Wed,12:00,90,Private 7-Person Sauna | Gustava Hackney Wick,1,0,1,,974,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,iK3oKATa54QSMb6HqW4N:2026-12-23:12.5,2026-12-23,Wed,12:30,60,Sauna and Cold Plunge Off-peak Hackney Wick,41,26,15,,1004,9.9
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,iK3oKATa54QSMb6HqW4N:2026-12-23:13,2026-12-23,Wed,13:00,60,Sauna and Cold Plunge Off-peak Hackney Wick,41,18,23,,1034,9.9
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,GbH0kPJC97eiOmu03yXb:2026-12-23:13,2026-12-23,Wed,13:00,60,Women's Sauna | Hackney Wick,16,5,11,,1034,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,iK3oKATa54QSMb6HqW4N:2026-12-23:14.5,2026-12-23,Wed,14:30,60,Sauna and Cold Plunge Off-peak Hackney Wick,45,28,17,,1124,9.9
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-23:14.5,2026-12-23,Wed,14:30,90,Private 7-Person Sauna | Gustava Hackney Wick,1,1,0,,1124,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,iK3oKATa54QSMb6HqW4N:2026-12-23:15,2026-12-23,Wed,15:00,60,Sauna and Cold Plunge Off-peak Hackney Wick,45,28,17,,1154,9.9
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,iK3oKATa54QSMb6HqW4N:2026-12-23:15.5,2026-12-23,Wed,15:30,60,Sauna and Cold Plunge Off-peak Hackney Wick,45,27,18,,1184,9.9
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,iK3oKATa54QSMb6HqW4N:2026-12-23:16,2026-12-23,Wed,16:00,60,Sauna and Cold Plunge Off-peak Hackney Wick,45,24,21,,1214,9.9
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,GbH0kPJC97eiOmu03yXb:2026-12-23:16,2026-12-23,Wed,16:00,90,Women's Sauna | Hackney Wick,16,1,15,,1214,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,iK3oKATa54QSMb6HqW4N:2026-12-23:16.5,2026-12-23,Wed,16:30,60,Sauna and Cold Plunge Off-peak Hackney Wick,45,24,21,,1244,9.9
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-23:16.5,2026-12-23,Wed,16:30,90,Private 7-Person Sauna | Gustava Hackney Wick,1,0,1,,1244,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-23:18,2026-12-23,Wed,18:00,60,Sauna and Cold Plunge Peak Hackney Wick,42,12,30,,1334,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,GbH0kPJC97eiOmu03yXb:2026-12-23:18,2026-12-23,Wed,18:00,90,Women's Sauna | Hackney Wick,10,1,9,,1334,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-23:18,2026-12-23,Wed,18:00,30,Members Priority Slots | Hackney Wick,3,0,3,,1334,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-23:18.5,2026-12-23,Wed,18:30,60,Sauna and Cold Plunge Peak Hackney Wick,42,17,25,,1364,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-23:18.5,2026-12-23,Wed,18:30,30,Members Priority Slots | Hackney Wick,3,0,3,,1364,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-23:19,2026-12-23,Wed,19:00,60,Sauna and Cold Plunge Peak Hackney Wick,42,17,25,,1394,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-23:19,2026-12-23,Wed,19:00,30,Members Priority Slots | Hackney Wick,3,0,3,,1394,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-23:19.5,2026-12-23,Wed,19:30,60,Sauna and Cold Plunge Peak Hackney Wick,42,18,24,,1424,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-23:19.5,2026-12-23,Wed,19:30,30,Members Priority Slots | Hackney Wick,3,0,3,,1424,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-23:20,2026-12-23,Wed,20:00,60,Sauna and Cold Plunge Peak Hackney Wick,42,18,24,,1454,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,GbH0kPJC97eiOmu03yXb:2026-12-23:20,2026-12-23,Wed,20:00,90,Women's Sauna | Hackney Wick,16,0,16,,1454,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-23:20,2026-12-23,Wed,20:00,30,Members Priority Slots | Hackney Wick,3,0,3,,1454,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-23:20.5,2026-12-23,Wed,20:30,60,Sauna and Cold Plunge Peak Hackney Wick,42,8,34,,1484,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-23:20.5,2026-12-23,Wed,20:30,30,Members Priority Slots | Hackney Wick,3,0,3,,1484,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-23:21,2026-12-23,Wed,21:00,30,Members Priority Slots | Hackney Wick,3,0,3,,1514,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-24:10,2026-12-24,Thu,10:00,90,Private 7-Person Sauna | Gustava Hackney Wick,1,0,1,,2294,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-24:12,2026-12-24,Thu,12:00,90,Private 7-Person Sauna | Gustava Hackney Wick,1,0,1,,2414,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-24:14.5,2026-12-24,Thu,14:30,90,Private 7-Person Sauna | Gustava Hackney Wick,1,0,1,,2564,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-24:16.5,2026-12-24,Thu,16:30,90,Private 7-Person Sauna | Gustava Hackney Wick,0,0,0,,2684,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-24:18,2026-12-24,Thu,18:00,90,Private 7-Person Sauna | Gustava Hackney Wick,0,0,0,,2774,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-24:18,2026-12-24,Thu,18:00,30,Members Priority Slots | Hackney Wick,0,0,0,,2774,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-24:18.5,2026-12-24,Thu,18:30,90,Private 7-Person Sauna | Gustava Hackney Wick,0,0,0,,2804,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-24:18.5,2026-12-24,Thu,18:30,30,Members Priority Slots | Hackney Wick,0,0,0,,2804,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-24:19,2026-12-24,Thu,19:00,30,Members Priority Slots | Hackney Wick,0,0,0,,2834,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-24:19.5,2026-12-24,Thu,19:30,30,Members Priority Slots | Hackney Wick,0,0,0,,2864,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-24:20,2026-12-24,Thu,20:00,90,Private 7-Person Sauna | Gustava Hackney Wick,0,0,0,,2894,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-24:20,2026-12-24,Thu,20:00,30,Members Priority Slots | Hackney Wick,0,0,0,,2894,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-24:20.5,2026-12-24,Thu,20:30,30,Members Priority Slots | Hackney Wick,0,0,0,,2924,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-24:21,2026-12-24,Thu,21:00,30,Members Priority Slots | Hackney Wick,0,0,0,,2954,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-25:12,2026-12-25,Fri,12:00,90,Private 7-Person Sauna | Gustava Hackney Wick,0,0,0,,3854,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-25:14,2026-12-25,Fri,14:00,90,Private 7-Person Sauna | Gustava Hackney Wick,0,0,0,,3974,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-25:14.5,2026-12-25,Fri,14:30,90,Private 7-Person Sauna | Gustava Hackney Wick,0,0,0,,4004,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-25:16,2026-12-25,Fri,16:00,90,Private 7-Person Sauna | Gustava Hackney Wick,0,0,0,,4094,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-25:16.5,2026-12-25,Fri,16:30,90,Private 7-Person Sauna | Gustava Hackney Wick,0,0,0,,4124,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-25:18,2026-12-25,Fri,18:00,90,Private 7-Person Sauna | Gustava Hackney Wick,0,0,0,,4214,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-25:18.5,2026-12-25,Fri,18:30,90,Private 7-Person Sauna | Gustava Hackney Wick,0,0,0,,4244,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-25:20,2026-12-25,Fri,20:00,90,Private 7-Person Sauna | Gustava Hackney Wick,0,0,0,,4334,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-26:8,2026-12-26,Sat,08:00,30,Members Priority Slots | Hackney Wick,0,0,0,,5054,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-26:8.5,2026-12-26,Sat,08:30,30,Members Priority Slots | Hackney Wick,0,0,0,,5084,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-26:9,2026-12-26,Sat,09:00,30,Members Priority Slots | Hackney Wick,0,0,0,,5114,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-26:9.5,2026-12-26,Sat,09:30,30,Members Priority Slots | Hackney Wick,0,0,0,,5144,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-26:10,2026-12-26,Sat,10:00,90,Private 7-Person Sauna | Gustava Hackney Wick,0,0,0,,5174,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-26:10,2026-12-26,Sat,10:00,30,Members Priority Slots | Hackney Wick,0,0,0,,5174,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-26:10.5,2026-12-26,Sat,10:30,30,Members Priority Slots | Hackney Wick,0,0,0,,5204,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-26:11,2026-12-26,Sat,11:00,30,Members Priority Slots | Hackney Wick,0,0,0,,5234,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-26:11.5,2026-12-26,Sat,11:30,30,Members Priority Slots | Hackney Wick,0,0,0,,5264,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-26:12,2026-12-26,Sat,12:00,90,Private 7-Person Sauna | Gustava Hackney Wick,0,0,0,,5294,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-26:12,2026-12-26,Sat,12:00,30,Members Priority Slots | Hackney Wick,0,0,0,,5294,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-26:12.5,2026-12-26,Sat,12:30,30,Members Priority Slots | Hackney Wick,0,0,0,,5324,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-26:13,2026-12-26,Sat,13:00,30,Members Priority Slots | Hackney Wick,0,0,0,,5354,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-26:13.5,2026-12-26,Sat,13:30,30,Members Priority Slots | Hackney Wick,0,0,0,,5384,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-26:14,2026-12-26,Sat,14:00,90,Private 7-Person Sauna | Gustava Hackney Wick,0,0,0,,5414,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-26:14.5,2026-12-26,Sat,14:30,90,Private 7-Person Sauna | Gustava Hackney Wick,0,0,0,,5444,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-26:14.5,2026-12-26,Sat,14:30,30,Members Priority Slots | Hackney Wick,0,0,0,,5444,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-26:15,2026-12-26,Sat,15:00,30,Members Priority Slots | Hackney Wick,0,0,0,,5474,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-26:15.5,2026-12-26,Sat,15:30,30,Members Priority Slots | Hackney Wick,0,0,0,,5504,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-26:16,2026-12-26,Sat,16:00,90,Private 7-Person Sauna | Gustava Hackney Wick,0,0,0,,5534,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-26:16,2026-12-26,Sat,16:00,30,Members Priority Slots | Hackney Wick,0,0,0,,5534,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-26:16.5,2026-12-26,Sat,16:30,90,Private 7-Person Sauna | Gustava Hackney Wick,0,0,0,,5564,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-26:16.5,2026-12-26,Sat,16:30,30,Members Priority Slots | Hackney Wick,0,0,0,,5564,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-26:17,2026-12-26,Sat,17:00,30,Members Priority Slots | Hackney Wick,0,0,0,,5594,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-26:18,2026-12-26,Sat,18:00,90,Private 7-Person Sauna | Gustava Hackney Wick,0,0,0,,5654,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-26:18,2026-12-26,Sat,18:00,30,Members Priority Slots | Hackney Wick,0,0,0,,5654,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-26:18.5,2026-12-26,Sat,18:30,90,Private 7-Person Sauna | Gustava Hackney Wick,0,0,0,,5684,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-26:18.5,2026-12-26,Sat,18:30,30,Members Priority Slots | Hackney Wick,0,0,0,,5684,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-26:19,2026-12-26,Sat,19:00,30,Members Priority Slots | Hackney Wick,0,0,0,,5714,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-26:19.5,2026-12-26,Sat,19:30,30,Members Priority Slots | Hackney Wick,0,0,0,,5744,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-26:20,2026-12-26,Sat,20:00,90,Private 7-Person Sauna | Gustava Hackney Wick,0,0,0,,5774,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-26:20,2026-12-26,Sat,20:00,30,Members Priority Slots | Hackney Wick,0,0,0,,5774,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-26:20.5,2026-12-26,Sat,20:30,30,Members Priority Slots | Hackney Wick,0,0,0,,5804,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-26:21,2026-12-26,Sat,21:00,30,Members Priority Slots | Hackney Wick,0,0,0,,5834,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-27:8,2026-12-27,Sun,08:00,60,Sauna and Cold Plunge Peak Hackney Wick,52,0,52,,6494,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-27:8,2026-12-27,Sun,08:00,30,Members Priority Slots | Hackney Wick,3,0,3,,6494,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-27:8.5,2026-12-27,Sun,08:30,60,Sauna and Cold Plunge Peak Hackney Wick,52,2,50,,6524,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-27:8.5,2026-12-27,Sun,08:30,30,Members Priority Slots | Hackney Wick,3,0,3,,6524,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-27:9,2026-12-27,Sun,09:00,60,Sauna and Cold Plunge Peak Hackney Wick,52,3,49,,6554,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-27:9,2026-12-27,Sun,09:00,30,Members Priority Slots | Hackney Wick,3,0,3,,6554,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-27:9.5,2026-12-27,Sun,09:30,60,Sauna and Cold Plunge Peak Hackney Wick,52,3,49,,6584,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-27:9.5,2026-12-27,Sun,09:30,30,Members Priority Slots | Hackney Wick,3,0,3,,6584,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-27:10,2026-12-27,Sun,10:00,60,Sauna and Cold Plunge Peak Hackney Wick,52,5,47,,6614,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-27:10,2026-12-27,Sun,10:00,90,Private 7-Person Sauna | Gustava Hackney Wick,1,0,1,,6614,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-27:10,2026-12-27,Sun,10:00,30,Members Priority Slots | Hackney Wick,3,0,3,,6614,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-27:10.5,2026-12-27,Sun,10:30,60,Sauna and Cold Plunge Peak Hackney Wick,52,9,43,,6644,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-27:10.5,2026-12-27,Sun,10:30,30,Members Priority Slots | Hackney Wick,3,0,3,,6644,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-27:11,2026-12-27,Sun,11:00,60,Sauna and Cold Plunge Peak Hackney Wick,52,11,41,,6674,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-27:11,2026-12-27,Sun,11:00,30,Members Priority Slots | Hackney Wick,3,0,3,,6674,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-27:11.5,2026-12-27,Sun,11:30,60,Sauna and Cold Plunge Peak Hackney Wick,52,11,41,,6704,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-27:11.5,2026-12-27,Sun,11:30,30,Members Priority Slots | Hackney Wick,3,0,3,,6704,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-27:12,2026-12-27,Sun,12:00,60,Sauna and Cold Plunge Peak Hackney Wick,52,10,42,,6734,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-27:12,2026-12-27,Sun,12:00,90,Private 7-Person Sauna | Gustava Hackney Wick,1,0,1,,6734,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-27:12,2026-12-27,Sun,12:00,30,Members Priority Slots | Hackney Wick,3,0,3,,6734,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-27:12.5,2026-12-27,Sun,12:30,60,Sauna and Cold Plunge Peak Hackney Wick,52,10,42,,6764,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-27:12.5,2026-12-27,Sun,12:30,30,Members Priority Slots | Hackney Wick,3,0,3,,6764,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-27:13,2026-12-27,Sun,13:00,60,Sauna and Cold Plunge Peak Hackney Wick,52,6,46,,6794,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-27:13,2026-12-27,Sun,13:00,30,Members Priority Slots | Hackney Wick,3,0,3,,6794,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-27:13.5,2026-12-27,Sun,13:30,30,Members Priority Slots | Hackney Wick,3,0,3,,6824,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-27:14,2026-12-27,Sun,14:00,90,Private 7-Person Sauna | Gustava Hackney Wick,1,1,0,,6854,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-27:14.5,2026-12-27,Sun,14:30,60,Sauna and Cold Plunge Peak Hackney Wick,52,9,43,,6884,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-27:14.5,2026-12-27,Sun,14:30,30,Members Priority Slots | Hackney Wick,3,0,3,,6884,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-27:15,2026-12-27,Sun,15:00,60,Sauna and Cold Plunge Peak Hackney Wick,52,9,43,,6914,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-27:15,2026-12-27,Sun,15:00,30,Members Priority Slots | Hackney Wick,3,1,2,,6914,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-27:15.5,2026-12-27,Sun,15:30,60,Sauna and Cold Plunge Peak Hackney Wick,52,9,43,,6944,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-27:15.5,2026-12-27,Sun,15:30,30,Members Priority Slots | Hackney Wick,3,1,2,,6944,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-27:16,2026-12-27,Sun,16:00,60,Sauna and Cold Plunge Peak Hackney Wick,52,10,42,,6974,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-27:16,2026-12-27,Sun,16:00,30,Members Priority Slots | Hackney Wick,3,1,2,,6974,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-27:16.5,2026-12-27,Sun,16:30,60,Sauna and Cold Plunge Peak Hackney Wick,52,10,42,,7004,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-27:16.5,2026-12-27,Sun,16:30,90,Private 7-Person Sauna | Gustava Hackney Wick,1,0,1,,7004,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-27:16.5,2026-12-27,Sun,16:30,30,Members Priority Slots | Hackney Wick,3,1,2,,7004,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-27:17,2026-12-27,Sun,17:00,30,Members Priority Slots | Hackney Wick,3,0,3,,7034,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-27:18,2026-12-27,Sun,18:00,60,Sauna and Cold Plunge Peak Hackney Wick,42,4,38,,7094,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,cj96v0lQJKaHiuVHUev3:2026-12-27:18,2026-12-27,Sun,18:00,90,FLINTA Sauna | Hackney Wick,16,2,14,,7094,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-27:18,2026-12-27,Sun,18:00,30,Members Priority Slots | Hackney Wick,3,0,3,,7094,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-27:18.5,2026-12-27,Sun,18:30,60,Sauna and Cold Plunge Peak Hackney Wick,42,4,38,,7124,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-27:18.5,2026-12-27,Sun,18:30,90,Private 7-Person Sauna | Gustava Hackney Wick,1,1,0,,7124,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-27:18.5,2026-12-27,Sun,18:30,30,Members Priority Slots | Hackney Wick,3,0,3,,7124,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-27:19,2026-12-27,Sun,19:00,60,Sauna and Cold Plunge Peak Hackney Wick,42,4,38,,7154,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-27:19,2026-12-27,Sun,19:00,30,Members Priority Slots | Hackney Wick,3,0,3,,7154,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-27:19.5,2026-12-27,Sun,19:30,60,Sauna and Cold Plunge Peak Hackney Wick,52,4,48,,7184,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-27:19.5,2026-12-27,Sun,19:30,30,Members Priority Slots | Hackney Wick,3,0,3,,7184,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-27:20,2026-12-27,Sun,20:00,60,Sauna and Cold Plunge Peak Hackney Wick,52,0,52,,7214,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-27:20,2026-12-27,Sun,20:00,30,Members Priority Slots | Hackney Wick,3,0,3,,7214,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-27:20.5,2026-12-27,Sun,20:30,60,Sauna and Cold Plunge Peak Hackney Wick,52,0,52,,7244,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-27:20.5,2026-12-27,Sun,20:30,30,Members Priority Slots | Hackney Wick,3,0,3,,7244,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-27:21,2026-12-27,Sun,21:00,30,Members Priority Slots | Hackney Wick,3,0,3,,7274,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-28:18,2026-12-28,Mon,18:00,60,Sauna and Cold Plunge Peak Hackney Wick,52,14,38,,8534,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,s0VaT023BWV1n6jtMKGL:2026-12-28:18,2026-12-28,Mon,18:00,90,Private 7-Person Sauna | Gustava Hackney Wick,0,0,0,,8534,130
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-28:18,2026-12-28,Mon,18:00,30,Members Priority Slots | Hackney Wick,3,0,3,,8534,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-28:18.5,2026-12-28,Mon,18:30,60,Sauna and Cold Plunge Peak Hackney Wick,52,14,38,,8564,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-28:18.5,2026-12-28,Mon,18:30,30,Members Priority Slots | Hackney Wick,3,0,3,,8564,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-28:19,2026-12-28,Mon,19:00,60,Sauna and Cold Plunge Peak Hackney Wick,52,12,40,,8594,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-28:19,2026-12-28,Mon,19:00,30,Members Priority Slots | Hackney Wick,3,0,3,,8594,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-28:19.5,2026-12-28,Mon,19:30,60,Sauna and Cold Plunge Peak Hackney Wick,52,0,52,,8624,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-28:19.5,2026-12-28,Mon,19:30,30,Members Priority Slots | Hackney Wick,3,0,3,,8624,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-28:20,2026-12-28,Mon,20:00,60,Sauna and Cold Plunge Peak Hackney Wick,52,0,52,,8654,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-28:20,2026-12-28,Mon,20:00,30,Members Priority Slots | Hackney Wick,3,1,2,,8654,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,Oi13DTco0HA9fpQnrBQN:2026-12-28:20.5,2026-12-28,Mon,20:30,60,Sauna and Cold Plunge Peak Hackney Wick,52,0,52,,8684,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-28:20.5,2026-12-28,Mon,20:30,30,Members Priority Slots | Hackney Wick,3,1,2,,8684,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Hackney Wick,periode,D2J9GbbTG4ocadqzcAdK:2026-12-28:21,2026-12-28,Mon,21:00,30,Members Priority Slots | Hackney Wick,3,1,2,,8714,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Peckham,periode,QXxOLPJkNVoiDhJZ0dGd:2026-12-27:9,2026-12-27,Sun,09:00,75,Sauna Peckham,12,3,9,,6554,8
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Peckham,periode,QXxOLPJkNVoiDhJZ0dGd:2026-12-27:10.5,2026-12-27,Sun,10:30,75,Sauna Peckham,12,11,1,,6644,8
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Peckham,periode,QXxOLPJkNVoiDhJZ0dGd:2026-12-27:12,2026-12-27,Sun,12:00,75,Sauna Peckham,12,4,8,,6734,8
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Peckham,periode,QXxOLPJkNVoiDhJZ0dGd:2026-12-27:13.5,2026-12-27,Sun,13:30,75,Sauna Peckham,12,1,11,,6824,8
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Peckham,periode,QXxOLPJkNVoiDhJZ0dGd:2026-12-27:15,2026-12-27,Sun,15:00,75,Sauna Peckham,12,1,11,,6914,8
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,mir3XkLVxs4EYRsV194r:2026-12-22:18,2026-12-22,Tue,18:00,90,Sauna and Cold Plunge Weekday Stratford,24,27,-3,,-106,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,mir3XkLVxs4EYRsV194r:2026-12-22:20,2026-12-22,Tue,20:00,90,Sauna and Cold Plunge Weekday Stratford,24,21,3,,14,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,mir3XkLVxs4EYRsV194r:2026-12-23:7,2026-12-23,Wed,07:00,60,Sauna and Cold Plunge Weekday Stratford,22,8,14,,674,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,mir3XkLVxs4EYRsV194r:2026-12-23:8,2026-12-23,Wed,08:00,60,Sauna and Cold Plunge Weekday Stratford,22,15,7,,734,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,QAqhrzSVMSeKmQTPyRhD:2026-12-23:9,2026-12-23,Wed,09:00,60,Women's Sauna | Stratford,22,7,15,,794,9.9
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,QAqhrzSVMSeKmQTPyRhD:2026-12-23:10,2026-12-23,Wed,10:00,60,Women's Sauna | Stratford,22,18,4,,854,9.9
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,QAqhrzSVMSeKmQTPyRhD:2026-12-23:11,2026-12-23,Wed,11:00,90,Women's Sauna | Stratford,12,10,2,,914,9.9
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,QAqhrzSVMSeKmQTPyRhD:2026-12-23:12.5,2026-12-23,Wed,12:30,60,Women's Sauna | Stratford,12,1,11,,1004,9.9
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,QAqhrzSVMSeKmQTPyRhD:2026-12-23:13.5,2026-12-23,Wed,13:30,60,Women's Sauna | Stratford,12,5,7,,1064,9.9
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,mir3XkLVxs4EYRsV194r:2026-12-23:15,2026-12-23,Wed,15:00,90,Sauna and Cold Plunge Weekday Stratford,24,25,-1,,1154,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,mir3XkLVxs4EYRsV194r:2026-12-23:17,2026-12-23,Wed,17:00,90,Sauna and Cold Plunge Weekday Stratford,24,15,9,,1274,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,mir3XkLVxs4EYRsV194r:2026-12-23:19,2026-12-23,Wed,19:00,90,Sauna and Cold Plunge Weekday Stratford,24,9,15,,1394,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,tdcrHbKCsEHWmKIULw58:2026-12-23:20.5,2026-12-23,Wed,20:30,60,FLINTA Sauna | Stratford,20,0,20,,1484,11.6
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,ED0Ft441uL4dGbNe6kgQ:2026-12-25:11,2026-12-25,Fri,11:00,90,Sauna for Addiction Recovery | Stratford,0,0,0,,3794,0
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,ED0Ft441uL4dGbNe6kgQ:2026-12-26:12,2026-12-26,Sat,12:00,120,Sauna for Addiction Recovery | Stratford,18,15,3,,5294,0
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-27:8,2026-12-27,Sun,08:00,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,1,23,,6494,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-27:8.5,2026-12-27,Sun,08:30,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,1,23,,6524,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-27:9,2026-12-27,Sun,09:00,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,0,24,,6554,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-27:9.5,2026-12-27,Sun,09:30,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,2,22,,6584,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-27:10,2026-12-27,Sun,10:00,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,4,20,,6614,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-27:10.5,2026-12-27,Sun,10:30,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,4,20,,6644,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-27:11,2026-12-27,Sun,11:00,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,4,20,,6674,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-27:11.5,2026-12-27,Sun,11:30,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,0,24,,6704,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-27:12,2026-12-27,Sun,12:00,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,0,24,,6734,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-27:12.5,2026-12-27,Sun,12:30,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,0,24,,6764,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-27:13,2026-12-27,Sun,13:00,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,0,24,,6794,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-27:14.5,2026-12-27,Sun,14:30,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,0,24,,6884,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-27:15,2026-12-27,Sun,15:00,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,0,24,,6914,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-27:15.5,2026-12-27,Sun,15:30,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,2,22,,6944,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-27:16,2026-12-27,Sun,16:00,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,2,22,,6974,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-27:16.5,2026-12-27,Sun,16:30,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,2,22,,7004,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-27:18,2026-12-27,Sun,18:00,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,2,22,,7094,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-27:18.5,2026-12-27,Sun,18:30,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,2,22,,7124,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-27:19,2026-12-27,Sun,19:00,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,2,22,,7154,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-27:19.5,2026-12-27,Sun,19:30,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,0,24,,7184,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-27:20,2026-12-27,Sun,20:00,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,0,24,,7214,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-27:20.5,2026-12-27,Sun,20:30,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,0,24,,7244,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,mir3XkLVxs4EYRsV194r:2026-12-28:7,2026-12-28,Mon,07:00,60,Sauna and Cold Plunge Weekday Stratford,0,0,0,,7874,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,mir3XkLVxs4EYRsV194r:2026-12-28:8,2026-12-28,Mon,08:00,60,Sauna and Cold Plunge Weekday Stratford,0,0,0,,7934,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-28:8,2026-12-28,Mon,08:00,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,0,24,,7934,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-28:8.5,2026-12-28,Mon,08:30,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,0,24,,7964,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,mir3XkLVxs4EYRsV194r:2026-12-28:9,2026-12-28,Mon,09:00,60,Sauna and Cold Plunge Weekday Stratford,0,0,0,,7994,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-28:9,2026-12-28,Mon,09:00,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,0,24,,7994,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-28:9.5,2026-12-28,Mon,09:30,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,4,20,,8024,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-28:10,2026-12-28,Mon,10:00,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,8,16,,8054,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,QAqhrzSVMSeKmQTPyRhD:2026-12-28:10,2026-12-28,Mon,10:00,60,Women's Sauna | Stratford,0,0,0,,8054,9.9
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-28:10.5,2026-12-28,Mon,10:30,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,8,16,,8084,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-28:11,2026-12-28,Mon,11:00,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,5,19,,8114,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,QAqhrzSVMSeKmQTPyRhD:2026-12-28:11,2026-12-28,Mon,11:00,60,Women's Sauna | Stratford,0,0,0,,8114,9.9
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-28:11.5,2026-12-28,Mon,11:30,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,3,21,,8144,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,mir3XkLVxs4EYRsV194r:2026-12-28:12,2026-12-28,Mon,12:00,60,Sauna and Cold Plunge Weekday Stratford,0,0,0,,8174,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-28:12,2026-12-28,Mon,12:00,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,2,22,,8174,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-28:12.5,2026-12-28,Mon,12:30,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,1,23,,8204,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,mir3XkLVxs4EYRsV194r:2026-12-28:13,2026-12-28,Mon,13:00,90,Sauna and Cold Plunge Weekday Stratford,0,0,0,,8234,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-28:13,2026-12-28,Mon,13:00,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,1,23,,8234,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-28:14.5,2026-12-28,Mon,14:30,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,1,23,,8324,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,mir3XkLVxs4EYRsV194r:2026-12-28:15,2026-12-28,Mon,15:00,90,Sauna and Cold Plunge Weekday Stratford,0,0,0,,8354,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-28:15,2026-12-28,Mon,15:00,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,1,23,,8354,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-28:15.5,2026-12-28,Mon,15:30,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,1,23,,8384,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-28:16,2026-12-28,Mon,16:00,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,1,23,,8414,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-28:16.5,2026-12-28,Mon,16:30,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,1,23,,8444,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,mir3XkLVxs4EYRsV194r:2026-12-28:17,2026-12-28,Mon,17:00,90,Sauna and Cold Plunge Weekday Stratford,0,0,0,,8474,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-28:18,2026-12-28,Mon,18:00,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,0,24,,8534,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-28:18.5,2026-12-28,Mon,18:30,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,0,24,,8564,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,mir3XkLVxs4EYRsV194r:2026-12-28:19,2026-12-28,Mon,19:00,90,Sauna and Cold Plunge Weekday Stratford,0,0,0,,8594,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-28:19,2026-12-28,Mon,19:00,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,0,24,,8594,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-28:19.5,2026-12-28,Mon,19:30,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,0,24,,8624,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-28:20,2026-12-28,Mon,20:00,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,0,24,,8654,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,mir3XkLVxs4EYRsV194r:2026-12-28:20.5,2026-12-28,Mon,20:30,60,Sauna and Cold Plunge Weekday Stratford,0,0,0,,8684,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Stratford,periode,HWi2avl2KIhXqDKQZTqe:2026-12-28:20.5,2026-12-28,Mon,20:30,60,Sauna and Cold Plunge Weekend/Holiday Stratford,24,0,24,,8684,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,zobwgLpyI2NU73tHF6wU:2026-12-22:18,2026-12-22,Tue,18:00,90,Sauna and Cold Plunge Weekday Walthamstow,44,44,0,,-106,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,FfLpAjma40ZWVNpwc0ha:2026-12-22:18,2026-12-22,Tue,18:00,90,Members Weekday Priority Slots | Walthamstow ,3,3,0,,-106,8.7
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,zobwgLpyI2NU73tHF6wU:2026-12-22:20,2026-12-22,Tue,20:00,90,Sauna and Cold Plunge Weekday Walthamstow,44,44,0,,14,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,FfLpAjma40ZWVNpwc0ha:2026-12-22:20,2026-12-22,Tue,20:00,90,Members Weekday Priority Slots | Walthamstow ,3,4,-1,,14,8.7
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,zobwgLpyI2NU73tHF6wU:2026-12-23:18,2026-12-23,Wed,18:00,90,Sauna and Cold Plunge Weekday Walthamstow,47,50,-3,,1334,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,zurVFvhAnZi3QbEzWARw:2026-12-23:20,2026-12-23,Wed,20:00,90,FLINTA Sauna | Walthamstow,51,19,32,,1454,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,zobwgLpyI2NU73tHF6wU:2026-12-24:7,2026-12-24,Thu,07:00,60,Sauna and Cold Plunge Weekday Walthamstow,45,9,36,,2114,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,zobwgLpyI2NU73tHF6wU:2026-12-24:8,2026-12-24,Thu,08:00,60,Sauna and Cold Plunge Weekday Walthamstow,45,29,16,,2174,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,zobwgLpyI2NU73tHF6wU:2026-12-24:9,2026-12-24,Thu,09:00,60,Sauna and Cold Plunge Weekday Walthamstow,45,22,23,,2234,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,zobwgLpyI2NU73tHF6wU:2026-12-24:10,2026-12-24,Thu,10:00,60,Sauna and Cold Plunge Weekday Walthamstow,45,44,1,,2294,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,zobwgLpyI2NU73tHF6wU:2026-12-24:11,2026-12-24,Thu,11:00,60,Sauna and Cold Plunge Weekday Walthamstow,45,39,6,,2354,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,zobwgLpyI2NU73tHF6wU:2026-12-24:12,2026-12-24,Thu,12:00,90,Sauna and Cold Plunge Weekday Walthamstow,47,48,-1,,2414,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,zobwgLpyI2NU73tHF6wU:2026-12-24:14,2026-12-24,Thu,14:00,90,Sauna and Cold Plunge Weekday Walthamstow,47,50,-3,,2534,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,zobwgLpyI2NU73tHF6wU:2026-12-24:16,2026-12-24,Thu,16:00,90,Sauna and Cold Plunge Weekday Walthamstow,47,49,-2,,2654,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,zobwgLpyI2NU73tHF6wU:2026-12-24:18,2026-12-24,Thu,18:00,90,Sauna and Cold Plunge Weekday Walthamstow,0,0,0,,2774,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,FfLpAjma40ZWVNpwc0ha:2026-12-24:18,2026-12-24,Thu,18:00,90,Members Weekday Priority Slots | Walthamstow ,0,0,0,,2774,8.7
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,zobwgLpyI2NU73tHF6wU:2026-12-24:20,2026-12-24,Thu,20:00,90,Sauna and Cold Plunge Weekday Walthamstow,0,0,0,,2894,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,FfLpAjma40ZWVNpwc0ha:2026-12-24:20,2026-12-24,Thu,20:00,90,Members Weekday Priority Slots | Walthamstow ,0,0,0,,2894,8.7
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,FfLpAjma40ZWVNpwc0ha:2026-12-25:20,2026-12-25,Fri,20:00,90,Members Weekday Priority Slots | Walthamstow ,0,0,0,,4334,8.7
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-26:7,2026-12-26,Sat,07:00,30,Members Weekend Priority Slots | Walthamstow ,0,0,0,,4994,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-26:7.5,2026-12-26,Sat,07:30,30,Members Weekend Priority Slots | Walthamstow ,0,1,-1,,5024,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-26:8,2026-12-26,Sat,08:00,30,Members Weekend Priority Slots | Walthamstow ,0,1,-1,,5054,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-26:8.5,2026-12-26,Sat,08:30,30,Members Weekend Priority Slots | Walthamstow ,0,0,0,,5084,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-26:9,2026-12-26,Sat,09:00,30,Members Weekend Priority Slots | Walthamstow ,0,0,0,,5114,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-26:9.5,2026-12-26,Sat,09:30,30,Members Weekend Priority Slots | Walthamstow ,0,0,0,,5144,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-26:10,2026-12-26,Sat,10:00,30,Members Weekend Priority Slots | Walthamstow ,0,1,-1,,5174,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-26:10.5,2026-12-26,Sat,10:30,30,Members Weekend Priority Slots | Walthamstow ,0,1,-1,,5204,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-26:11,2026-12-26,Sat,11:00,30,Members Weekend Priority Slots | Walthamstow ,0,0,0,,5234,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-26:11.5,2026-12-26,Sat,11:30,30,Members Weekend Priority Slots | Walthamstow ,0,0,0,,5264,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-26:12,2026-12-26,Sat,12:00,30,Members Weekend Priority Slots | Walthamstow ,0,0,0,,5294,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-26:12.5,2026-12-26,Sat,12:30,30,Members Weekend Priority Slots | Walthamstow ,0,0,0,,5324,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-26:13,2026-12-26,Sat,13:00,30,Members Weekend Priority Slots | Walthamstow ,0,0,0,,5354,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-26:13.5,2026-12-26,Sat,13:30,30,Members Weekend Priority Slots | Walthamstow ,0,0,0,,5384,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-26:14.5,2026-12-26,Sat,14:30,30,Members Weekend Priority Slots | Walthamstow ,0,0,0,,5444,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-26:15,2026-12-26,Sat,15:00,30,Members Weekend Priority Slots | Walthamstow ,0,0,0,,5474,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-26:15.5,2026-12-26,Sat,15:30,30,Members Weekend Priority Slots | Walthamstow ,0,0,0,,5504,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-26:16,2026-12-26,Sat,16:00,30,Members Weekend Priority Slots | Walthamstow ,0,0,0,,5534,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-26:16.5,2026-12-26,Sat,16:30,30,Members Weekend Priority Slots | Walthamstow ,0,0,0,,5564,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-26:17,2026-12-26,Sat,17:00,30,Members Weekend Priority Slots | Walthamstow ,0,0,0,,5594,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-26:18,2026-12-26,Sat,18:00,30,Members Weekend Priority Slots | Walthamstow ,0,0,0,,5654,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-26:18.5,2026-12-26,Sat,18:30,30,Members Weekend Priority Slots | Walthamstow ,0,0,0,,5684,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-26:19,2026-12-26,Sat,19:00,30,Members Weekend Priority Slots | Walthamstow ,0,0,0,,5714,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-26:19.5,2026-12-26,Sat,19:30,30,Members Weekend Priority Slots | Walthamstow ,0,0,0,,5744,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-26:20,2026-12-26,Sat,20:00,30,Members Weekend Priority Slots | Walthamstow ,0,1,-1,,5774,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-26:20.5,2026-12-26,Sat,20:30,30,Members Weekend Priority Slots | Walthamstow ,0,1,-1,,5804,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-26:21,2026-12-26,Sat,21:00,30,Members Weekend Priority Slots | Walthamstow ,0,1,-1,,5834,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-27:7,2026-12-27,Sun,07:00,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,2,42,,6434,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-27:7,2026-12-27,Sun,07:00,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,6434,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-27:7.5,2026-12-27,Sun,07:30,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,2,42,,6464,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-27:7.5,2026-12-27,Sun,07:30,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,6464,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-27:8,2026-12-27,Sun,08:00,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,3,41,,6494,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-27:8,2026-12-27,Sun,08:00,30,Members Weekend Priority Slots | Walthamstow ,3,1,2,,6494,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-27:8.5,2026-12-27,Sun,08:30,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,7,37,,6524,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-27:8.5,2026-12-27,Sun,08:30,30,Members Weekend Priority Slots | Walthamstow ,3,1,2,,6524,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-27:9,2026-12-27,Sun,09:00,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,7,37,,6554,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-27:9,2026-12-27,Sun,09:00,30,Members Weekend Priority Slots | Walthamstow ,3,1,2,,6554,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-27:9.5,2026-12-27,Sun,09:30,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,8,36,,6584,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-27:9.5,2026-12-27,Sun,09:30,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,6584,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-27:10,2026-12-27,Sun,10:00,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,8,36,,6614,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-27:10,2026-12-27,Sun,10:00,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,6614,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-27:10.5,2026-12-27,Sun,10:30,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,17,27,,6644,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-27:10.5,2026-12-27,Sun,10:30,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,6644,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-27:11,2026-12-27,Sun,11:00,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,17,27,,6674,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-27:11,2026-12-27,Sun,11:00,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,6674,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-27:11.5,2026-12-27,Sun,11:30,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,15,29,,6704,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-27:11.5,2026-12-27,Sun,11:30,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,6704,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-27:12,2026-12-27,Sun,12:00,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,11,33,,6734,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-27:12,2026-12-27,Sun,12:00,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,6734,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-27:12.5,2026-12-27,Sun,12:30,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,8,36,,6764,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-27:12.5,2026-12-27,Sun,12:30,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,6764,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-27:13,2026-12-27,Sun,13:00,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,4,40,,6794,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-27:13,2026-12-27,Sun,13:00,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,6794,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-27:13.5,2026-12-27,Sun,13:30,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,6824,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-27:14.5,2026-12-27,Sun,14:30,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,6,38,,6884,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-27:14.5,2026-12-27,Sun,14:30,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,6884,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-27:15,2026-12-27,Sun,15:00,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,8,36,,6914,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-27:15,2026-12-27,Sun,15:00,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,6914,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-27:15.5,2026-12-27,Sun,15:30,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,14,30,,6944,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-27:15.5,2026-12-27,Sun,15:30,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,6944,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-27:16,2026-12-27,Sun,16:00,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,18,26,,6974,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-27:16,2026-12-27,Sun,16:00,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,6974,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-27:16.5,2026-12-27,Sun,16:30,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,18,26,,7004,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-27:16.5,2026-12-27,Sun,16:30,30,Members Weekend Priority Slots | Walthamstow ,3,1,2,,7004,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-27:17,2026-12-27,Sun,17:00,30,Members Weekend Priority Slots | Walthamstow ,3,1,2,,7034,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-27:18,2026-12-27,Sun,18:00,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,15,29,,7094,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-27:18,2026-12-27,Sun,18:00,30,Members Weekend Priority Slots | Walthamstow ,3,1,2,,7094,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-27:18.5,2026-12-27,Sun,18:30,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,15,29,,7124,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-27:18.5,2026-12-27,Sun,18:30,30,Members Weekend Priority Slots | Walthamstow ,3,1,2,,7124,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-27:19,2026-12-27,Sun,19:00,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,6,38,,7154,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-27:19,2026-12-27,Sun,19:00,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,7154,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-27:19.5,2026-12-27,Sun,19:30,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,0,44,,7184,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-27:19.5,2026-12-27,Sun,19:30,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,7184,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-27:20,2026-12-27,Sun,20:00,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,1,43,,7214,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-27:20,2026-12-27,Sun,20:00,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,7214,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-27:20.5,2026-12-27,Sun,20:30,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,1,43,,7244,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-27:20.5,2026-12-27,Sun,20:30,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,7244,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-27:21,2026-12-27,Sun,21:00,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,7274,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,zobwgLpyI2NU73tHF6wU:2026-12-28:7,2026-12-28,Mon,07:00,60,Sauna and Cold Plunge Weekday Walthamstow,0,0,0,,7874,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-28:7,2026-12-28,Mon,07:00,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,2,42,,7874,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-28:7.5,2026-12-28,Mon,07:30,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,4,40,,7904,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,zobwgLpyI2NU73tHF6wU:2026-12-28:8,2026-12-28,Mon,08:00,60,Sauna and Cold Plunge Weekday Walthamstow,0,0,0,,7934,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-28:8,2026-12-28,Mon,08:00,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,7,37,,7934,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-28:8,2026-12-28,Mon,08:00,30,Members Weekend Priority Slots | Walthamstow ,3,1,2,,7934,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-28:8.5,2026-12-28,Mon,08:30,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,8,36,,7964,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-28:8.5,2026-12-28,Mon,08:30,30,Members Weekend Priority Slots | Walthamstow ,3,1,2,,7964,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,zobwgLpyI2NU73tHF6wU:2026-12-28:9,2026-12-28,Mon,09:00,60,Sauna and Cold Plunge Weekday Walthamstow,0,0,0,,7994,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-28:9,2026-12-28,Mon,09:00,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,8,36,,7994,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-28:9,2026-12-28,Mon,09:00,30,Members Weekend Priority Slots | Walthamstow ,3,1,2,,7994,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-28:9.5,2026-12-28,Mon,09:30,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,3,41,,8024,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-28:9.5,2026-12-28,Mon,09:30,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,8024,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-28:10,2026-12-28,Mon,10:00,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,8,36,,8054,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,IRIoT7wcArJCjW0CB8nw:2026-12-28:10,2026-12-28,Mon,10:00,60,Women's Sauna | Walthamstow,0,0,0,,8054,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,XJ18XtqTO9FMTXquIQ7K:2026-12-28:10,2026-12-28,Mon,10:00,150,Mamma Swim | Walthamstow ,6,0,6,,8054,7.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-28:10,2026-12-28,Mon,10:00,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,8054,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-28:10.5,2026-12-28,Mon,10:30,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,13,31,,8084,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-28:10.5,2026-12-28,Mon,10:30,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,8084,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-28:11,2026-12-28,Mon,11:00,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,14,30,,8114,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,IRIoT7wcArJCjW0CB8nw:2026-12-28:11,2026-12-28,Mon,11:00,60,Women's Sauna | Walthamstow,0,0,0,,8114,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,bbPY64NfuUWWrgGOpwtp:2026-12-28:11,2026-12-28,Mon,11:00,90,Women's Sauna For Addiction Recovery | Daphne Walthamstow,0,0,0,,8114,0
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-28:11,2026-12-28,Mon,11:00,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,8114,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-28:11.5,2026-12-28,Mon,11:30,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,14,30,,8144,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-28:11.5,2026-12-28,Mon,11:30,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,8144,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-28:12,2026-12-28,Mon,12:00,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,12,32,,8174,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,IRIoT7wcArJCjW0CB8nw:2026-12-28:12,2026-12-28,Mon,12:00,90,Women's Sauna | Walthamstow,0,0,0,,8174,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-28:12,2026-12-28,Mon,12:00,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,8174,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-28:12.5,2026-12-28,Mon,12:30,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,8,36,,8204,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-28:12.5,2026-12-28,Mon,12:30,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,8204,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-28:13,2026-12-28,Mon,13:00,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,5,39,,8234,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-28:13,2026-12-28,Mon,13:00,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,8234,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-28:13.5,2026-12-28,Mon,13:30,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,8264,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,zobwgLpyI2NU73tHF6wU:2026-12-28:14,2026-12-28,Mon,14:00,90,Sauna and Cold Plunge Weekday Walthamstow,0,0,0,,8294,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-28:14.5,2026-12-28,Mon,14:30,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,7,37,,8324,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-28:14.5,2026-12-28,Mon,14:30,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,8324,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-28:15,2026-12-28,Mon,15:00,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,7,37,,8354,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-28:15,2026-12-28,Mon,15:00,30,Members Weekend Priority Slots | Walthamstow ,3,1,2,,8354,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-28:15.5,2026-12-28,Mon,15:30,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,15,29,,8384,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-28:15.5,2026-12-28,Mon,15:30,30,Members Weekend Priority Slots | Walthamstow ,3,1,2,,8384,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,zobwgLpyI2NU73tHF6wU:2026-12-28:16,2026-12-28,Mon,16:00,90,Sauna and Cold Plunge Weekday Walthamstow,0,0,0,,8414,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-28:16,2026-12-28,Mon,16:00,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,15,29,,8414,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-28:16,2026-12-28,Mon,16:00,30,Members Weekend Priority Slots | Walthamstow ,3,1,2,,8414,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-28:16.5,2026-12-28,Mon,16:30,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,14,30,,8444,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-28:16.5,2026-12-28,Mon,16:30,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,8444,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-28:17,2026-12-28,Mon,17:00,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,8474,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,zobwgLpyI2NU73tHF6wU:2026-12-28:18,2026-12-28,Mon,18:00,90,Sauna and Cold Plunge Weekday Walthamstow,0,0,0,,8534,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-28:18,2026-12-28,Mon,18:00,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,4,40,,8534,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,FfLpAjma40ZWVNpwc0ha:2026-12-28:18,2026-12-28,Mon,18:00,90,Members Weekday Priority Slots | Walthamstow ,0,0,0,,8534,8.7
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-28:18,2026-12-28,Mon,18:00,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,8534,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-28:18.5,2026-12-28,Mon,18:30,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,4,40,,8564,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-28:18.5,2026-12-28,Mon,18:30,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,8564,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-28:19,2026-12-28,Mon,19:00,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,0,44,,8594,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-28:19,2026-12-28,Mon,19:00,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,8594,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-28:19.5,2026-12-28,Mon,19:30,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,0,44,,8624,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-28:19.5,2026-12-28,Mon,19:30,30,Members Weekend Priority Slots | Walthamstow ,3,0,3,,8624,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,zobwgLpyI2NU73tHF6wU:2026-12-28:20,2026-12-28,Mon,20:00,90,Sauna and Cold Plunge Weekday Walthamstow,0,0,0,,8654,17.4
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-28:20,2026-12-28,Mon,20:00,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,0,44,,8654,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,FfLpAjma40ZWVNpwc0ha:2026-12-28:20,2026-12-28,Mon,20:00,90,Members Weekday Priority Slots | Walthamstow ,0,0,0,,8654,8.7
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-28:20,2026-12-28,Mon,20:00,30,Members Weekend Priority Slots | Walthamstow ,3,1,2,,8654,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,r8AbVvxPnhVcG3qjL8tk:2026-12-28:20.5,2026-12-28,Mon,20:30,60,Sauna and Cold Plunge Weekend/Holiday Walthamstow,44,0,44,,8684,13.5
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-28:20.5,2026-12-28,Mon,20:30,30,Members Weekend Priority Slots | Walthamstow ,3,1,2,,8684,6.75
+2026-12-22T19:46:20.227Z,Community Sauna Baths,Walthamstow,periode,xWdLzn3YJu4cv89gNb7q:2026-12-28:21,2026-12-28,Mon,21:00,30,Members Weekend Priority Slots | Walthamstow ,3,1,2,,8714,6.75
+2026-12-22T19:46:20.227Z,Druid Street Saunas,Bermondsey,bookee,7673884,2026-12-28,Mon,09:30,75,Peak Session,20,0,20,4,8024,20
+2026-12-22T19:46:20.227Z,Druid Street Saunas,Bermondsey,bookee,7673885,2026-12-28,Mon,11:00,75,Peak Session,20,3,17,4,8114,20
+2026-12-22T19:46:20.227Z,Druid Street Saunas,Bermondsey,bookee,7673886,2026-12-28,Mon,12:30,75,Peak Session,20,0,20,4,8204,20
+2026-12-22T19:46:20.227Z,Druid Street Saunas,Bermondsey,bookee,7673887,2026-12-28,Mon,14:00,75,Peak Session,20,4,16,4,8294,20
+2026-12-22T19:46:20.227Z,Druid Street Saunas,Bermondsey,bookee,7673888,2026-12-28,Mon,15:30,75,Peak Session,20,1,19,4,8384,20
+2026-12-22T19:46:20.227Z,Druid Street Saunas,Bermondsey,bookee,7673889,2026-12-28,Mon,17:00,75,Peak Session,20,0,20,4,8474,20
+2026-12-22T19:46:20.227Z,Druid Street Saunas,Bermondsey,bookee,7673890,2026-12-28,Mon,18:30,75,Peak Session,20,2,18,4,8564,20
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,7DElDJ0mP3JsyKERHqn8,2026-12-23,Wed,13:00,50,50,24,0,24,0,1034,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,RInP21yPo0vXSi1wxGqf,2026-12-23,Wed,14:15,50,50,24,0,24,0,1109,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,CmOSYvgN0oIZO1dzpfoN,2026-12-23,Wed,15:30,75,75,24,0,24,0,1184,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,fcEci7aZuiDkp8hdnm58,2026-12-23,Wed,17:15,50,50,24,0,24,0,1289,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,uVWc9sucylEcSbvUe3C3,2026-12-23,Wed,18:30,50,50,24,0,24,0,1364,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,bY5VHwJOslTayowYGXtP,2026-12-23,Wed,19:45,50,Hotlaps run club,24,1,23,0,1439,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,NAPEN4lXRP9HnJSw84n6,2026-12-24,Thu,12:00,50,50,24,0,24,0,2414,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,vAkEWv2cO9lHU8CFei7p,2026-12-24,Thu,13:15,50,50,24,0,24,0,2489,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,dMVDJx7IM6anbXTv7nll,2026-12-24,Thu,14:30,50,50,24,0,24,0,2564,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,DiS9v5s6sCy4BBuDAukl,2026-12-24,Thu,15:45,75,75,24,0,24,0,2639,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,tjhLlSRpMeXgC55uRejD,2026-12-24,Thu,17:30,50,50,24,0,24,0,2744,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,RTIkYkZRZCJRjjzLgonY,2026-12-24,Thu,18:45,50,50,24,0,24,0,2819,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,Z7MyQl1RJuhZLf2VtqmP,2026-12-24,Thu,18:45,50,HOTTAKES BOOK CLUB,20,1,19,0,2819,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,Ri2IzGO2ydc4cjBqZcU7,2026-12-24,Thu,20:00,50,50,24,0,24,0,2894,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,TB0Z9SQ6UigBHye880E8,2026-12-25,Fri,12:15,50,50,24,0,24,0,3869,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,OmPPY4TtN2SJYWJ9RApP,2026-12-25,Fri,13:30,50,50,24,0,24,0,3944,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,pjD5Z8c6ZRybq1BEESai,2026-12-25,Fri,14:45,50,50,24,0,24,0,4019,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,Oj2ifM6djBoZ5gvWXpyi,2026-12-25,Fri,16:00,50,50,24,0,24,0,4094,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,JYe9EyCNHXPLP2NThzfT,2026-12-25,Fri,17:15,50,50,24,0,24,0,4169,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,cLGErJZg6WHgA8bcqV1x,2026-12-25,Fri,18:30,50,50,24,0,24,0,4244,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,j8PHRXzOSJhVNjcwpfmB,2026-12-25,Fri,19:45,75,75,24,0,24,0,4319,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,TlUtC4rToGuqsHNcZjVw,2026-12-26,Sat,09:00,50,50,24,0,24,0,5114,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,UUdRCEHr8goJ048IOeSC,2026-12-26,Sat,10:15,50,50,24,0,24,0,5189,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,7jpObxkitZHhmjnwbvQr,2026-12-26,Sat,11:30,75,75,24,0,24,0,5264,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,irO5x498pLmMXW47o74S,2026-12-26,Sat,13:15,50,50,24,0,24,0,5369,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,wpunLBpd5CDtSSVKU7hn,2026-12-26,Sat,14:30,75,75,24,0,24,0,5444,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,m9EUjLttiXJ2LNvCvDYb,2026-12-26,Sat,16:15,50,50,24,0,24,0,5549,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,ekebZXIW99rGX1tQBRvX,2026-12-26,Sat,17:30,50,50,24,0,24,0,5624,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,ZyLMKgkDidbuizSXEWxe,2026-12-27,Sun,09:00,50,50,24,0,24,0,6554,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,Xrr0OdynBjGZuosY7v6N,2026-12-27,Sun,10:15,50,50,24,0,24,0,6629,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,lMeCm8tcez0BzbEy9xTO,2026-12-27,Sun,11:30,75,75,24,0,24,0,6704,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,zkhyGHeVGC8rN61orz7w,2026-12-27,Sun,13:15,50,50,24,0,24,0,6809,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,gBukkxdvAlnXx2UXIp6l,2026-12-27,Sun,14:30,75,75,24,0,24,0,6884,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,h7ouxvL60xJgp6iA11jk,2026-12-27,Sun,16:15,50,50,24,0,24,0,6989,
+2026-12-22T19:46:20.227Z,Hotdrop,Battersea,arketa,b6zrnzCLO3gNt7EqJi02,2026-12-27,Sun,17:30,50,50,24,0,24,0,7064,
+2026-12-22T19:46:20.227Z,Old Kent Road Sauna,Peckham,bookasession,f749044b-78f1-4036-bb19-7ceb98eb0e4b,2026-12-22,Tue,18:00,60,Sauna session,16,7,9,,-106,
+2026-12-22T19:46:20.227Z,Old Kent Road Sauna,Peckham,bookasession,464950c3-81f5-4ac2-8886-27a94817ac37,2026-12-22,Tue,19:00,60,Sauna session,16,3,13,,-46,
+2026-12-22T19:46:20.227Z,Old Kent Road Sauna,Peckham,bookasession,a629bed6-6644-422b-914d-0cc065331ede,2026-12-22,Tue,20:00,60,Sauna session,16,3,13,,14,
+2026-12-22T19:46:20.227Z,Old Kent Road Sauna,Peckham,bookasession,b993d975-6d1c-4102-8d15-75ef6c820b45,2026-12-23,Wed,14:00,60,Off Peak Sauna,16,2,14,,1094,
+2026-12-22T19:46:20.227Z,Old Kent Road Sauna,Peckham,bookasession,6f98ed25-342c-43dc-a564-3dfe6a0ea3be,2026-12-23,Wed,15:00,60,Off Peak Sauna,16,4,12,,1154,
+2026-12-22T19:46:20.227Z,Old Kent Road Sauna,Peckham,bookasession,68ea3396-72d9-42b8-bd23-19ea41fab650,2026-12-23,Wed,16:00,60,Off Peak Sauna,16,3,13,,1214,
+2026-12-22T19:46:20.227Z,Old Kent Road Sauna,Peckham,bookasession,963e306d-463f-4180-8891-818d552e17b0,2026-12-23,Wed,17:00,60,Sauna session,16,4,12,,1274,
+2026-12-22T19:46:20.227Z,Old Kent Road Sauna,Peckham,bookasession,79e6dd4e-c246-4976-94ee-193265a5fb44,2026-12-23,Wed,18:00,60,Sauna session,16,2,14,,1334,
+2026-12-22T19:46:20.227Z,Old Kent Road Sauna,Peckham,bookasession,4d002b0f-6c0f-496f-bd4c-ae3cc8de450a,2026-12-23,Wed,19:00,60,Sauna session,16,0,16,,1394,
+2026-12-22T19:46:20.227Z,Old Kent Road Sauna,Peckham,bookasession,de2f4599-21fe-4102-a716-0c4a78f21a50,2026-12-23,Wed,20:00,60,Sauna session,16,0,16,,1454,
+2026-12-22T19:46:20.227Z,Old Kent Road Sauna,Peckham,bookasession,fe9129a1-08b4-406a-91e9-e86b1a2680d0,2026-12-24,Thu,17:00,60,Sauna session,16,8,8,,2714,
+2026-12-22T19:46:20.227Z,Old Kent Road Sauna,Peckham,bookasession,b3221665-dc36-46f8-934c-e88e35440366,2026-12-24,Thu,18:00,60,Sauna session,16,3,13,,2774,
+2026-12-22T19:46:20.227Z,Old Kent Road Sauna,Peckham,bookasession,6c0a254c-6186-4ef2-b8e4-f51dd9a0012c,2026-12-24,Thu,19:00,60,Sauna session,16,2,14,,2834,
+2026-12-22T19:46:20.227Z,Old Kent Road Sauna,Peckham,bookasession,e589c9de-5470-49a2-a758-8e9dde2ee93a,2026-12-24,Thu,20:00,60,Sauna session,16,0,16,,2894,
+2026-12-22T19:46:20.227Z,Old Kent Road Sauna,Peckham,bookasession,62fa4b47-a591-4b9e-8e01-47b701a692a7,2026-12-26,Sat,16:00,60,Sauna session,16,3,13,,5534,
+2026-12-22T19:46:20.227Z,Old Kent Road Sauna,Peckham,bookasession,7cd8d41f-8398-451a-b715-e0f4cb14bebb,2026-12-26,Sat,17:00,60,Sauna session,16,1,15,,5594,
+2026-12-22T19:46:20.227Z,Old Kent Road Sauna,Peckham,bookasession,09e8ac5e-6c13-4f7f-9d74-dd205c8f5502,2026-12-26,Sat,18:00,60,Sauna session,16,0,16,,5654,
+2026-12-22T19:46:20.227Z,Old Kent Road Sauna,Peckham,bookasession,6c7b2163-d929-495f-bb43-e79181ca8d60,2026-12-26,Sat,19:00,60,Sauna session,16,0,16,,5714,
+2026-12-22T19:46:20.227Z,Old Kent Road Sauna,Peckham,bookasession,617ffb7c-a286-4b44-9a09-eba0e2473ed9,2026-12-27,Sun,17:00,60,Sauna session,16,0,16,,7034,
+2026-12-22T19:46:20.227Z,Old Kent Road Sauna,Peckham,bookasession,913e09bf-1615-4842-9a70-8c812526a93a,2026-12-27,Sun,18:00,60,Sauna session,16,0,16,,7094,
+2026-12-22T19:46:20.227Z,Old Kent Road Sauna,Peckham,bookasession,14fa87bf-f249-480a-aa48-0e418e3c6883,2026-12-27,Sun,19:00,60,Sauna session,16,0,16,,7154,
+2026-12-22T19:46:20.227Z,Old Kent Road Sauna,Peckham,bookasession,6f57069c-c760-4ed7-b74b-ad9e2940c943,2026-12-27,Sun,20:00,60,Sauna session,16,0,16,,7214,
+2026-12-22T19:46:20.227Z,Old Kent Road Sauna,Peckham,bookasession,b285294d-4b61-40b8-8daa-95d101a587d7,2026-12-28,Mon,17:00,60,Sauna session,16,0,16,,8474,
+2026-12-22T19:46:20.227Z,Old Kent Road Sauna,Peckham,bookasession,5ec98f7f-d54d-4c63-b7e0-2ebae4cc2283,2026-12-28,Mon,18:00,60,Sauna session,16,0,16,,8534,
+2026-12-22T19:46:20.227Z,Old Kent Road Sauna,Peckham,bookasession,690ca7a6-16ae-4fee-89b6-7090ede1e60b,2026-12-28,Mon,19:00,60,Sauna session,16,2,14,,8594,
+2026-12-22T19:46:20.227Z,Old Kent Road Sauna,Peckham,bookasession,915ba292-3820-435a-a7dc-a797e0e970e0,2026-12-28,Mon,20:00,60,Sauna session,16,0,16,,8654,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36067791,2026-12-22,Tue,18:00,60,Infrared Sauna & Plunge,6,0,6,,-106,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36040910,2026-12-22,Tue,18:00,60,Sauna & Plunge,15,2,13,,-106,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36068080,2026-12-22,Tue,19:00,60,Infrared Sauna & Plunge,6,0,6,,-46,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36063257,2026-12-22,Tue,19:00,60,Sauna & Plunge,15,5,10,,-46,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,45604659,2026-12-22,Tue,19:30,75,Guided Sauna Session,15,0,15,,-16,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36063581,2026-12-22,Tue,20:00,75,Sauna & Plunge,15,0,15,,14,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36068462,2026-12-22,Tue,20:00,75,Infrared Sauna & Plunge,6,0,6,,14,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36786531,2026-12-23,Wed,10:00,60,Sauna & Plunge,15,0,15,,854,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36070154,2026-12-23,Wed,10:00,60,Infrared Sauna & Plunge,6,0,6,,854,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36787135,2026-12-23,Wed,11:00,60,Sauna & Plunge,15,1,14,,914,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36070569,2026-12-23,Wed,11:00,60,Infrared Sauna & Plunge,6,0,6,,914,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36786869,2026-12-23,Wed,12:00,60,Sauna & Plunge,15,0,15,,974,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36070983,2026-12-23,Wed,12:00,60,Infrared Sauna & Plunge,6,0,6,,974,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36787426,2026-12-23,Wed,13:00,60,Sauna & Plunge,15,0,15,,1034,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36788728,2026-12-23,Wed,13:00,60,Infrared Sauna & Plunge,6,0,6,,1034,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36040534,2026-12-23,Wed,16:00,60,Sauna & Plunge,15,2,13,,1214,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36067027,2026-12-23,Wed,16:00,60,Infrared Sauna & Plunge,6,0,6,,1214,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36041295,2026-12-23,Wed,17:00,60,Sauna & Plunge,15,0,15,,1274,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36067423,2026-12-23,Wed,17:00,60,Infrared Sauna & Plunge,6,0,6,,1274,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36040911,2026-12-23,Wed,18:00,60,Sauna & Plunge,15,0,15,,1334,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36067792,2026-12-23,Wed,18:00,60,Infrared Sauna & Plunge,6,0,6,,1334,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36063258,2026-12-23,Wed,19:00,60,Sauna & Plunge,15,0,15,,1394,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36068081,2026-12-23,Wed,19:00,60,Infrared Sauna & Plunge,6,0,6,,1394,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36063582,2026-12-23,Wed,20:00,75,Sauna & Plunge,15,0,15,,1454,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36068463,2026-12-23,Wed,20:00,75,Infrared Sauna & Plunge,6,0,6,,1454,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36786532,2026-12-24,Thu,10:00,60,Sauna & Plunge,15,0,15,,2294,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36070155,2026-12-24,Thu,10:00,60,Infrared Sauna & Plunge,6,0,6,,2294,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36070570,2026-12-24,Thu,11:00,60,Infrared Sauna & Plunge,6,1,5,,2354,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36787136,2026-12-24,Thu,11:00,60,Sauna & Plunge,15,2,13,,2354,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36070984,2026-12-24,Thu,12:00,60,Infrared Sauna & Plunge,6,0,6,,2414,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36786870,2026-12-24,Thu,12:00,60,Sauna & Plunge,15,3,12,,2414,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36787427,2026-12-24,Thu,13:00,60,Sauna & Plunge,15,0,15,,2474,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36788729,2026-12-24,Thu,13:00,60,Infrared Sauna & Plunge,6,0,6,,2474,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36040535,2026-12-24,Thu,14:00,60,Sauna & Plunge,15,0,15,,2534,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36067028,2026-12-24,Thu,14:00,60,Infrared Sauna & Plunge,6,0,6,,2534,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36041296,2026-12-24,Thu,15:00,60,Sauna & Plunge,15,0,15,,2594,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36067424,2026-12-24,Thu,15:00,60,Infrared Sauna & Plunge,6,0,6,,2594,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36067793,2026-12-24,Thu,18:00,60,Infrared Sauna & Plunge,6,0,6,,2774,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36040912,2026-12-24,Thu,18:00,60,Sauna & Plunge,15,0,15,,2774,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36063259,2026-12-24,Thu,19:00,60,Sauna & Plunge,15,0,15,,2834,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36068082,2026-12-24,Thu,19:00,60,Infrared Sauna & Plunge,6,0,6,,2834,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36063583,2026-12-24,Thu,20:00,75,Sauna & Plunge,15,0,15,,2894,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36068464,2026-12-24,Thu,20:00,75,Infrared Sauna & Plunge,6,0,6,,2894,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36070156,2026-12-25,Fri,10:00,60,Infrared Sauna & Plunge,6,0,6,,3734,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36786533,2026-12-25,Fri,10:00,60,Sauna & Plunge,15,0,15,,3734,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36787137,2026-12-25,Fri,11:00,60,Sauna & Plunge,15,0,15,,3794,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36070571,2026-12-25,Fri,11:00,60,Infrared Sauna & Plunge,6,0,6,,3794,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36070985,2026-12-25,Fri,12:00,60,Infrared Sauna & Plunge,6,0,6,,3854,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36786871,2026-12-25,Fri,12:00,60,Sauna & Plunge,15,0,15,,3854,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36787428,2026-12-25,Fri,13:00,60,Sauna & Plunge,15,0,15,,3914,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36788730,2026-12-25,Fri,13:00,60,Infrared Sauna & Plunge,6,0,6,,3914,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36067029,2026-12-25,Fri,16:00,60,Infrared Sauna & Plunge,6,0,6,,4094,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36040536,2026-12-25,Fri,16:00,60,Sauna & Plunge,15,0,15,,4094,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36067425,2026-12-25,Fri,17:00,60,Infrared Sauna & Plunge,6,0,6,,4154,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36041297,2026-12-25,Fri,17:00,60,Sauna & Plunge,15,0,15,,4154,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36067794,2026-12-25,Fri,18:00,60,Infrared Sauna & Plunge,6,0,6,,4214,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36040913,2026-12-25,Fri,18:00,60,Sauna & Plunge,15,0,15,,4214,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36068083,2026-12-25,Fri,19:00,60,Infrared Sauna & Plunge,6,0,6,,4274,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36063260,2026-12-25,Fri,19:00,60,Sauna & Plunge,15,0,15,,4274,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36068465,2026-12-25,Fri,20:00,75,Infrared Sauna & Plunge,6,0,6,,4334,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36063584,2026-12-25,Fri,20:00,75,Sauna & Plunge,15,0,15,,4334,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36786534,2026-12-26,Sat,10:00,60,Sauna & Plunge,15,0,15,,5174,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36070157,2026-12-26,Sat,10:00,60,Infrared Sauna & Plunge,6,0,6,,5174,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36787138,2026-12-26,Sat,11:00,60,Sauna & Plunge,15,0,15,,5234,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36070572,2026-12-26,Sat,11:00,60,Infrared Sauna & Plunge,6,0,6,,5234,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36786872,2026-12-26,Sat,12:00,60,Sauna & Plunge,15,0,15,,5294,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36070986,2026-12-26,Sat,12:00,60,Infrared Sauna & Plunge,6,0,6,,5294,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36788731,2026-12-26,Sat,13:00,60,Infrared Sauna & Plunge,6,0,6,,5354,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36787429,2026-12-26,Sat,13:00,60,Sauna & Plunge,15,0,15,,5354,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36789072,2026-12-26,Sat,14:00,60,Sauna & Plunge,15,0,15,,5414,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36065932,2026-12-26,Sat,14:00,60,Infrared Sauna & Plunge,6,0,6,,5414,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36066313,2026-12-26,Sat,15:00,60,Infrared Sauna & Plunge,6,0,6,,5474,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36040169,2026-12-26,Sat,15:00,60,Sauna & Plunge,15,0,15,,5474,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36067030,2026-12-26,Sat,16:00,60,Infrared Sauna & Plunge,6,0,6,,5534,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36040537,2026-12-26,Sat,16:00,60,Quiet Sauna,15,0,15,,5534,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36067426,2026-12-26,Sat,17:00,60,Infrared Sauna & Plunge,6,0,6,,5594,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36041298,2026-12-26,Sat,17:00,60,Sauna & Plunge,15,0,15,,5594,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36040914,2026-12-26,Sat,18:00,60,Sauna & Plunge,15,0,15,,5654,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36067795,2026-12-26,Sat,18:00,60,Infrared Sauna & Plunge,6,0,6,,5654,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,42205006,2026-12-26,Sat,19:00,60,Infrared Sauna & Plunge,6,0,6,,5714,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,42204968,2026-12-26,Sat,19:00,60,Sauna & Plunge,15,0,15,,5714,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36068221,2026-12-26,Sat,20:00,60,Infrared Sauna & Plunge,6,0,6,,5774,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36063742,2026-12-26,Sat,20:00,60,Sauna & Plunge,15,0,15,,5774,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36786535,2026-12-27,Sun,10:00,60,Sauna & Plunge,15,0,15,,6614,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36070158,2026-12-27,Sun,10:00,60,Infrared Sauna & Plunge,6,0,6,,6614,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36070573,2026-12-27,Sun,11:00,60,Infrared Sauna & Plunge,6,0,6,,6674,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36787139,2026-12-27,Sun,11:00,60,Sauna & Plunge,15,1,14,,6674,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36786873,2026-12-27,Sun,12:00,60,Sauna & Plunge,15,0,15,,6734,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36070987,2026-12-27,Sun,12:00,60,Infrared Sauna & Plunge,6,0,6,,6734,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36787430,2026-12-27,Sun,13:00,60,Sauna & Plunge,15,0,15,,6794,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36788732,2026-12-27,Sun,13:00,60,Infrared Sauna & Plunge,6,0,6,,6794,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36789073,2026-12-27,Sun,14:00,60,Sauna & Plunge,15,0,15,,6854,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36065933,2026-12-27,Sun,14:00,60,Infrared Sauna & Plunge,6,0,6,,6854,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36040170,2026-12-27,Sun,15:00,60,Sauna & Plunge,15,0,15,,6914,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36066314,2026-12-27,Sun,15:00,60,Infrared Sauna & Plunge,6,0,6,,6914,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36040538,2026-12-27,Sun,16:00,60,Quiet Sauna,15,0,15,,6974,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36067031,2026-12-27,Sun,16:00,60,Infrared Sauna & Plunge,6,0,6,,6974,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36067427,2026-12-27,Sun,17:00,60,Infrared Sauna & Plunge,6,0,6,,7034,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36041299,2026-12-27,Sun,17:00,60,Sauna & Plunge,15,2,13,,7034,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36040915,2026-12-27,Sun,18:00,60,Sauna & Plunge,15,0,15,,7094,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36067796,2026-12-27,Sun,18:00,60,Infrared Sauna & Plunge,6,0,6,,7094,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,42204969,2026-12-27,Sun,19:00,60,Sauna & Plunge,15,0,15,,7154,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,42206054,2026-12-27,Sun,19:00,60,Infrared Sauna & Plunge,6,0,6,,7154,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36063743,2026-12-27,Sun,20:00,60,Sauna & Plunge,15,0,15,,7214,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36068222,2026-12-27,Sun,20:00,60,Infrared Sauna & Plunge,6,0,6,,7214,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36786536,2026-12-28,Mon,10:00,60,Sauna & Plunge,15,0,15,,8054,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36070159,2026-12-28,Mon,10:00,60,Infrared Sauna & Plunge,6,0,6,,8054,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36787140,2026-12-28,Mon,11:00,60,Sauna & Plunge,15,0,15,,8114,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36070574,2026-12-28,Mon,11:00,60,Infrared Sauna & Plunge,6,1,5,,8114,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36786874,2026-12-28,Mon,12:00,60,Sauna & Plunge,15,0,15,,8174,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36070988,2026-12-28,Mon,12:00,60,Infrared Sauna & Plunge,6,0,6,,8174,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36787431,2026-12-28,Mon,13:00,60,Sauna & Plunge,15,0,15,,8234,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36788733,2026-12-28,Mon,13:00,60,Infrared Sauna & Plunge,6,0,6,,8234,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,43386133,2026-12-28,Mon,14:00,60,Sauna & Plunge,15,0,15,,8294,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,43386277,2026-12-28,Mon,14:00,60,Infrared Sauna & Plunge,6,0,6,,8294,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,43386547,2026-12-28,Mon,15:00,60,Infrared Sauna & Plunge,6,0,6,,8354,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,43386416,2026-12-28,Mon,15:00,60,Sauna & Plunge,15,0,15,,8354,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36040539,2026-12-28,Mon,16:00,60,Sauna & Plunge,15,0,15,,8414,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36067032,2026-12-28,Mon,16:00,60,Infrared Sauna & Plunge,6,0,6,,8414,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36041300,2026-12-28,Mon,17:00,60,Sauna & Plunge,15,0,15,,8474,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36067428,2026-12-28,Mon,17:00,60,Infrared Sauna & Plunge,6,0,6,,8474,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36040916,2026-12-28,Mon,18:00,60,Sauna & Plunge,15,0,15,,8534,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36067797,2026-12-28,Mon,18:00,60,Infrared Sauna & Plunge,6,0,6,,8534,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36063261,2026-12-28,Mon,19:00,60,Sauna & Plunge,15,0,15,,8594,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36068084,2026-12-28,Mon,19:00,60,Infrared Sauna & Plunge,6,0,6,,8594,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36063585,2026-12-28,Mon,20:00,75,Sauna & Plunge,15,0,15,,8654,
+2026-12-22T19:46:20.227Z,Revitalise Urban Spa,Hackney,bsport,36068466,2026-12-28,Mon,20:00,75,Infrared Sauna & Plunge,6,0,6,,8654,
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-23T06:30:00.000Z,2026-12-23,Wed,06:30,30,Sauna&Plunge Reset,6,0,6,,644,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-23T07:00:00.000Z,2026-12-23,Wed,07:00,30,Sauna&Plunge Reset,6,0,6,,674,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-23T07:30:00.000Z,2026-12-23,Wed,07:30,30,Sauna&Plunge Reset,6,0,6,,704,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-23T08:00:00.000Z,2026-12-23,Wed,08:00,30,Sauna&Plunge Reset,6,0,6,,734,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-23T08:30:00.000Z,2026-12-23,Wed,08:30,30,Sauna&Plunge Reset,6,0,6,,764,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-23T09:00:00.000Z,2026-12-23,Wed,09:00,30,Sauna&Plunge Reset,6,0,6,,794,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-23T09:30:00.000Z,2026-12-23,Wed,09:30,30,Sauna&Plunge Reset,6,0,6,,824,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-23T10:00:00.000Z,2026-12-23,Wed,10:00,30,Sauna&Plunge Reset,6,0,6,,854,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-23T10:30:00.000Z,2026-12-23,Wed,10:30,30,Sauna&Plunge Reset,6,0,6,,884,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-23T11:00:00.000Z,2026-12-23,Wed,11:00,30,Sauna&Plunge Reset,6,0,6,,914,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-23T11:30:00.000Z,2026-12-23,Wed,11:30,30,Sauna&Plunge Reset,6,0,6,,944,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-23T12:00:00.000Z,2026-12-23,Wed,12:00,30,Sauna&Plunge Reset,6,0,6,,974,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-23T12:30:00.000Z,2026-12-23,Wed,12:30,30,Sauna&Plunge Reset,6,0,6,,1004,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-23T13:00:00.000Z,2026-12-23,Wed,13:00,30,Sauna&Plunge Reset,6,0,6,,1034,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-23T13:30:00.000Z,2026-12-23,Wed,13:30,30,Sauna&Plunge Reset,6,0,6,,1064,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-23T14:00:00.000Z,2026-12-23,Wed,14:00,30,Sauna&Plunge Reset,6,0,6,,1094,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-23T14:30:00.000Z,2026-12-23,Wed,14:30,30,Sauna&Plunge Reset,6,0,6,,1124,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-23T15:00:00.000Z,2026-12-23,Wed,15:00,30,Sauna&Plunge Reset,6,0,6,,1154,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-23T15:30:00.000Z,2026-12-23,Wed,15:30,30,Sauna&Plunge Reset,6,0,6,,1184,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-23T16:00:00.000Z,2026-12-23,Wed,16:00,30,Sauna&Plunge Reset,6,0,6,,1214,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-23T16:30:00.000Z,2026-12-23,Wed,16:30,30,Sauna&Plunge Reset,6,0,6,,1244,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-23T17:00:00.000Z,2026-12-23,Wed,17:00,30,Sauna&Plunge Reset,6,2,4,,1274,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-23T17:30:00.000Z,2026-12-23,Wed,17:30,30,Sauna&Plunge Reset,6,0,6,,1304,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-23T18:00:00.000Z,2026-12-23,Wed,18:00,30,Sauna&Plunge Reset,6,0,6,,1334,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-23T18:30:00.000Z,2026-12-23,Wed,18:30,30,Sauna&Plunge Reset,6,0,6,,1364,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-23T19:00:00.000Z,2026-12-23,Wed,19:00,30,Sauna&Plunge Reset,6,0,6,,1394,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-23T19:30:00.000Z,2026-12-23,Wed,19:30,30,Sauna&Plunge Reset,6,0,6,,1424,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-24T06:30:00.000Z,2026-12-24,Thu,06:30,30,Sauna&Plunge Reset,6,6,0,,2084,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-24T07:00:00.000Z,2026-12-24,Thu,07:00,30,Sauna&Plunge Reset,6,6,0,,2114,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-24T07:30:00.000Z,2026-12-24,Thu,07:30,30,Sauna&Plunge Reset,6,6,0,,2144,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-24T08:00:00.000Z,2026-12-24,Thu,08:00,30,Sauna&Plunge Reset,6,6,0,,2174,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-24T08:30:00.000Z,2026-12-24,Thu,08:30,30,Sauna&Plunge Reset,6,6,0,,2204,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-24T09:00:00.000Z,2026-12-24,Thu,09:00,30,Sauna&Plunge Reset,6,6,0,,2234,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-24T09:30:00.000Z,2026-12-24,Thu,09:30,30,Sauna&Plunge Reset,6,6,0,,2264,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-24T10:00:00.000Z,2026-12-24,Thu,10:00,30,Sauna&Plunge Reset,6,6,0,,2294,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-24T10:30:00.000Z,2026-12-24,Thu,10:30,30,Sauna&Plunge Reset,6,6,0,,2324,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-24T11:00:00.000Z,2026-12-24,Thu,11:00,30,Sauna&Plunge Reset,6,6,0,,2354,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-24T11:30:00.000Z,2026-12-24,Thu,11:30,30,Sauna&Plunge Reset,6,6,0,,2384,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-24T12:00:00.000Z,2026-12-24,Thu,12:00,30,Sauna&Plunge Reset,6,6,0,,2414,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-24T12:30:00.000Z,2026-12-24,Thu,12:30,30,Sauna&Plunge Reset,6,6,0,,2444,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-24T13:00:00.000Z,2026-12-24,Thu,13:00,30,Sauna&Plunge Reset,6,6,0,,2474,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-24T13:30:00.000Z,2026-12-24,Thu,13:30,30,Sauna&Plunge Reset,6,6,0,,2504,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-24T14:00:00.000Z,2026-12-24,Thu,14:00,30,Sauna&Plunge Reset,6,6,0,,2534,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-24T14:30:00.000Z,2026-12-24,Thu,14:30,30,Sauna&Plunge Reset,6,6,0,,2564,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-24T15:00:00.000Z,2026-12-24,Thu,15:00,30,Sauna&Plunge Reset,6,6,0,,2594,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-24T15:30:00.000Z,2026-12-24,Thu,15:30,30,Sauna&Plunge Reset,6,6,0,,2624,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-24T16:00:00.000Z,2026-12-24,Thu,16:00,30,Sauna&Plunge Reset,6,6,0,,2654,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-24T16:30:00.000Z,2026-12-24,Thu,16:30,30,Sauna&Plunge Reset,6,6,0,,2684,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-24T17:00:00.000Z,2026-12-24,Thu,17:00,30,Sauna&Plunge Reset,6,6,0,,2714,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-24T17:30:00.000Z,2026-12-24,Thu,17:30,30,Sauna&Plunge Reset,6,6,0,,2744,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-24T18:00:00.000Z,2026-12-24,Thu,18:00,30,Sauna&Plunge Reset,6,6,0,,2774,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-24T18:30:00.000Z,2026-12-24,Thu,18:30,30,Sauna&Plunge Reset,6,6,0,,2804,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-24T19:00:00.000Z,2026-12-24,Thu,19:00,30,Sauna&Plunge Reset,6,6,0,,2834,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-24T19:30:00.000Z,2026-12-24,Thu,19:30,30,Sauna&Plunge Reset,6,6,0,,2864,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-25T06:30:00.000Z,2026-12-25,Fri,06:30,30,Sauna&Plunge Reset,6,6,0,,3524,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-25T07:00:00.000Z,2026-12-25,Fri,07:00,30,Sauna&Plunge Reset,6,6,0,,3554,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-25T07:30:00.000Z,2026-12-25,Fri,07:30,30,Sauna&Plunge Reset,6,6,0,,3584,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-25T08:00:00.000Z,2026-12-25,Fri,08:00,30,Sauna&Plunge Reset,6,6,0,,3614,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-25T08:30:00.000Z,2026-12-25,Fri,08:30,30,Sauna&Plunge Reset,6,6,0,,3644,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-25T09:00:00.000Z,2026-12-25,Fri,09:00,30,Sauna&Plunge Reset,6,6,0,,3674,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-25T09:30:00.000Z,2026-12-25,Fri,09:30,30,Sauna&Plunge Reset,6,6,0,,3704,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-25T10:00:00.000Z,2026-12-25,Fri,10:00,30,Sauna&Plunge Reset,6,6,0,,3734,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-25T10:30:00.000Z,2026-12-25,Fri,10:30,30,Sauna&Plunge Reset,6,6,0,,3764,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-25T11:00:00.000Z,2026-12-25,Fri,11:00,30,Sauna&Plunge Reset,6,6,0,,3794,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-25T11:30:00.000Z,2026-12-25,Fri,11:30,30,Sauna&Plunge Reset,6,6,0,,3824,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-25T12:00:00.000Z,2026-12-25,Fri,12:00,30,Sauna&Plunge Reset,6,6,0,,3854,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-25T12:30:00.000Z,2026-12-25,Fri,12:30,30,Sauna&Plunge Reset,6,6,0,,3884,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-25T13:00:00.000Z,2026-12-25,Fri,13:00,30,Sauna&Plunge Reset,6,6,0,,3914,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-25T13:30:00.000Z,2026-12-25,Fri,13:30,30,Sauna&Plunge Reset,6,6,0,,3944,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-25T14:00:00.000Z,2026-12-25,Fri,14:00,30,Sauna&Plunge Reset,6,6,0,,3974,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-25T14:30:00.000Z,2026-12-25,Fri,14:30,30,Sauna&Plunge Reset,6,6,0,,4004,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-25T15:00:00.000Z,2026-12-25,Fri,15:00,30,Sauna&Plunge Reset,6,6,0,,4034,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-25T15:30:00.000Z,2026-12-25,Fri,15:30,30,Sauna&Plunge Reset,6,6,0,,4064,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-25T16:00:00.000Z,2026-12-25,Fri,16:00,30,Sauna&Plunge Reset,6,6,0,,4094,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-25T16:30:00.000Z,2026-12-25,Fri,16:30,30,Sauna&Plunge Reset,6,6,0,,4124,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-25T17:00:00.000Z,2026-12-25,Fri,17:00,30,Sauna&Plunge Reset,6,6,0,,4154,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-25T17:30:00.000Z,2026-12-25,Fri,17:30,30,Sauna&Plunge Reset,6,6,0,,4184,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-25T18:00:00.000Z,2026-12-25,Fri,18:00,30,Sauna&Plunge Reset,6,6,0,,4214,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-25T18:30:00.000Z,2026-12-25,Fri,18:30,30,Sauna&Plunge Reset,6,6,0,,4244,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-25T19:00:00.000Z,2026-12-25,Fri,19:00,30,Sauna&Plunge Reset,6,6,0,,4274,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-25T19:30:00.000Z,2026-12-25,Fri,19:30,30,Sauna&Plunge Reset,6,6,0,,4304,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-26T08:00:00.000Z,2026-12-26,Sat,08:00,30,Sauna&Plunge Reset,6,6,0,,5054,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-26T08:30:00.000Z,2026-12-26,Sat,08:30,30,Sauna&Plunge Reset,6,6,0,,5084,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-26T09:00:00.000Z,2026-12-26,Sat,09:00,30,Sauna&Plunge Reset,6,6,0,,5114,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-26T09:30:00.000Z,2026-12-26,Sat,09:30,30,Sauna&Plunge Reset,6,6,0,,5144,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-26T10:00:00.000Z,2026-12-26,Sat,10:00,30,Sauna&Plunge Reset,6,6,0,,5174,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-26T10:30:00.000Z,2026-12-26,Sat,10:30,30,Sauna&Plunge Reset,6,6,0,,5204,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-26T11:00:00.000Z,2026-12-26,Sat,11:00,30,Sauna&Plunge Reset,6,6,0,,5234,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-26T11:30:00.000Z,2026-12-26,Sat,11:30,30,Sauna&Plunge Reset,6,6,0,,5264,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-26T12:00:00.000Z,2026-12-26,Sat,12:00,30,Sauna&Plunge Reset,6,6,0,,5294,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-26T12:30:00.000Z,2026-12-26,Sat,12:30,30,Sauna&Plunge Reset,6,6,0,,5324,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-26T13:00:00.000Z,2026-12-26,Sat,13:00,30,Sauna&Plunge Reset,6,6,0,,5354,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-26T13:30:00.000Z,2026-12-26,Sat,13:30,30,Sauna&Plunge Reset,6,6,0,,5384,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-26T14:00:00.000Z,2026-12-26,Sat,14:00,30,Sauna&Plunge Reset,6,6,0,,5414,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-26T14:30:00.000Z,2026-12-26,Sat,14:30,30,Sauna&Plunge Reset,6,6,0,,5444,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-26T15:00:00.000Z,2026-12-26,Sat,15:00,30,Sauna&Plunge Reset,6,6,0,,5474,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-26T15:30:00.000Z,2026-12-26,Sat,15:30,30,Sauna&Plunge Reset,6,6,0,,5504,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-26T16:00:00.000Z,2026-12-26,Sat,16:00,30,Sauna&Plunge Reset,6,6,0,,5534,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-26T16:30:00.000Z,2026-12-26,Sat,16:30,30,Sauna&Plunge Reset,6,6,0,,5564,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-26T17:00:00.000Z,2026-12-26,Sat,17:00,30,Sauna&Plunge Reset,6,6,0,,5594,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-26T17:30:00.000Z,2026-12-26,Sat,17:30,30,Sauna&Plunge Reset,6,6,0,,5624,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-26T18:00:00.000Z,2026-12-26,Sat,18:00,30,Sauna&Plunge Reset,6,6,0,,5654,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-26T18:30:00.000Z,2026-12-26,Sat,18:30,30,Sauna&Plunge Reset,6,6,0,,5684,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-27T08:00:00.000Z,2026-12-27,Sun,08:00,30,Sauna&Plunge Reset,6,6,0,,6494,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-27T08:30:00.000Z,2026-12-27,Sun,08:30,30,Sauna&Plunge Reset,6,6,0,,6524,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-27T09:00:00.000Z,2026-12-27,Sun,09:00,30,Sauna&Plunge Reset,6,6,0,,6554,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-27T09:30:00.000Z,2026-12-27,Sun,09:30,30,Sauna&Plunge Reset,6,6,0,,6584,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-27T10:00:00.000Z,2026-12-27,Sun,10:00,30,Sauna&Plunge Reset,6,0,6,,6614,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-27T10:30:00.000Z,2026-12-27,Sun,10:30,30,Sauna&Plunge Reset,6,0,6,,6644,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-27T11:00:00.000Z,2026-12-27,Sun,11:00,30,Sauna&Plunge Reset,6,0,6,,6674,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-27T11:30:00.000Z,2026-12-27,Sun,11:30,30,Sauna&Plunge Reset,6,0,6,,6704,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-27T12:00:00.000Z,2026-12-27,Sun,12:00,30,Sauna&Plunge Reset,6,0,6,,6734,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-27T12:30:00.000Z,2026-12-27,Sun,12:30,30,Sauna&Plunge Reset,6,0,6,,6764,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-27T13:00:00.000Z,2026-12-27,Sun,13:00,30,Sauna&Plunge Reset,6,0,6,,6794,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-27T13:30:00.000Z,2026-12-27,Sun,13:30,30,Sauna&Plunge Reset,6,0,6,,6824,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-27T14:00:00.000Z,2026-12-27,Sun,14:00,30,Sauna&Plunge Reset,6,0,6,,6854,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-27T14:30:00.000Z,2026-12-27,Sun,14:30,30,Sauna&Plunge Reset,6,0,6,,6884,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-27T15:00:00.000Z,2026-12-27,Sun,15:00,30,Sauna&Plunge Reset,6,0,6,,6914,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-27T15:30:00.000Z,2026-12-27,Sun,15:30,30,Sauna&Plunge Reset,6,0,6,,6944,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-27T16:00:00.000Z,2026-12-27,Sun,16:00,30,Sauna&Plunge Reset,6,0,6,,6974,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-27T16:30:00.000Z,2026-12-27,Sun,16:30,30,Sauna&Plunge Reset,6,0,6,,7004,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-27T17:00:00.000Z,2026-12-27,Sun,17:00,30,Sauna&Plunge Reset,6,0,6,,7034,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-27T17:30:00.000Z,2026-12-27,Sun,17:30,30,Sauna&Plunge Reset,6,0,6,,7064,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-27T18:00:00.000Z,2026-12-27,Sun,18:00,30,Sauna&Plunge Reset,6,6,0,,7094,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-27T18:30:00.000Z,2026-12-27,Sun,18:30,30,Sauna&Plunge Reset,6,6,0,,7124,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-28T06:30:00.000Z,2026-12-28,Mon,06:30,30,Sauna&Plunge Reset,6,6,0,,7844,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-28T07:00:00.000Z,2026-12-28,Mon,07:00,30,Sauna&Plunge Reset,6,6,0,,7874,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-28T07:30:00.000Z,2026-12-28,Mon,07:30,30,Sauna&Plunge Reset,6,6,0,,7904,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-28T08:00:00.000Z,2026-12-28,Mon,08:00,30,Sauna&Plunge Reset,6,6,0,,7934,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-28T08:30:00.000Z,2026-12-28,Mon,08:30,30,Sauna&Plunge Reset,6,6,0,,7964,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-28T09:00:00.000Z,2026-12-28,Mon,09:00,30,Sauna&Plunge Reset,6,6,0,,7994,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-28T09:30:00.000Z,2026-12-28,Mon,09:30,30,Sauna&Plunge Reset,6,6,0,,8024,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-28T10:00:00.000Z,2026-12-28,Mon,10:00,30,Sauna&Plunge Reset,6,0,6,,8054,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-28T10:30:00.000Z,2026-12-28,Mon,10:30,30,Sauna&Plunge Reset,6,0,6,,8084,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-28T11:00:00.000Z,2026-12-28,Mon,11:00,30,Sauna&Plunge Reset,6,0,6,,8114,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-28T11:30:00.000Z,2026-12-28,Mon,11:30,30,Sauna&Plunge Reset,6,0,6,,8144,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-28T12:00:00.000Z,2026-12-28,Mon,12:00,30,Sauna&Plunge Reset,6,0,6,,8174,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-28T12:30:00.000Z,2026-12-28,Mon,12:30,30,Sauna&Plunge Reset,6,0,6,,8204,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-28T13:00:00.000Z,2026-12-28,Mon,13:00,30,Sauna&Plunge Reset,6,0,6,,8234,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-28T13:30:00.000Z,2026-12-28,Mon,13:30,30,Sauna&Plunge Reset,6,0,6,,8264,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-28T14:00:00.000Z,2026-12-28,Mon,14:00,30,Sauna&Plunge Reset,6,0,6,,8294,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-28T14:30:00.000Z,2026-12-28,Mon,14:30,30,Sauna&Plunge Reset,6,0,6,,8324,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-28T15:00:00.000Z,2026-12-28,Mon,15:00,30,Sauna&Plunge Reset,6,0,6,,8354,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-28T15:30:00.000Z,2026-12-28,Mon,15:30,30,Sauna&Plunge Reset,6,0,6,,8384,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-28T16:00:00.000Z,2026-12-28,Mon,16:00,30,Sauna&Plunge Reset,6,0,6,,8414,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-28T16:30:00.000Z,2026-12-28,Mon,16:30,30,Sauna&Plunge Reset,6,0,6,,8444,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-28T17:00:00.000Z,2026-12-28,Mon,17:00,30,Sauna&Plunge Reset,6,0,6,,8474,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-28T17:30:00.000Z,2026-12-28,Mon,17:30,30,Sauna&Plunge Reset,6,0,6,,8504,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-28T18:00:00.000Z,2026-12-28,Mon,18:00,30,Sauna&Plunge Reset,6,6,0,,8534,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-28T18:30:00.000Z,2026-12-28,Mon,18:30,30,Sauna&Plunge Reset,6,6,0,,8564,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-28T19:00:00.000Z,2026-12-28,Mon,19:00,30,Sauna&Plunge Reset,6,6,0,,8594,30
+2026-12-22T19:46:20.227Z,Sauna & Plunge,Shoreditch,momence,110021:2026-12-28T19:30:00.000Z,2026-12-28,Mon,19:30,30,Sauna&Plunge Reset,6,6,0,,8624,30
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,7047776,2026-12-22,Tue,18:10,100,Social Sauna | 1hr40min,20,20,0,2,-96,24.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,7047804,2026-12-22,Tue,18:30,100,Social Sauna | 1hr40min,20,20,0,2,-76,24.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,7047832,2026-12-22,Tue,19:50,100,Social Sauna | 1hr40min,20,18,2,2,4,24.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,7047860,2026-12-22,Tue,20:10,100,Social Sauna | 1hr40min,20,9,11,2,24,24.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,6653745,2026-12-23,Wed,12:00,50,Essential Sauna | 50min,20,19,1,2,974,14.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,6653752,2026-12-23,Wed,12:20,50,Essential Sauna | 50min,20,13,7,2,994,14.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,6653759,2026-12-23,Wed,12:50,50,Essential Sauna | 50min,20,16,4,2,1024,14.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,6654070,2026-12-23,Wed,14:00,50,Open Essential Sauna | 50min,30,14,16,2,1094,14.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,6654077,2026-12-23,Wed,15:00,50,Open Essential Sauna | 50min,30,9,21,2,1154,14.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,6653766,2026-12-23,Wed,16:00,50,Essential Sauna | 50min,22,12,10,2,1214,14.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,6653773,2026-12-23,Wed,16:20,50,Essential Sauna | 50min,20,6,14,2,1234,14.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,6653780,2026-12-23,Wed,16:50,50,Essential Sauna | 50min,20,3,17,2,1264,14.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,6653787,2026-12-23,Wed,17:10,50,Essential Sauna | 50min,20,15,5,2,1284,14.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,6653515,2026-12-23,Wed,18:10,100,Social Sauna | 1hr40min,20,8,12,2,1344,24.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,6653522,2026-12-23,Wed,18:30,100,Social Sauna | 1hr40min,20,4,16,2,1364,24.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,6653529,2026-12-23,Wed,19:50,100,Social Sauna | 1hr40min,20,2,18,2,1444,24.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,6653536,2026-12-23,Wed,20:10,100,Social Sauna | 1hr40min,20,0,20,2,1464,24.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,7539190,2026-12-27,Sun,12:00,50,Essential Sauna | 50min,20,17,3,2,6734,14.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,7539192,2026-12-27,Sun,12:20,50,Essential Sauna | 50min,20,5,15,2,6754,14.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,7539193,2026-12-27,Sun,12:50,50,Essential Sauna | 50min,20,1,19,2,6784,14.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,7539194,2026-12-27,Sun,13:10,50,Essential Sauna | 50min,20,1,19,2,6804,14.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,7539196,2026-12-27,Sun,14:10,100,Social Sauna | 1hr40min,20,13,7,2,6864,24.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,7539197,2026-12-27,Sun,14:30,100,Social Sauna | 1hr40min,20,4,16,2,6884,24.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,7539199,2026-12-27,Sun,15:50,100,Social Sauna | 1hr40min,20,0,20,2,6964,24.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,7539200,2026-12-27,Sun,16:10,100,Social Sauna | 1hr40min,20,0,20,2,6984,24.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,7539207,2026-12-28,Mon,10:00,50,Essential Sauna | 50min,20,8,12,2,8054,14.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,7539208,2026-12-28,Mon,10:20,50,Essential Sauna | 50min,20,3,17,2,8074,14.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,7539209,2026-12-28,Mon,10:50,50,Essential Sauna | 50min,20,1,19,2,8104,14.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,7539210,2026-12-28,Mon,11:10,50,Essential Sauna | 50min,20,0,20,2,8124,14.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,6653662,2026-12-28,Mon,11:40,50,Essential Sauna | 50min,20,5,15,2,8154,14.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,6653670,2026-12-28,Mon,12:00,50,Essential Sauna | 50min,20,5,15,2,8174,14.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,7741500,2026-12-28,Mon,13:00,50,Essential Sauna | 50min,20,0,20,2,8234,14.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,6653686,2026-12-28,Mon,13:20,50,Essential Sauna | 50min,20,1,19,2,8254,14.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,7741501,2026-12-28,Mon,13:50,50,Essential Sauna | 50min,20,0,20,2,8284,14.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,6653694,2026-12-28,Mon,14:10,50,Essential Sauna | 50min,20,1,19,2,8304,14.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,7741502,2026-12-28,Mon,14:40,50,Essential Sauna | 50min,20,0,20,2,8334,14.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,7539206,2026-12-28,Mon,15:00,50,Essential Sauna | 50min,20,7,13,2,8354,14.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,6653487,2026-12-28,Mon,16:00,100,Social Sauna | 1hr40min,20,9,11,2,8414,24.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,6653494,2026-12-28,Mon,16:20,100,Social Sauna | 1hr40min,20,0,20,2,8434,24.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,6653501,2026-12-28,Mon,17:40,100,Social Sauna | 1hr40min,20,3,17,2,8514,24.99
+2026-12-22T19:46:20.227Z,Sauna Social Club,Peckham,bookee,6653508,2026-12-28,Mon,18:00,100,Social Sauna | 1hr40min,20,5,15,2,8534,24.99
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6b1c3d6d355f54e995dc4d54,2026-12-23,Wed,14:30,45,Social Sauna,8,1,7,,1124,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6b18585916705bae6921fb4d,2026-12-23,Wed,15:00,45,Social Sauna,8,0,8,,1154,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6b18585ed1108a4766cfebeb,2026-12-23,Wed,15:30,45,Social Sauna,8,0,8,,1184,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6b185860d1108a4766cfed8f,2026-12-23,Wed,16:00,45,Social Sauna,8,0,8,,1214,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6b185872d1108a4766d00385,2026-12-23,Wed,16:30,45,Social Sauna,8,0,8,,1244,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6b185862d1108a4766cfef90,2026-12-23,Wed,17:00,45,Social Sauna,8,0,8,,1274,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6b18587016705bae692214d2,2026-12-23,Wed,17:30,45,Social Sauna,8,0,8,,1304,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6b185864d1108a4766cff254,2026-12-23,Wed,18:00,45,Social Sauna,8,0,8,,1334,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6b18586f16705bae692212b5,2026-12-23,Wed,18:25,45,Social Sauna,8,0,8,,1359,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6b18586816705bae6922096e,2026-12-23,Wed,19:00,45,Social Sauna,8,0,8,,1394,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6b18586c16705bae69220f46,2026-12-23,Wed,19:30,45,Social Sauna,8,3,5,,1424,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6895dae91197c08544bf8a81,2026-12-27,Sun,11:30,45,Social Sauna,8,0,8,,6704,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6895dab094e2860765255231,2026-12-27,Sun,12:00,45,Social Sauna,8,0,8,,6734,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6895dcf85db20ac5ae9cad88,2026-12-27,Sun,12:30,45,Social Sauna,8,1,7,,6764,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6895ea9a9561f53a3b9226fb,2026-12-27,Sun,13:00,45,Social Sauna,8,0,8,,6794,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6895ecb8861f77bf4b7c5706,2026-12-27,Sun,13:30,45,Social Sauna,8,0,8,,6824,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6895ee739561f53a3b9293ea,2026-12-27,Sun,14:00,45,Social Sauna,8,0,8,,6854,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6895ef235db20ac5ae9ec342,2026-12-27,Sun,14:30,45,Social Sauna,8,2,6,,6884,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6b201bba26de5cdb4086e1b4,2026-12-28,Mon,11:30,45,Social Sauna,8,0,8,,8144,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6b1858a416705bae69225064,2026-12-28,Mon,12:00,45,Social Sauna,8,0,8,,8174,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6b1858c1d1108a4766d06ebb,2026-12-28,Mon,12:30,45,Social Sauna,8,0,8,,8204,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6b1858b016705bae69226156,2026-12-28,Mon,13:00,45,Social Sauna,8,2,6,,8234,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6b1858bfd1108a4766d066ad,2026-12-28,Mon,13:30,45,Social Sauna,8,0,8,,8264,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6b1858a0d1108a4766d03d8e,2026-12-28,Mon,14:00,45,Social Sauna,8,0,8,,8294,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6b1858bcd1108a4766d063d1,2026-12-28,Mon,14:30,45,Social Sauna,8,0,8,,8324,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6b18589dd1108a4766d03a54,2026-12-28,Mon,15:00,45,Social Sauna,8,1,7,,8354,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6b1858bad1108a4766d0605e,2026-12-28,Mon,15:30,45,Social Sauna,8,0,8,,8384,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6895f12e94e286076527fed7,2026-12-28,Mon,16:00,45,Social Sauna,8,2,6,,8414,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6895f15a1197c08544c23af8,2026-12-28,Mon,16:30,45,Social Sauna,8,0,8,,8444,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6895f25b861f77bf4b7d09e6,2026-12-28,Mon,17:00,45,Social Sauna,8,0,8,,8474,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6895f1a45db20ac5ae9f2341,2026-12-28,Mon,17:30,45,Social Sauna,8,0,8,,8504,
+2026-12-22T19:46:20.227Z,Saunos,"Regent's Canal, Islington",legitfit,6895f2125db20ac5ae9f3a40,2026-12-28,Mon,18:00,45,Social Sauna,8,0,8,,8534,
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-24T13:00:00+0000,2026-12-24,Thu,13:00,90,Simply Sauna - 90 Minutes,12,2,10,,2474,20
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-24T13:30:00+0000,2026-12-24,Thu,13:30,90,Simply Sauna - 90 Minutes,12,2,10,,2504,20
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-24T14:00:00+0000,2026-12-24,Thu,14:00,90,Simply Sauna - 90 Minutes,12,2,10,,2534,20
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-24T14:30:00+0000,2026-12-24,Thu,14:30,90,Simply Sauna - 90 Minutes,12,2,10,,2564,20
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-24T15:00:00+0000,2026-12-24,Thu,15:00,90,Simply Sauna - 90 Minutes,12,0,12,,2594,20
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-24T15:30:00+0000,2026-12-24,Thu,15:30,90,Simply Sauna - 90 Minutes,12,0,12,,2624,20
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-24T16:00:00+0000,2026-12-24,Thu,16:00,90,Simply Sauna - 90 Minutes,12,0,12,,2654,20
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-24T16:30:00+0000,2026-12-24,Thu,16:30,90,Simply Sauna - 90 Minutes,12,0,12,,2684,20
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-24T17:00:00+0000,2026-12-24,Thu,17:00,90,Simply Sauna - 90 Minutes,12,2,10,,2714,20
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-24T17:30:00+0000,2026-12-24,Thu,17:30,90,Simply Sauna - 90 Minutes,12,2,10,,2744,20
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,100920436:2026-12-24T19:00:00+0000,2026-12-24,Thu,19:00,120,Deep Listening Sauna - Christmas Special,14,4,10,,2834,35
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-25T11:00:00+0000,2026-12-25,Fri,11:00,90,Simply Sauna - 90 Minutes,12,0,12,,3794,20
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-25T11:30:00+0000,2026-12-25,Fri,11:30,90,Simply Sauna - 90 Minutes,12,0,12,,3824,20
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,101406630:2026-12-25T13:00:00+0000,2026-12-25,Fri,13:00,180,Christmas Day at Sweheat - Sauna and Supper Club,14,2,12,,3914,60
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-25T17:00:00+0000,2026-12-25,Fri,17:00,90,Simply Sauna - 90 Minutes,12,0,12,,4154,20
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-25T17:30:00+0000,2026-12-25,Fri,17:30,90,Simply Sauna - 90 Minutes,12,0,12,,4184,20
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-26T10:00:00+0000,2026-12-26,Sat,10:00,90,Simply Sauna - 90 Minutes,12,0,12,,5174,20
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-26T11:00:00+0000,2026-12-26,Sat,11:00,90,Simply Sauna - 90 Minutes,12,2,10,,5234,20
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-26T12:00:00+0000,2026-12-26,Sat,12:00,90,Simply Sauna - 90 Minutes,12,0,12,,5294,20
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-27T10:00:00+0000,2026-12-27,Sun,10:00,90,Simply Sauna - 90 Minutes,12,0,12,,6614,20
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-27T11:00:00+0000,2026-12-27,Sun,11:00,90,Simply Sauna - 90 Minutes,12,1,11,,6674,20
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-27T12:00:00+0000,2026-12-27,Sun,12:00,90,Simply Sauna - 90 Minutes,12,0,12,,6734,20
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-27T13:00:00+0000,2026-12-27,Sun,13:00,90,Simply Sauna - 90 Minutes,12,0,12,,6794,20
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-27T14:00:00+0000,2026-12-27,Sun,14:00,90,Simply Sauna - 90 Minutes,12,0,12,,6854,20
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-27T15:00:00+0000,2026-12-27,Sun,15:00,90,Simply Sauna - 90 Minutes,12,0,12,,6914,20
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-27T16:00:00+0000,2026-12-27,Sun,16:00,90,Simply Sauna - 90 Minutes,12,0,12,,6974,20
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-27T17:00:00+0000,2026-12-27,Sun,17:00,90,Simply Sauna - 90 Minutes,12,0,12,,7034,20
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-27T18:00:00+0000,2026-12-27,Sun,18:00,90,Simply Sauna - 90 Minutes,12,0,12,,7094,20
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-27T19:00:00+0000,2026-12-27,Sun,19:00,90,Simply Sauna - 90 Minutes,12,0,12,,7154,20
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-27T20:00:00+0000,2026-12-27,Sun,20:00,90,Simply Sauna - 90 Minutes,12,0,12,,7214,20
+2026-12-22T19:46:20.227Z,Sweheat,Royal Docks,acuity,90981916:2026-12-27T20:30:00+0000,2026-12-27,Sun,20:30,90,Simply Sauna - 90 Minutes,12,0,12,,7244,20
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ab540891a739fc90f6e1ec1,2026-12-22,Tue,20:00,55,Social Sauna,12,4,8,,14,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ab53ea5c2d82249f909a367,2026-12-23,Wed,08:30,30,Express Sauna & plunge,12,0,12,,764,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac4bd799297511ec4bafcf6,2026-12-23,Wed,09:00,55,Social Sauna,12,2,10,,794,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac4bda79297511ec4bb300d,2026-12-23,Wed,10:00,55,Social Sauna,12,6,6,,854,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac4bdba9297511ec4bb4362,2026-12-23,Wed,11:00,55,Social Sauna,12,0,12,,914,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac4bdc8e70ce18bd827c546,2026-12-23,Wed,12:00,55,Social Sauna,12,0,12,,974,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac4bde69297511ec4bb7223,2026-12-23,Wed,13:00,55,Social Sauna,12,0,12,,1034,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac4bdfae70ce18bd827fdf5,2026-12-23,Wed,14:00,55,Social Sauna,12,0,12,,1094,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac4be0b9297511ec4bb947b,2026-12-23,Wed,15:00,55,Social Sauna,12,0,12,,1154,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac4be259297511ec4bbb3eb,2026-12-23,Wed,16:00,55,Social Sauna,12,0,12,,1214,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ab5404fc2d82249f90bfdab,2026-12-23,Wed,17:00,55,Social Sauna,12,2,10,,1274,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ab54061c2d82249f90c147a,2026-12-23,Wed,18:00,55,Social Sauna,12,0,12,,1334,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ab54072c2d82249f90c2de6,2026-12-23,Wed,19:00,55,Social Sauna,12,0,12,,1394,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ab540891a739fc90f6e1ec2,2026-12-23,Wed,20:00,55,Social Sauna,12,3,9,,1454,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ab53ea5c2d82249f909a368,2026-12-24,Thu,08:30,30,Express Sauna & plunge,12,0,12,,2204,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac4bd799297511ec4bafcf7,2026-12-24,Thu,09:00,55,Social Sauna,12,0,12,,2234,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac4bda79297511ec4bb300e,2026-12-24,Thu,10:00,55,Social Sauna,12,2,10,,2294,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac4bdba9297511ec4bb4363,2026-12-24,Thu,11:00,55,Social Sauna,12,3,9,,2354,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac4bdc8e70ce18bd827c547,2026-12-24,Thu,12:00,55,Social Sauna,12,1,11,,2414,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac4bde69297511ec4bb7224,2026-12-24,Thu,13:00,55,Social Sauna,12,0,12,,2474,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac4bdfae70ce18bd827fdf6,2026-12-24,Thu,14:00,55,Social Sauna,12,0,12,,2534,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac4be0b9297511ec4bb947c,2026-12-24,Thu,15:00,55,Social Sauna,12,0,12,,2594,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac4be259297511ec4bbb3ec,2026-12-24,Thu,16:00,55,Social Sauna,12,0,12,,2654,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ab5404fc2d82249f90bfdac,2026-12-24,Thu,17:00,55,Social Sauna,12,0,12,,2714,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ab54061c2d82249f90c147b,2026-12-24,Thu,18:00,55,Social Sauna,12,0,12,,2774,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ab54072c2d82249f90c2de7,2026-12-24,Thu,19:00,55,Social Sauna,12,0,12,,2834,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ab540891a739fc90f6e1ec3,2026-12-24,Thu,20:00,55,Social Sauna,12,0,12,,2894,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ab53ea5c2d82249f909a36a,2026-12-26,Sat,08:30,30,Express Sauna & plunge,12,0,12,,5084,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac10e8e7b7dfc6edda5e404,2026-12-26,Sat,09:00,55,Social Sauna,12,11,1,,5114,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac10eb2706c26ff24357526,2026-12-26,Sat,10:00,55,Social Sauna,12,0,12,,5174,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac10ec5706c26ff24358a94,2026-12-26,Sat,11:00,55,Social Sauna,12,9,3,,5234,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac10eed706c26ff2435a0ee,2026-12-26,Sat,13:00,55,Social Sauna,12,0,12,,5354,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac10f02706c26ff2435ae5c,2026-12-26,Sat,14:00,55,Social Sauna,12,0,12,,5414,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac10f17706c26ff2435bfa5,2026-12-26,Sat,15:00,55,Social Sauna,12,3,9,,5474,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac10f2e7b7dfc6edda666bf,2026-12-26,Sat,16:00,55,Social Sauna,12,0,12,,5534,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac4bc4de70ce18bd8261edf,2026-12-26,Sat,17:00,55,Social Sauna,12,0,12,,5594,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ab53ea5c2d82249f909a36b,2026-12-27,Sun,08:30,30,Express Sauna & plunge,12,0,12,,6524,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac10e8e7b7dfc6edda5e405,2026-12-27,Sun,09:00,55,Social Sauna,12,0,12,,6554,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac10eb2706c26ff24357527,2026-12-27,Sun,10:00,55,Social Sauna,12,0,12,,6614,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac10ec5706c26ff24358a95,2026-12-27,Sun,11:00,55,Social Sauna,12,0,12,,6674,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac10ed87b7dfc6edda61b1e,2026-12-27,Sun,12:00,55,Social Sauna,12,0,12,,6734,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac10eed706c26ff2435a0ef,2026-12-27,Sun,13:00,55,Social Sauna,12,0,12,,6794,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac10f02706c26ff2435ae5d,2026-12-27,Sun,14:00,55,Social Sauna,12,0,12,,6854,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac10f17706c26ff2435bfa6,2026-12-27,Sun,15:00,55,Social Sauna,12,2,10,,6914,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac10f2e7b7dfc6edda666c0,2026-12-27,Sun,16:00,55,Social Sauna,12,0,12,,6974,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac4bc4de70ce18bd8261ee0,2026-12-27,Sun,17:00,55,Social Sauna,12,0,12,,7034,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ab54061c2d82249f90c147e,2026-12-27,Sun,18:00,55,Social Sauna,12,0,12,,7094,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ab54072c2d82249f90c2dea,2026-12-27,Sun,19:00,55,Social Sauna,12,0,12,,7154,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ab540891a739fc90f6e1ec6,2026-12-27,Sun,20:00,55,Social Sauna,12,0,12,,7214,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ab53ea5c2d82249f909a36c,2026-12-28,Mon,08:30,30,Express Sauna & plunge,12,0,12,,7964,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac4bd799297511ec4bafcf9,2026-12-28,Mon,09:00,55,Social Sauna,12,0,12,,7994,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac4bda79297511ec4bb3010,2026-12-28,Mon,10:00,55,Social Sauna,12,0,12,,8054,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac4bdba9297511ec4bb4365,2026-12-28,Mon,11:00,55,Social Sauna,12,0,12,,8114,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac4bdc8e70ce18bd827c549,2026-12-28,Mon,12:00,55,Social Sauna,12,0,12,,8174,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac4bde69297511ec4bb7226,2026-12-28,Mon,13:00,55,Social Sauna,12,0,12,,8234,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac4bdfae70ce18bd827fdf8,2026-12-28,Mon,14:00,55,Social Sauna,12,0,12,,8294,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac4be0b9297511ec4bb947e,2026-12-28,Mon,15:00,55,Social Sauna,12,2,10,,8354,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ac4be259297511ec4bbb3ee,2026-12-28,Mon,16:00,55,Social Sauna,12,0,12,,8414,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ab5404fc2d82249f90bfdb0,2026-12-28,Mon,17:00,55,Social Sauna,12,0,12,,8474,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ab54061c2d82249f90c147f,2026-12-28,Mon,18:00,55,Social Sauna,12,0,12,,8534,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ab54072c2d82249f90c2deb,2026-12-28,Mon,19:00,55,Social Sauna,12,0,12,,8594,
+2026-12-22T19:46:20.227Z,The Cabin Sauna,Clapham Common,legitfit,6ab540891a739fc90f6e1ec7,2026-12-28,Mon,20:00,55,Social Sauna,12,0,12,,8654,
+2026-12-22T19:46:20.227Z,Yogahome,Stoke Newington,mindbody,163565,2026-12-22,Tue,19:15,60,General session,5,3,2,,-31,19
+2026-12-22T19:46:20.227Z,Yogahome,Stoke Newington,mindbody,163796,2026-12-23,Wed,07:45,60,Off Peak General Session,5,1,4,,719,12
+2026-12-22T19:46:20.227Z,Yogahome,Stoke Newington,mindbody,163946,2026-12-23,Wed,09:00,60,Off Peak General Session,5,2,3,,794,12
+2026-12-22T19:46:20.227Z,Yogahome,Stoke Newington,mindbody,164059,2026-12-23,Wed,10:15,60,Off Peak General Session,5,0,5,,869,12
+2026-12-22T19:46:20.227Z,Yogahome,Stoke Newington,mindbody,164172,2026-12-23,Wed,11:30,60,Off Peak General Session,5,0,5,,944,12
+2026-12-22T19:46:20.227Z,Yogahome,Stoke Newington,mindbody,164845,2026-12-23,Wed,12:45,60,Off-Peak Women only,5,0,5,,1019,12
+2026-12-22T19:46:20.227Z,Yogahome,Stoke Newington,mindbody,164769,2026-12-23,Wed,15:15,60,Off-Peak Silent Session,5,0,5,,1169,12
+2026-12-22T19:46:20.227Z,Yogahome,Stoke Newington,mindbody,164657,2026-12-23,Wed,16:30,60,Off Peak General Session,5,0,5,,1244,12
+2026-12-22T19:46:20.227Z,Yogahome,Stoke Newington,mindbody,163409,2026-12-23,Wed,17:45,60,General session,5,0,5,,1319,19
+2026-12-22T19:46:20.227Z,Yogahome,Stoke Newington,mindbody,163461,2026-12-23,Wed,19:00,60,General session,5,0,5,,1394,19
+2026-12-22T19:46:20.227Z,Yogahome,Stoke Newington,mindbody,163984,2026-12-24,Thu,09:00,60,Off Peak General Session,5,2,3,,2234,12
+2026-12-22T19:46:20.227Z,Yogahome,Stoke Newington,mindbody,164097,2026-12-24,Thu,10:15,60,Off Peak General Session,5,4,1,,2309,12
+2026-12-22T19:46:20.227Z,Yogahome,Stoke Newington,mindbody,164996,2026-12-24,Thu,11:30,60,Off-Peak Women only,5,0,5,,2384,12
