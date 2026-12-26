@@ -4,8 +4,7 @@ const HOURS = Array.from({ length: 16 }, (_, i) => i + 6); // 06:00 to 21:00 sta
 const phone = () => innerWidth < 900;
 // /areas/<slug> shows one part of London.
 const { region, where } = document.body.dataset;
-// range: [first hour, last hour] of start times, or null for any time.
-const S = { date: null, range: null, need: 1, sel: null, pick: null, list: false, venues: [], days: {}, dates: [], silent: new Set() };
+const S = { date: null, need: 1, sel: null, pick: null, list: true, venues: [], days: {}, dates: [], silent: new Set() };
 
 // --- data -------------------------------------------------------------------
 async function load() {
@@ -22,73 +21,61 @@ async function load() {
 }
 const open = (s) => s.left >= S.need;
 const all = (id, date = S.date) => (S.days[date]?.[id] ?? []).filter((s) => s.at > Date.now());
-const inRange = (s) => !S.range || (s.h >= S.range[0] && s.h <= S.range[1]);
-const matching = (id, date = S.date) => all(id, date).filter(inRange);
-const free = (id, date = S.date) => matching(id, date).filter(open);
-const openVenues = () => S.venues.filter((v) => free(v.id).length);
+const free = (id, date = S.date) => all(id, date).filter(open);
 const dayWord = (d = S.date) => (d === S.dates[0] ? 'today' : d === S.dates[1] ? 'tomorrow' : fmt(d, { weekday: 'long' }));
-const rangeText = (r) => (r[0] === r[1] ? `${hh(r[0])} to ${hh(r[0] + 1)}` : `${hh(r[0])} to ${hh(r[1] + 1)}`);
-const whenText = () => `${dayWord()}${S.range ? `, ${rangeText(S.range)}` : ''}`;
 const venueById = (id) => S.venues.find((v) => v.id === id);
 
 // --- when bar -----------------------------------------------------------------
 function drawWhen() {
-  const counts = HOURS.map((h) => S.venues.filter((v) => all(v.id).some((s) => s.h === h && open(s))).length);
-  const most = Math.max(1, ...counts), old = $('.hours')?.scrollLeft;
+  const counts = HOURS.map((h) => S.venues.filter((v) => free(v.id).some((s) => s.h === h)).length);
+  const most = Math.max(1, ...counts), best = counts.indexOf(most);
   $('#when').innerHTML = `<div class="r1">
     <div class="days" role="group" aria-label="Day">${S.dates.map((d) => `<button data-day="${d}" aria-pressed="${d === S.date}" aria-label="${fmt(d, { weekday: 'long', day: 'numeric', month: 'long' })}"><span>${d === S.dates[0] ? 'Today' : fmt(d, { weekday: 'short' })}</span><b>${fmt(d, { day: 'numeric' })}</b></button>`).join('')}</div>
     <div class="people" role="group" aria-label="Group size"><button data-need="-1" aria-label="Fewer people" ${S.need === 1 ? 'disabled' : ''}>−</button><span>${S.need}<em> ${S.need === 1 ? 'person' : 'people'}</em><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="5" r="3"/><path d="M2.5 14.5c0-3 2.5-5 5.5-5s5.5 2 5.5 5z"/></svg></span><button data-need="1" aria-label="More people" ${S.need === 8 ? 'disabled' : ''}>+</button></div>
   </div>
-  <div class="r2"><button class="any" data-any="1" aria-pressed="${!S.range}">Any time</button>
-    <div class="hours" role="group" aria-label="Start time. Choose one hour, then another to make a range.">${HOURS.map((h, i) => {
-      const on = S.range && h >= S.range[0] && h <= S.range[1];
-      const edge = on ? `${h === S.range[0] ? ' a' : ''}${h === S.range[1] ? ' z' : ''}` : '';
-      return `<button data-hour="${h}" class="${edge}${counts[i] ? '' : ' nil'}" aria-pressed="${Boolean(on)}" aria-label="${hh(h)}, ${plural(counts[i], 'sauna')} with space"><i style="height:${counts[i] ? 3 + Math.round((counts[i] / most) * 17) : 0}px"></i><span>${h}</span></button>`;
-    }).join('')}</div></div>`;
-  const box = $('.hours');
-  if (old != null) box.scrollLeft = old;
-  else if (box.scrollWidth > box.clientWidth) box.scrollLeft = $(`[data-hour="${HOURS[counts.findIndex(Boolean)] ?? 8}"]`, box).offsetLeft - box.offsetLeft;
-}
-// One tap picks an hour, a second extends it to a range, a third starts again.
-function tapHour(h) {
-  const r = S.range;
-  if (!r || r[0] !== r[1]) S.range = [h, h];
-  else if (r[0] === h) S.range = null;
-  else S.range = [Math.min(r[0], h), Math.max(r[0], h)];
+  <div class="r2"><p>Saunas with <span>space, by hour</span></p>
+    <div class="hours" role="img" aria-label="${best < 0 ? `No saunas with space ${dayWord()}` : `Saunas with space ${dayWord()} by start hour. Most at ${hh(HOURS[best])}, with ${most}.`}">${HOURS.map((h, i) => `<span class="${counts[i] ? '' : 'nil'}" title="${hh(h)}, ${plural(counts[i], 'sauna')} with space"><i style="height:${counts[i] ? 3 + Math.round((counts[i] / most) * 17) : 0}px"></i>${h}</span>`).join('')}</div></div>`;
 }
 
 // --- card --------------------------------------------------------------------
+const tops = {};
 function drawCard() {
-  const el = $('#card'), v = S.sel && venueById(S.sel), top = $('.scroll', el)?.scrollTop ?? 0, was = el.dataset.for;
-  el.dataset.for = v?.id ?? '';
+  const el = $('#card'), v = S.sel && venueById(S.sel), now = `${v?.id ?? ''} ${S.date}`, was = el.dataset.for;
+  if (was) tops[was] = $('.scroll', el)?.scrollTop ?? 0;
+  el.dataset.for = now;
   el.innerHTML = v ? venueCard(v) : listCard();
-  if (was === el.dataset.for && $('.scroll', el)) $('.scroll', el).scrollTop = top;
+  const box = $('.scroll', el);
+  if (!box) return;
+  // Redraws keep their place, and closing a sauna goes back to where the list was.
+  if (was === now || !v) box.scrollTop = tops[now] ?? 0;
 }
+// Every sauna open that day: those with space, then the full ones. Choosing one shows its times.
 function listCard() {
-  const vs = openVenues().map((v) => ({ v, f: free(v.id) })).sort((a, b) => starred(b.v.id) - starred(a.v.id) || a.f[0].at - b.f[0].at || b.f.length - a.f.length);
-  const head = `<div class="ch"><div><h1>${vs.length ? `${plural(vs.length, 'sauna')} with space` : 'No saunas with space'}</h1><p>${region ? `${esc(where)}, ${dayWord()}` : dayWord().replace(/^./, (c) => c.toUpperCase())}${S.range ? `, starting ${rangeText(S.range)}` : ''}${S.need > 1 ? `, for ${S.need}` : ''}${S.range && S.range[0] === S.range[1] ? '<br>Pick a second hour to widen the range.' : ''}${region ? '<br><a href="/">See all of London</a>' : ''}</p></div>${phone() && vs.length ? `<button class="soft" data-list="1" aria-expanded="${S.list}">${S.list ? 'Hide list' : 'Show list'}</button>` : ''}</div>`;
-  if (!vs.length) return `${head}<p class="note">${S.range ? 'Try another hour, or <button class="link" data-any="1">look at any time</button>.' : 'Try another day.'}</p>`;
+  const rows = S.venues.map((v) => ({ v, day: all(v.id), f: free(v.id) })).filter((x) => x.day.length)
+    .sort((a, b) => Boolean(b.f.length) - Boolean(a.f.length) || starred(b.v.id) - starred(a.v.id) || (a.f[0] ?? a.day[0]).at - (b.f[0] ?? b.day[0]).at || b.f.length - a.f.length);
+  const n = rows.filter((x) => x.f.length).length;
+  const head = `<div class="ch"><div><h1>${n ? `${plural(n, 'sauna')} with space` : 'No saunas with space'}</h1><p>${region ? `${esc(where)}, ${dayWord()}` : dayWord().replace(/^./, (c) => c.toUpperCase())}${S.need > 1 ? `, for ${S.need}` : ''}${region ? '<br><a href="/">See all of London</a>' : ''}</p></div>${phone() && rows.length ? `<button class="soft" data-list="1" aria-expanded="${S.list}">${S.list ? 'Hide list' : 'Show list'}</button>` : ''}</div>`;
+  if (!rows.length) return `${head}<p class="note">Try another day.</p>`;
   if (phone() && !S.list) return head;
-  return `${head}<div class="scroll list">${vs.map(({ v, f }) => {
+  return `${head}<div class="scroll list">${rows.map(({ v, f }) => {
     const p = f.map((s) => s.price).filter((x) => x > 0);
-    return `<button data-sel="${v.id}"><span><b>${esc(v.name)} ${star(v)}</b><small>${f[0].start_local}${f.length > 1 ? ` and ${f.length - 1} more` : ''}</small></span><span class="p">${p.length ? `${new Set(p).size > 1 ? 'from ' : ''}${money(Math.min(...p))}` : ''}</span></button>`;
+    return `<button data-sel="${v.id}"${f.length ? '' : ' class="gone"'}><span><b>${esc(v.name)} ${star(v)}</b><small>${f.length ? `${f[0].start_local}${f.length > 1 ? ` and ${f.length - 1} more` : ''}` : 'Full'}</small></span><span class="p">${p.length ? `${new Set(p).size > 1 ? 'from ' : ''}${money(Math.min(...p))}` : ''}</span></button>`;
   }).join('')}</div>`;
 }
 function venueCard(v) {
-  const day = all(v.id), show = matching(v.id), hidden = day.length - show.length;
-  if (!show.some((s) => s.session_id === S.pick && open(s))) S.pick = null;
-  const cur = show.find((s) => s.session_id === S.pick);
+  const day = all(v.id);
+  if (!day.some((s) => s.session_id === S.pick && open(s))) S.pick = null;
+  const cur = day.find((s) => s.session_id === S.pick);
   const next = S.dates.find((d) => d > S.date && all(v.id, d).some(open));
-  const jump = next ? ` <button class="link" data-day="${next}" data-any="1">Next space ${fmt(next, { weekday: 'short', day: 'numeric', month: 'short' })}</button>` : '';
+  const jump = next ? ` <button class="link" data-day="${next}">Next space ${fmt(next, { weekday: 'short', day: 'numeric', month: 'short' })}</button>` : '';
   const body = !v.last_ok && !day.length ? '<p class="note">This sauna couldn\'t be checked just now. Its own site will have the times.</p>'
     : !day.length ? `<p class="note">No sessions ${dayWord()}.${jump}</p>`
-    : !show.length ? `<p class="note">Nothing starts ${whenText().replace(/, /, ' between ').replace(' to ', ' and ')}.</p>`
-    : `<div class="rows" role="group" aria-label="Session times">${show.map((s) => {
+    : `<div class="rows" role="group" aria-label="Session times">${day.map((s) => {
       const pct = Math.min(100, (s.left / s.capacity) * 100), low = open(s) && (s.left <= 3 || pct < 20);
       return `<button class="row${low ? ' low' : ''}" data-pick="${esc(s.session_id)}" aria-pressed="${s === cur}" ${open(s) ? '' : 'disabled'} title="${esc(s.name)}"><b>${s.start_local}</b><span class="bar"><i style="width:${pct}%"></i></span><span>${s.left ? `${s.left} left` : 'Full'}</span><span class="p">${money(s.price)}</span></button>`;
     }).join('')}</div>`;
   return `<div class="ch"><div><h1>${esc(v.name)}${starButton(v)}</h1><p>${esc(v.address)}</p></div><button class="x" data-close="1" aria-label="Back to all saunas"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button></div>
-    <div class="scroll">${S.silent.has(v.id) && day.length ? '<p class="warn">This sauna\'s calendar has shown no bookings for weeks, so its spaces may be wrong.</p>' : ''}${body}${hidden ? `<button class="link all" data-any="1">Show all ${day.length} times ${dayWord()}</button>` : ''}</div>
+    <div class="scroll">${S.silent.has(v.id) && day.length ? '<p class="warn">This sauna\'s calendar has shown no bookings for weeks, so its spaces may be wrong.</p>' : ''}${body}</div>
     <div class="cf"><a class="btn" href="${esc(bookingUrl(v.url, cur ? 'session' : 'venue'))}" data-book="${v.id}" data-kind="${cur ? 'session' : 'venue'}" target="_blank" rel="noopener">${cur ? `Book ${cur.start_local}${cur.price ? `, ${money(cur.price)}` : ''}` : 'Go to booking site'}</a>
     <p>${cur ? `Opens their site. Choose ${dayWord()}, ${cur.start_local} there.` : `<a href="/saunas#${v.id}">See when it's usually busy</a>`}</p></div>`;
 }
@@ -96,7 +83,7 @@ function venueCard(v) {
 // --- map ----------------------------------------------------------------------
 let map;
 const marks = new Map();
-const pad = () => (phone() ? { top: 190, bottom: S.sel ? Math.round(innerHeight * 0.46) : 120, left: 30, right: 30 } : { top: 150, bottom: 40, left: 420, right: 70 });
+const pad = () => (phone() ? { top: 190, bottom: S.sel || S.list ? Math.min(400, Math.round(innerHeight * 0.46)) + 30 : 120, left: 30, right: 30 } : { top: 150, bottom: 40, left: 420, right: 70 });
 const around = (vs) => { const x = vs.map((v) => v.lng), y = vs.map((v) => v.lat); return [[Math.min(...x) - 0.004, Math.min(...y) - 0.003], [Math.max(...x) + 0.004, Math.max(...y) + 0.003]]; };
 async function initMap() {
   const style = await get('https://tiles.openfreemap.org/styles/positron');
@@ -130,7 +117,7 @@ function drawPins() {
     const el = marks.get(v.id).getElement(), n = free(v.id).length;
     el.classList.toggle('none', !n);
     el.classList.toggle('on', v.id === S.sel);
-    el.setAttribute('aria-label', `${v.name}, ${n ? 'has space' : 'no space'} ${whenText()}`);
+    el.setAttribute('aria-label', `${v.name}, ${n ? 'has space' : 'no space'} ${dayWord()}`);
     el.setAttribute('aria-pressed', v.id === S.sel);
     el.dataset.rank = (v.id === S.sel ? 1e6 : 0) + (starred(v.id) ? 1e4 : 0) + (n ? 1e3 + n : 0);
   }
@@ -180,11 +167,9 @@ document.addEventListener('click', (e) => {
   if (d.sel) return select(d.sel, b.classList.contains('mk') ? 'map' : 'list');
   if (d.close) return select(S.sel);
   if (d.star) toggleStar(d.star);
-  if (d.any) S.range = null;
   if (d.day) { S.date = d.day; S.pick = null; track('filter', null, `day=+${S.dates.indexOf(d.day)}`); }
   if (d.need) S.need = Math.min(8, Math.max(1, S.need + Number(d.need)));
   if (d.need) track('filter', null, `people=${S.need}`);
-  if (d.hour) { tapHour(Number(d.hour)); track('filter', null, `time=${S.range ? S.range.join('-') : 'any'}`); }
   if (d.pick) S.pick = S.pick === d.pick ? null : d.pick;
   if (d.list) S.list = !S.list;
   if (Object.keys(d).length) draw();
