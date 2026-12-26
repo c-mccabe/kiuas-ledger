@@ -23,8 +23,6 @@ const open = (s) => s.left >= S.need;
 const all = (id, date = S.date) => (S.days[date]?.[id] ?? []).filter((s) => s.at > Date.now());
 const free = (id, date = S.date) => all(id, date).filter(open);
 const dayWord = (d = S.date) => (d === S.dates[0] ? 'today' : d === S.dates[1] ? 'tomorrow' : fmt(d, { weekday: 'long' }));
-// Few places left, by count or by share of the room.
-const isLow = (s) => open(s) && (s.left <= 3 || s.left / s.capacity < 0.2);
 const venueById = (id) => S.venues.find((v) => v.id === id);
 
 // --- when bar -----------------------------------------------------------------
@@ -50,22 +48,18 @@ function drawCard() {
   if (!box) return;
   // Redraws keep their place, and closing a sauna goes back to where the list was.
   if (was === now || !v) box.scrollTop = tops[now] ?? 0;
-  else { const row = $('.row[aria-pressed=true]', box); if (row) box.scrollTop = row.offsetTop - box.offsetTop - (box.clientHeight - row.offsetHeight) / 2; }
 }
-// Two sessions can start together (say, two rooms). The list shows the one with more space.
-const byTime = (day) => [...day.reduce((m, s) => ((m.get(s.start_local)?.left ?? -1) >= s.left ? m : m.set(s.start_local, s)), new Map()).values()].sort((a, b) => a.at - b.at);
-// Every sauna open that day with all its times: those with space, then the full ones.
+// Every sauna open that day: those with space, then the full ones. Choosing one shows its times.
 function listCard() {
   const rows = S.venues.map((v) => ({ v, day: all(v.id), f: free(v.id) })).filter((x) => x.day.length)
     .sort((a, b) => Boolean(b.f.length) - Boolean(a.f.length) || starred(b.v.id) - starred(a.v.id) || (a.f[0] ?? a.day[0]).at - (b.f[0] ?? b.day[0]).at || b.f.length - a.f.length);
   const n = rows.filter((x) => x.f.length).length;
-  const head = `<div class="ch"><div><h1>${n ? `${plural(n, 'sauna')} with space` : 'No saunas with space'}</h1><p>${region ? `${esc(where)}, ${dayWord()}` : dayWord().replace(/^./, (c) => c.toUpperCase())}${S.need > 1 ? `, for ${S.need}` : ''}${(S.list || !phone()) && rows.some((x) => x.f.some(isLow)) ? '. Red times are nearly full.' : ''}${region ? '<br><a href="/">See all of London</a>' : ''}</p></div>${phone() && rows.length ? `<button class="soft" data-list="1" aria-expanded="${S.list}">${S.list ? 'Hide times' : 'Show times'}</button>` : ''}</div>`;
+  const head = `<div class="ch"><div><h1>${n ? `${plural(n, 'sauna')} with space` : 'No saunas with space'}</h1><p>${region ? `${esc(where)}, ${dayWord()}` : dayWord().replace(/^./, (c) => c.toUpperCase())}${S.need > 1 ? `, for ${S.need}` : ''}${region ? '<br><a href="/">See all of London</a>' : ''}</p></div>${phone() && rows.length ? `<button class="soft" data-list="1" aria-expanded="${S.list}">${S.list ? 'Hide list' : 'Show list'}</button>` : ''}</div>`;
   if (!rows.length) return `${head}<p class="note">Try another day.</p>`;
   if (phone() && !S.list) return head;
-  return `${head}<div class="scroll list">${rows.map(({ v, day, f }) => {
-    const p = (f.length ? f : day).map((s) => s.price).filter((x) => x > 0);
-    return `<section${f.length ? '' : ' class="gone"'}><button class="name" data-sel="${v.id}"><b>${esc(v.name)} ${star(v)}</b><span class="p">${f.length ? '' : 'Full'}${f.length && p.length ? `${new Set(p).size > 1 ? 'from ' : ''}${money(Math.min(...p))}` : ''}</span></button>
-      <div class="times">${byTime(day).map((s) => `<button data-sel="${v.id}" data-at="${esc(s.session_id)}" class="${isLow(s) ? 'low' : ''}" ${open(s) ? '' : 'disabled'} aria-label="${esc(v.name)}, ${s.start_local}, ${s.left ? `${s.left} left` : 'full'}" title="${s.left ? `${s.left} left` : 'Full'}">${s.start_local}</button>`).join('')}</div></section>`;
+  return `${head}<div class="scroll list">${rows.map(({ v, f }) => {
+    const p = f.map((s) => s.price).filter((x) => x > 0);
+    return `<button data-sel="${v.id}"${f.length ? '' : ' class="gone"'}><span><b>${esc(v.name)} ${star(v)}</b><small>${f.length ? `${f[0].start_local}${f.length > 1 ? ` and ${f.length - 1} more` : ''}` : 'Full'}</small></span><span class="p">${p.length ? `${new Set(p).size > 1 ? 'from ' : ''}${money(Math.min(...p))}` : ''}</span></button>`;
   }).join('')}</div>`;
 }
 function venueCard(v) {
@@ -77,7 +71,7 @@ function venueCard(v) {
   const body = !v.last_ok && !day.length ? '<p class="note">This sauna couldn\'t be checked just now. Its own site will have the times.</p>'
     : !day.length ? `<p class="note">No sessions ${dayWord()}.${jump}</p>`
     : `<div class="rows" role="group" aria-label="Session times">${day.map((s) => {
-      const pct = Math.min(100, (s.left / s.capacity) * 100), low = isLow(s);
+      const pct = Math.min(100, (s.left / s.capacity) * 100), low = open(s) && (s.left <= 3 || pct < 20);
       return `<button class="row${low ? ' low' : ''}" data-pick="${esc(s.session_id)}" aria-pressed="${s === cur}" ${open(s) ? '' : 'disabled'} title="${esc(s.name)}"><b>${s.start_local}</b><span class="bar"><i style="width:${pct}%"></i></span><span>${s.left ? `${s.left} left` : 'Full'}</span><span class="p">${money(s.price)}</span></button>`;
     }).join('')}</div>`;
   return `<div class="ch"><div><h1>${esc(v.name)}${starButton(v)}</h1><p>${esc(v.address)}</p></div><button class="x" data-close="1" aria-label="Back to all saunas"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button></div>
@@ -153,12 +147,12 @@ function reveal(id) {
 
 // --- events ---------------------------------------------------------------------
 function draw() {
-  const f = document.activeElement, key = f?.closest?.('#when, #card') && Object.entries(f.dataset).at(-1);
+  const f = document.activeElement, key = f?.closest?.('#when, #card') && Object.entries(f.dataset)[0];
   drawWhen(); drawCard(); drawPins();
   if (key && !document.contains(f)) $(`#when [data-${key[0]}="${CSS.escape(key[1])}"], #card [data-${key[0]}="${CSS.escape(key[1])}"]`)?.focus({ preventScroll: true });
 }
-function select(id, via, session) {
-  S.sel = S.sel === id ? null : id; S.pick = session ?? null;
+function select(id, via) {
+  S.sel = S.sel === id ? null : id; S.pick = null;
   if (S.sel) track('venue_open', id, via);
   history.replaceState(null, '', S.sel ? `#${S.sel}` : location.pathname);
   draw();
@@ -170,7 +164,7 @@ document.addEventListener('click', (e) => {
   const b = e.target.closest('button');
   if (!b) return;
   const d = b.dataset;
-  if (d.sel) return select(d.sel, b.classList.contains('mk') ? 'map' : 'list', d.at);
+  if (d.sel) return select(d.sel, b.classList.contains('mk') ? 'map' : 'list');
   if (d.close) return select(S.sel);
   if (d.star) toggleStar(d.star);
   if (d.day) { S.date = d.day; S.pick = null; track('filter', null, `day=+${S.dates.indexOf(d.day)}`); }

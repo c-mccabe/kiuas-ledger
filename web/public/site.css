@@ -41,10 +41,7 @@ button,a{touch-action:manipulation}button:disabled{cursor:default}
 .x{flex:none;width:44px;height:44px;margin:-10px -12px 0 0;display:grid;place-items:center;border-radius:12px}.x svg{width:16px;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;fill:none}
 .soft{flex:none;height:44px;padding:0 14px;border-radius:11px;background:var(--soft);font-weight:500;transition:transform 140ms var(--ease)}
 .scroll{overflow-y:auto;overscroll-behavior:contain}
-.list{border-top:1px solid var(--line)}.list section{padding:6px 16px 14px;border-bottom:1px solid var(--line)}.list section:last-child{border:0}
-.name{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:44px;padding:0 4px}.gone .name b{color:#707070;font-weight:500}
-.times{display:grid;grid-template-columns:repeat(auto-fill,minmax(50px,1fr));gap:6px}.times button{height:36px;border-radius:9px;background:var(--soft);font-size:14px;font-weight:500;text-align:center}
-.times .low{color:var(--red)}.times button:disabled{background:none;color:#767676;font-weight:400;text-decoration:line-through}
+.list{border-top:1px solid var(--line);padding:4px 8px}.list button{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:56px;padding:7px 12px;border-radius:11px}.list .gone b{color:#707070;font-weight:500}
 .p{color:var(--mute);text-align:right;white-space:nowrap;font-size:14px}
 .rows{padding:4px 8px}.scroll .warn{margin:0 16px 8px}
 .row{display:grid;grid-template-columns:46px 1fr 56px 48px;gap:12px;align-items:center;width:100%;height:44px;padding:0 12px;border-radius:11px;font-size:14px}.row b{font-size:15px}
@@ -61,8 +58,7 @@ button,a{touch-action:manipulation}button:disabled{cursor:default}
 .small .pin{visibility:hidden}.small .dot{visibility:visible}
 .on .pin{background:var(--ink);color:#fff}.on{z-index:9!important}
 @media(hover:hover) and (pointer:fine){
- .days button:not([aria-pressed=true]):hover,.people button:not(:disabled):hover,.row:not(:disabled):not([aria-pressed=true]):hover,.x:hover{background:var(--soft)}
- .times button:not(:disabled):hover{background:#e2e2e2}.name:hover b{text-decoration:underline;text-underline-offset:3px}
+ .days button:not([aria-pressed=true]):hover,.people button:not(:disabled):hover,.list button:hover,.row:not(:disabled):not([aria-pressed=true]):hover,.x:hover{background:var(--soft)}
  .hot{z-index:10!important}.hot .pin{visibility:visible}.hot.none .pin{background:#fff}.hot:not(.on) .pin{box-shadow:0 0 0 2px var(--ink)}
 }
 
@@ -102,7 +98,7 @@ h3{font-size:17px;font-weight:600;margin:36px 0 14px}
  #hud{top:calc(8px + var(--st));left:8px;right:8px;flex-direction:column;gap:6px;align-items:stretch}
  #hud .top{width:auto;height:52px;padding:4px 4px 4px 16px}.panel{border-radius:16px}
  #when{width:auto;padding:6px}.r1{gap:4px}.days{gap:0}.people{padding-left:0}.people button{width:32px}.people span{min-width:28px;display:flex;align-items:center;justify-content:center}.people em{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.people svg{display:block}
- .r2{display:block}.r2 p{padding:0 6px}.r2 p span{display:inline}.hours span{height:36px;font-size:12px}.times button{height:40px}
+ .r2{display:block}.r2 p{padding:0 6px}.r2 p span{display:inline}.hours span{height:36px;font-size:12px}
  .maplibregl-ctrl-bottom-right .maplibregl-ctrl-group{display:none}
  #card{left:8px;right:8px;width:auto;top:auto;bottom:calc(26px + var(--sb));max-height:min(46%,400px)}
  .ch{padding:14px 16px 12px}.cf{padding:10px 12px}.cf p{margin-top:7px}
