@@ -46,7 +46,7 @@ if (isNew) {
   db.exec(execFileSync('node', [join(HERE, 'backfill-venue-days.mjs')], { maxBuffer: 1e8 }).toString());
 }
 
-const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png' };
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.svg': 'image/svg+xml' };
 const asset = (path) => {
   let f = join(PUBLIC, normalize(path));
   if (!extname(f)) f += '.html';

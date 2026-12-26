@@ -98,7 +98,7 @@ function summarise(sessions) {
 
 // ---- layout ---------------------------------------------------------------
 
-const nav = (page) => `<header class="${page === 'map' ? 'panel ' : ''}top" id="nav"><a class="brand" href="/">Sauna Finder</a><nav aria-label="Main"><a href="/"${page === 'map' ? ' aria-current="page"' : ''}>Map</a><a href="/saunas"${page === 'saunas' ? ' aria-current="page"' : ''}>Saunas</a></nav></header>`;
+const nav = (page) => `<header class="${page === 'map' ? 'panel ' : ''}top" id="nav"><a class="brand" href="/"><img src="/icon.svg" alt="" width="34" height="34">Sauna Finder</a><nav aria-label="Main"><a href="/"${page === 'map' ? ' aria-current="page"' : ''}>Map</a><a href="/saunas"${page === 'saunas' ? ' aria-current="page"' : ''}>Saunas</a></nav></header>`;
 
 const MAPLIBRE = 'https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl';
 
@@ -129,7 +129,8 @@ function layout({ site, path, title, description, jsonld, cls, attrs = '', head 
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}">
   <meta name="theme-color" content="#ffffff">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><ellipse cx='16' cy='25' rx='13' ry='5' fill='%2322292d'/><ellipse cx='14' cy='17' rx='9' ry='4.5' fill='%234d585e'/><ellipse cx='17' cy='10' rx='6' ry='3.5' fill='%23db6a2c'/></svg>">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&display=swap">
   ${head}<link rel="stylesheet" href="/site.css">${headTags({ site, path, title, description, jsonld })}
