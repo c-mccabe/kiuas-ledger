@@ -12,6 +12,7 @@ import { REGIONS, regionOf } from './regions.js';
 import { fullName, withNames } from './names.js';
 import { historyJson } from './history.js';
 import { datesFrom, sessionsOn } from './days.js';
+import { PAGES } from './about.js';
 
 const TZ = 'Europe/London';
 const DAYS_AHEAD = 7;
@@ -158,8 +159,9 @@ let footerLinks = '';
 function setFooter(venues) {
   const areas = Object.entries(AREAS).filter(([slug]) => venues.some((v) => v.area === slug));
   footerLinks = `
-    <nav aria-label="Saunas by area"><p><b>Saunas by area:</b> ${areas.map(([slug, a]) => `<a href="/areas/${slug}">${esc(a.name)}</a>`).join(' · ')} · <a href="/saunas">All saunas</a></p></nav>
-    <p>Counts come from each sauna's public booking page, checked every 15 minutes. Book on the sauna's own site. Sauna Finder isn't affiliated with any of them. Members-only and private sessions are left out. Visits are counted without cookies.</p>`;
+    ${areas.length ? `<nav aria-label="Saunas by area"><p><b>Saunas by area:</b> ${areas.map(([slug, a]) => `<a href="/areas/${slug}">${esc(a.name)}</a>`).join(' · ')} · <a href="/saunas">All saunas</a></p></nav>` : ''}
+    <p>Counts come from each sauna's public booking page, checked every 15 minutes. Book on the sauna's own site. Sauna Finder isn't affiliated with any of them. Members-only and private sessions are left out. Visits are counted without cookies.</p>
+    <p><a href="/privacy">Privacy</a> · <a href="/support">Support</a></p>`;
   return footerLinks;
 }
 
@@ -333,12 +335,19 @@ function notFound(request, env, venues) {
   return html(res.replace('<meta name="description"', '<meta name="robots" content="noindex">\n  <meta name="description"'), request, env, 404);
 }
 
+// Privacy and support. They still open when the database can't be read, just
+// without the footer's area links.
+async function aboutPage(path, request, env) {
+  setFooter(await loadVenues(env).catch(() => []));
+  return html(textPage({ site: siteUrl(env), path, ...PAGES[path] }), request, env);
+}
+
 async function sitemap(request, env) {
   const site = siteUrl(env);
   const venues = await loadVenues(env);
   const lastmod = venues.map((v) => v.last_scraped_at).filter(Boolean).sort().at(-1)?.slice(0, 10) ?? londonDate(new Date());
   const areas = Object.keys(AREAS).filter((slug) => venues.some((v) => v.area === slug));
-  const paths = ['/', '/saunas', ...areas.map((s) => `/areas/${s}`), ...venues.map((v) => `/saunas/${v.slug}`)];
+  const paths = ['/', '/saunas', ...Object.keys(PAGES), ...areas.map((s) => `/areas/${s}`), ...venues.map((v) => `/saunas/${v.slug}`)];
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${paths.map((p) => `  <url><loc>${site}${p}</loc><lastmod>${lastmod}</lastmod><changefreq>hourly</changefreq></url>`).join('\n')}
@@ -363,6 +372,8 @@ export async function handle(request, env) {
     if (pathname === '/sitemap.xml') return await sitemap(request, env);
     if (pathname === '/robots.txt') return robots(request, env);
     if (pathname === '/saunas' || pathname === '/saunas/') return await saunasPage(request, env);
+    const about = pathname.replace(/\/$/, '');
+    if (Object.hasOwn(PAGES, about)) return await aboutPage(about, request, env);
     let m = pathname.match(/^\/saunas\/([a-z0-9-]+)\/?$/);
     if (m) return await venuePage(m[1], request, env);
     m = pathname.match(/^\/areas\/([a-z0-9-]+)\/?$/);
