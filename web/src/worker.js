@@ -43,13 +43,14 @@ async function ingest(request, env) {
   }
   const at = run.scraped_at;
   // Compare the run with what's stored here rather than in SQL: one read of the
-  // coming week, where the statements below would each look up every session
+  // days it covers, where the statements below would each look up every session
   // again (D1's free tier allows 5M row reads a day). They still check for
   // themselves, so a row sent needlessly changes nothing.
   const cutoff = new Date(new Date(at).getTime() + 15 * 60000).toISOString();
+  const dates = [...new Set([...(run.dates ?? []), ...run.rows.map((r) => r.date)])].sort();
   const { results: stored } = await env.DB.prepare(`
-    SELECT venue_id, session_id, ${FIELDS.join(', ')} FROM sessions WHERE date >= ?1
-  `).bind(cutoff.slice(0, 10)).all();
+    SELECT venue_id, session_id, ${FIELDS.join(', ')} FROM sessions WHERE date >= ?1 AND date <= ?2
+  `).bind([cutoff.slice(0, 10), dates[0] ?? ''].sort()[1], dates.at(-1) ?? '').all();
   const keyOf = (r) => `${r.venue_id}|${r.session_id}`;
   const current = new Map(stored.map((s) => [keyOf(s), s]));
   const changed = run.rows.filter((r) => {
@@ -104,19 +105,23 @@ async function ingest(request, env) {
   }
   // Drop upcoming sessions that this run no longer lists (cancelled, or wrongly
   // recorded before), but only on venue-days the run actually returned rows for,
-  // so one failed page load doesn't wipe a day.
+  // so one failed page load doesn't wipe a day. For the venues in `complete` a
+  // later day without rows really is empty, e.g. closed since it was first listed.
   // (last_seen only moves when a row changes, so match on session ids.)
   const venueDays = [...new Set(run.rows.map((r) => `${r.venue_id}|${r.date}`))];
-  const listed = new Set(venueDays), seen = new Set(run.rows.map(keyOf));
-  const gone = stored.filter((s) => s.start_utc > cutoff && listed.has(`${s.venue_id}|${s.date}`) && !seen.has(keyOf(s)));
+  const today = londonDate(new Date(at));
+  const listed = new Set(venueDays), complete = new Set(run.complete), seen = new Set(run.rows.map(keyOf));
+  const gone = stored.filter((s) => s.start_utc > cutoff && !seen.has(keyOf(s))
+    && (listed.has(`${s.venue_id}|${s.date}`) || (s.date > today && complete.has(s.venue_id))));
   if (gone.length) {
     stmts.push(env.DB.prepare(`
       DELETE FROM sessions WHERE (venue_id, session_id) IN (SELECT value->>0, value->>1 FROM json_each(?1))
     `).bind(JSON.stringify(gone.map((s) => [s.venue_id, s.session_id]))));
   }
-  if (changed.length || gone.length) stmts.push(outdateDays(env, at));
+  // A session moved to another day outdates both days.
+  const outdated = new Set([...changed, ...gone, ...changed.map((r) => current.get(keyOf(r))).filter(Boolean)].map((s) => s.date));
+  if (outdated.size) stmts.push(outdateDays(env, at, [...outdated]));
   // Note which venues were read today, so averages can skip days a feed failed.
-  const today = londonDate(new Date(at));
   const readToday = venueDays.filter((k) => k.endsWith(`|${today}`)).map((k) => k.split('|')[0]);
   stmts.push(env.DB.prepare(`
     INSERT INTO venue_days (venue_id, date) SELECT value, ?1 FROM json_each(?2) WHERE true ON CONFLICT DO NOTHING
