@@ -10,14 +10,21 @@
 
 import { getJson, londonMidnightIso, session } from '../lib.mjs';
 
+const PAGE_SIZE = 100; // the API rejects anything larger with a 400
 const TYPES = ['course-class', 'fitness', 'retreat', 'special-event', 'special-event-new'];
 
 export async function scrape({ hostId, include, locationIds = [], strip }, { dates }) {
   const dayAfter = new Date(new Date(`${dates.at(-1)}T12:00:00Z`).getTime() + 86400e3).toISOString().slice(0, 10);
-  const q = new URLSearchParams({ fromDate: londonMidnightIso(dates[0]), toDate: londonMidnightIso(dayAfter), pageSize: '500', page: '0' });
+  const q = new URLSearchParams({ fromDate: londonMidnightIso(dates[0]), toDate: londonMidnightIso(dayAfter), pageSize: String(PAGE_SIZE) });
   for (const t of TYPES) q.append('sessionTypes[]', t);
   for (const id of locationIds) q.append('locationIds[]', String(id));
-  const { payload } = await getJson(`https://readonly-api.momence.com/host-plugins/host/${hostId}/host-schedule/sessions?${q}`);
+  const payload = [];
+  for (let page = 0, total = 1; page * PAGE_SIZE < total; page++) {
+    q.set('page', String(page));
+    const res = await getJson(`https://readonly-api.momence.com/host-plugins/host/${hostId}/host-schedule/sessions?${q}`);
+    payload.push(...res.payload);
+    total = res.pagination?.totalCount ?? 0;
+  }
   const keep = include ? new RegExp(include, 'i') : null;
   const drop = strip ? new RegExp(strip, 'i') : null;
   return payload
