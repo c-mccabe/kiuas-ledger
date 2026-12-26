@@ -8,6 +8,9 @@
 // link.wunderbook.com URL; `location` is the place text each card shows (it
 // separates the session name from the rest of the card).
 
+// Links open the session's day, not the session: the share links that do that
+// need an id the page doesn't show as text.
+
 import { fromLondon, newContext, session } from '../lib.mjs';
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -29,7 +32,7 @@ async function clickNode(page, re) {
   return true;
 }
 
-function parseDay(text, date, location) {
+function parseDay(text, date, { tenant, location }) {
   const list = text.slice(text.indexOf('Next Month') + 'Next Month'.length);
   const parts = list.split(/(\d\d:\d\d) - (\d\d:\d\d)/);
   const out = new Map();
@@ -49,6 +52,7 @@ function parseDay(text, date, location) {
       capacity: Number(count[2]),
       booked: Number(count[1]),
       price: Number(body.match(/£\s*([\d.]+)/)?.[1]),
+      url: `https://link.wunderbook.com/tenant?${new URLSearchParams({ tenantName: tenant, date })}`,
     }));
   }
   return out;
@@ -82,7 +86,7 @@ export async function scrape({ tenant, location }, { dates }) {
       const seen = new Map();
       for (let i = 0; i < 12; i++) {
         const before = seen.size;
-        for (const [k, v] of parseDay(await pageText(page), date, location)) seen.set(k, v);
+        for (const [k, v] of parseDay(await pageText(page), date, { tenant, location })) seen.set(k, v);
         if (i > 0 && seen.size === before) break;
         await page.mouse.move(600, 1200);
         await page.mouse.wheel(0, 1200);

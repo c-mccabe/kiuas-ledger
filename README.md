@@ -12,15 +12,15 @@ None of these venues shows a "X of Y booked" number for its regular sessions. A 
 | Sauna Social Club | Peckham | Bookee | nothing | `max_allowed`, `booked`, `waitlist` |
 | Community Sauna Baths | Hackney Wick, Stratford, Walthamstow, Camberwell, Peckham | Periode (Firebase) | price or "Waitlist"; "7 / 24" on events only | per-slot `available` (capacity) and `booked` |
 | Arc | Canary Wharf | Mariana Tek | spots left on some classes | `capacity`, `available_spot_count`, `waitlist_count` |
-| Hotdrop | Battersea | Arketa | nothing | `max_capacity`, `total_booked`, `waitlistLength` |
+| Hotdrop | Battersea | its own site | places left | `placesLeft`, `credits` |
 | Sauna & Plunge | Shoreditch | Momence (appointments) | nothing | reservations overlapping each start time, with attendee counts |
 | The Cabin Sauna | Clapham Common | LegitFit | nothing | `size`, `filledSlotCount` |
-| Pulse Club | Fulham, Putney | LegitFit | nothing | `size`, `filledSlotCount` |
+| Pulse Club | Fulham, Putney | Momence (class schedule) | spots left | `capacity`, `remainingSpots`, `fixedTicketPrice` |
 | Saunos | Regent's Canal, Islington | LegitFit | nothing | `size`, `filledSlotCount` |
 | Reset Sauna | Islington | Momence (class schedule) | spots left | `capacity`, `remainingSpots`, `fixedTicketPrice` |
 | Waking Dreams | Bethnal Green | Momence (class schedule) | spots left | `capacity`, `remainingSpots`, `fixedTicketPrice` |
 | Urban Heat | Camberwell | Momence (class schedule) | spots left | `capacity`, `remainingSpots`, `fixedTicketPrice` |
-| Innervisions Alchemy | South Bermondsey | Momence (class schedule) | spots left | `capacity`, `remainingSpots`, `fixedTicketPrice` |
+| Innervisions Alchemy | South Bermondsey | bookasession.org | nothing until nearly full | `effectiveCapacity`, `spotsRemaining` |
 | Arvo | Walthamstow | bookasession.org | spaces left | `effectiveCapacity`, `spotsRemaining` |
 | Old Kent Road Sauna | Peckham | bookasession.org | spaces left | `effectiveCapacity`, `spotsRemaining` |
 | Yogahome | Stoke Newington | Mindbody | spots left | `capacity`, `openings`, drop-in prices |
@@ -38,11 +38,11 @@ We looked at these and left them out for now:
 
 ## How each adapter works
 
-`src/adapters/<platform>.mjs` exports `scrape(config, { now, days, dates })` and returns sessions as `{ id, start, durationMin, name, capacity, booked, waitlist, price }`. `price` is the standard one-person price in pounds where the platform exposes it: Bookee `service_data.price`, Periode the product's `price` (pence, VAT included, i.e. the "Session" price the booking page shows), Momence `priceInCurrency` and `fixedTicketPrice`, Mindbody and Acuity the type's price, Lowlu the session's `price`. Mariana Tek, Arketa, LegitFit and bsport don't expose one, so those are blank.
+`src/adapters/<platform>.mjs` exports `scrape(config, { now, days, dates })` and returns sessions as `{ id, start, durationMin, name, capacity, booked, waitlist, price, url }`. `url` is the page that opens that exact session. It goes to the site as `book_url` (not to the CSV), and the Book button falls back to the venue's `url` without it. Temz links open the day rather than the session, and Revitalise has none: bsport's one-click links are untested for signed-in members. `price` is the standard one-person price in pounds where the platform exposes it: Bookee `service_data.price`, Periode the product's `price` (pence, VAT included, i.e. the "Session" price the booking page shows), Momence `priceInCurrency` and `fixedTicketPrice`, Mindbody and Acuity the type's price, Lowlu the session's `price`. Hotdrop charges credits, counted at £11 each. Mariana Tek, LegitFit, bookasession and bsport don't expose one, so those are blank.
 
 - **bookee**: the API sits behind an AWS WAF bot challenge. We load the widget in headless Chromium, wait for the WAF token in `localStorage`, then POST to `/api/embed/events` from inside the page for each date. This is the same approach as druid-sauna-tracker.
 - **periode**: the booking pages are a Firebase app. We load `minside.periode.no/bookinggroups/<merchant>/<group>/<date>` for each day, record the Firestore listen stream the page receives, and parse the `bookingManifests` and `dateSlots/.../slots/<date>` documents from it. Weekday and weekend products share saunas through a `parentProduct`, and the parent's slots are the source of truth; the products' own slot docs are often missing or stale. Where the parent's slots are whole sessions (1 to 1.5 hours), each one is a session start. Where they are a half-hour grid (`length` 0.5, e.g. Hackney Wick and weekends), a product holds `slotDelta + 1` consecutive half-hours, so a start is only valid if all of them exist, and spots left is the minimum free across them. Products with no parent use their own slots. If a page didn't deliver the parent docs, the day is retried once. Each page load uses its own browser context, because the Firebase SDK shares one connection between tabs and a second tab would get its data via IndexedDB instead of the stream we record. This is the slowest adapter, at one page load per site per day, with at most 4 at a time. `PERIODE_MAX_WAIT_MS` changes how long each page is given, and `PERIODE_DUMP=file.json` writes every Firestore document the pages delivered, for debugging.
-- **marianatek / arketa / legitfit / momence**: these are plain unauthenticated JSON or GraphQL endpoints that the venues' own widgets call.
+- **marianatek / hotdrop / legitfit / momence**: these are plain unauthenticated JSON or GraphQL endpoints that the venues' own widgets call.
 - **momence-schedule**: studios that embed Momence's class schedule read `readonly-api.momence.com/host-plugins/host/<hostId>/host-schedule/sessions`, which is public and returns capacity, remaining spots and price for every session. Find `hostId` by loading the booking page and watching for that request. Studios that also run yoga and so on get an `include` regex so only sauna sessions are kept.
 - **bookasession**: a Next.js app with no separate JSON API. The public page `bookasession.org/<slug>` server-renders the whole booking window (about 20 days) into its React Server Components payload, and each session instance there has `effectiveCapacity` and `spotsRemaining`. We fetch the page and pull the instance objects out with regexes; names come from the instance or its template, and locations from the instance, its schedule or its one-off date. Arvo also runs a studio, so its config keeps only the sauna's `locationIds`.
 - **mindbody**: the marketplace search API behind mindbody.io (`POST prod-mkt-gateway.mindbody.io/v1/search/class_times`, filtered by location `slug`) is public and returns `capacity` and `openings` for each class, plus purchase options; the price is the cheapest non-intro drop-in. Find a slug with `POST /v1/search/locations`. Only venues that sell sauna sessions as classes show up: FS8 and HOME don't, and Wellnest only lists a few guided rituals.
@@ -121,5 +121,5 @@ Notes:
 ## Adding a venue
 
 1. Load its booking page with devtools open (or a Playwright script that logs XHR responses) and find the request that returns the schedule.
-2. If the platform already has an adapter, find the ID: Bookee `url_prefix` and `region_id`, Periode booking-group IDs from the site's "Book" links, Mariana Tek `region` and `location` from the `classes` call, Arketa host ID from the `widget-api` URL, LegitFit profile ID or slug from `legitfit.com/p/timetable/<id>`, Momence board and service IDs. Add a line to `src/venues.mjs`.
+2. If the platform already has an adapter, find the ID: Bookee `url_prefix` and `region_id`, Periode booking-group IDs from the site's "Book" links, Mariana Tek `region` and `location` from the `classes` call, LegitFit profile ID or slug from `legitfit.com/p/timetable/<id>`, Momence board and service IDs. Add a line to `src/venues.mjs`.
 3. Otherwise, write `src/adapters/<platform>.mjs`.

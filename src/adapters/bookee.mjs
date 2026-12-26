@@ -1,10 +1,13 @@
 // Bookee (bookeeapp.com). The events API returns max_allowed and booked for every
 // session, but sits behind an AWS WAF bot challenge, so we load the real widget
 // in Chromium and call the API from inside the page with the WAF token it stores.
+//
+// config: { urlPrefix, regionId, page } — `page` is the venue's own page that
+// embeds the widget; it passes its #/class-detail route on to the widget.
 
 import { newContext, session } from '../lib.mjs';
 
-export async function scrape({ urlPrefix, regionId }, { dates }) {
+export async function scrape({ urlPrefix, regionId, page: bookPage }, { dates }) {
   const ctx = await newContext();
   try {
     const page = await ctx.newPage();
@@ -47,6 +50,7 @@ export async function scrape({ urlPrefix, regionId }, { dates }) {
           booked: e.booked,
           waitlist: e.waitlist,
           price: e.service_data?.price,
+          url: `${bookPage}#/class-detail/${e.id}/r/${regionId}`,
         }));
       }
     }

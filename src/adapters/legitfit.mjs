@@ -31,5 +31,6 @@ export async function scrape({ profileId }, { now, days }) {
     name: e.title,
     capacity: e.size,
     booked: e.filledSlotCount,
+    url: `https://legitfit.com/p/event/${e._id}`,
   }));
 }

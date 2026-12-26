@@ -15,9 +15,16 @@
 // the minimum over them. The child's own slots doc often isn't sent at all, so
 // start times are derived from the parent timeline.
 
+// The page also links every time it offers to that time's own booking page,
+// under the child product actually on sale that day. Those links are collected
+// for the sessions; one without a link gets the day's page instead.
+// `fromApp=1` is the flag Periode's own app sends. Without it the booking page
+// often opens with no time chosen.
+
 import { fromLondon, newContext, session } from '../lib.mjs';
 
-const BASE = 'https://minside.periode.no/bookinggroups';
+const SITE = 'https://minside.periode.no';
+const BASE = `${SITE}/bookinggroups`;
 const MAX_WAIT_MS = Number(process.env.PERIODE_MAX_WAIT_MS ?? 30_000);
 const SETTLE_MS = 5_000;
 
@@ -100,10 +107,24 @@ function parseInto(text, docs) {
   }
 }
 
+// Paths of the times on offer. The page draws them just after the documents
+// arrive, so wait until two looks agree.
+async function bookingLinks(page) {
+  let paths = [];
+  for (let i = 0; i < 6; i++) {
+    const now = await page.evaluate(() => [...document.querySelectorAll('a[href*="/booking/"]')].map((a) => new URL(a.href).pathname));
+    const found = now.filter((p) => /\/\d\d:\d\d$/.test(p));
+    if (found.length && found.length === paths.length) break;
+    paths = found;
+    await page.waitForTimeout(500);
+  }
+  return paths;
+}
+
 // Each load gets its own browser context: the Firestore SDK shares one
 // connection between tabs of the same origin, so a second tab in a shared
 // context gets its data via IndexedDB rather than its own (recorded) stream.
-async function loadDay(merchantId, groupId, date, docs) {
+async function loadDay(merchantId, groupId, date, docs, links) {
   const ctx = await newContext();
   await ctx.addInitScript(recordListenStream);
   const page = await ctx.newPage();
@@ -128,6 +149,7 @@ async function loadDay(merchantId, groupId, date, docs) {
     if (state.missing.includes('group')) throw new Error(`group ${groupId} not loaded for ${date}`);
     if (state.parentsMissing) console.warn(`periode ${groupId} ${date}: parent slot docs missing after ${MAX_WAIT_MS / 1000}s`);
     for (const [k, v] of local) docs.set(k, v);
+    for (const path of await bookingLinks(page)) links.add(path);
     return !state.parentsMissing;
   } finally {
     await ctx.close();
@@ -151,9 +173,10 @@ const NOT_SAUNA = /massage|treatment|reiki|osteopath|facial|therapy|bodywork|acu
 
 export async function scrape({ merchantId, groupIds }, { dates }) {
   const docs = new Map(); // "collection/id/..." → fields
+  const links = new Set(); // "/booking/<merchant>/<product>/<date>/<HH:MM>"
   await Promise.all(groupIds.flatMap((g) => dates.map((d) => withSlot(async () => {
     // The page sometimes stalls before sending the slot docs; one fresh retry fixes most.
-    if (!(await loadDay(merchantId, g, d, docs))) await loadDay(merchantId, g, d, docs);
+    if (!(await loadDay(merchantId, g, d, docs, links))) await loadDay(merchantId, g, d, docs, links);
   }))));
 
   if (process.env.PERIODE_DUMP) {
@@ -180,10 +203,21 @@ export async function scrape({ merchantId, groupIds }, { dates }) {
     return { capacity, booked: capacity - left, hours };
   };
 
+  const isMembers = (id) => /^members/i.test(manifest(id)?.name ?? '');
+  // The offered product at that time that sells this slot, public one first.
+  const bookingUrl = (groupId, mid, parentId, date, clock) => {
+    const offered = [...links].filter((p) => p.endsWith(`/${date}/${clock}`)).map((p) => p.split('/').at(-3))
+      .filter((id) => id === mid || (parentId && manifest(id)?.parentProduct?.id === parentId))
+      .sort((a, b) => isMembers(a) - isMembers(b) || (b === mid) - (a === mid));
+    const path = offered.length ? `/booking/${merchantId}/${offered[0]}/${date}/${clock}` : `/bookinggroups/${merchantId}/${groupId}/${date}`;
+    return `${SITE}${path}?fromApp=1`;
+  };
+
   const rows = new Map();
-  const add = (key, m, date, time, counts, hours) => {
+  const add = (key, m, date, time, counts, hours, groupId, mid) => {
     if (rows.has(key)) return;
     const hh = Math.floor(time), mm = Math.round((time - hh) * 60);
+    const clock = [hh, mm].map((n) => String(n).padStart(2, '0')).join(':');
     rows.set(key, session({
       id: key,
       start: fromLondon(date, hh, mm),
@@ -194,6 +228,7 @@ export async function scrape({ merchantId, groupIds }, { dates }) {
       // The product's price is in pence, VAT included: the "Session" price the
       // booking page shows (members' and concession prices are in `discounts`).
       price: Number.isFinite(m.price) ? m.price / 100 : null,
+      url: bookingUrl(groupId, mid, m.parentProduct?.id, date, clock),
     }));
   };
   for (const groupId of groupIds) {
@@ -202,7 +237,7 @@ export async function scrape({ merchantId, groupIds }, { dates }) {
     // Members-only products often share a parent with the public one; list
     // the public one first so shared slots get its name.
     const manifestIds = (group.columns ?? []).flatMap((c) => c.manifests ?? []).map((m) => m.manifestId)
-      .sort((a, b) => /^members/i.test(manifest(a)?.name ?? '') - /^members/i.test(manifest(b)?.name ?? ''));
+      .sort((a, b) => isMembers(a) - isMembers(b));
     for (const mid of manifestIds) {
       const m = manifest(mid);
       if (!m || m.archived || NOT_SAUNA.test(m.name)) continue;
@@ -211,7 +246,7 @@ export async function scrape({ merchantId, groupIds }, { dates }) {
         if (!parentId) {
           // Standalone product: its own slots carry the counts.
           for (const s of slotsDoc(mid, date)) {
-            add(`${mid}:${date}:${s.time}`, m, date, s.time, { capacity: s.available, booked: s.booked }, s.length ?? m.length);
+            add(`${mid}:${date}:${s.time}`, m, date, s.time, { capacity: s.available, booked: s.booked }, s.length ?? m.length, groupId, mid);
           }
           continue;
         }
@@ -228,7 +263,7 @@ export async function scrape({ merchantId, groupIds }, { dates }) {
         // hours it needs are open.
         for (const { time } of parentSlots) {
           const counts = spanCounts(parentId, date, time, span);
-          if (counts) add(`${parentId}:${date}:${time}`, m, date, time, counts, counts.hours);
+          if (counts) add(`${parentId}:${date}:${time}`, m, date, time, counts, counts.hours, groupId, mid);
         }
       }
     }
