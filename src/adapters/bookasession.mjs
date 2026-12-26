@@ -41,6 +41,8 @@ async function laterSessions(slug, lastDate) {
         const res = await fetch(url, { method: 'POST', headers, body: body.replace(/"offset":\d+/, `"offset":${offset}`) });
         if (!res.ok) throw new Error(`bookasession sessions from ${offset}: HTTP ${res.status}`);
         const text = await res.text();
+        // The action answers 200 even when it fails; don't pass that off as empty days.
+        if (!text.includes('"success":true')) throw new Error(`bookasession sessions from ${offset}: ${text.slice(0, 200)}`);
         out.push(text);
         const starts = [...text.matchAll(/"start_time":"(\d{4}-\d\d-\d\d)/g)].map((m) => m[1]);
         if (starts.length < step || starts.at(-1) > lastDate) break;
