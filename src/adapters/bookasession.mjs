@@ -5,7 +5,7 @@
 // objects out of the payload. No auth needed.
 //
 // A venue with many sessions renders only the first 60. The page asks for the
-// rest 200 at a time once someone opens a later day, so for those (`paged`) we
+// rest 200 at a time after "Show more sessions", so for those (`paged`) we
 // do that in Chromium and repeat its request until the dates are covered.
 //
 // config: { slug, locationIds?: [ids], durationMin?, paged? } — venues with a
@@ -31,7 +31,7 @@ async function laterSessions(slug, lastDate) {
     const asked = page.waitForRequest(isList, { timeout: 30_000 });
     asked.catch(() => {}); // awaited below
     await page.goto(`https://bookasession.org/${slug}`, { waitUntil: 'networkidle', timeout: 60_000 });
-    await page.getByRole('button', { name: 'Next', exact: true }).first().click();
+    await page.getByRole('button', { name: 'Show more sessions' }).first().click();
     const req = await asked;
     const headers = Object.fromEntries(Object.entries(await req.allHeaders()).filter(([k]) => /^(accept|content-type|next-)/.test(k)));
     return await page.evaluate(async ({ url, headers, body, lastDate }) => {
