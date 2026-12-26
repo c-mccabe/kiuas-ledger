@@ -13,6 +13,7 @@
 import { regionOf } from './regions.js';
 import { withNames } from './names.js';
 import { COUNTED, historyJson } from './history.js';
+import { datesFrom, outdateDays, sessionsOn } from './days.js';
 
 const TZ = 'Europe/London';
 const londonDate = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: TZ }).format(d);
@@ -20,6 +21,9 @@ const londonDate = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: TZ }).for
 // D1 counts every statement against a per-invocation limit, so rows go in as
 // one JSON parameter per chunk and SQLite's json_each unpacks them.
 const CHUNK = 400;
+
+// What a session row holds besides its key and first/last_seen.
+const FIELDS = ['start_utc', 'date', 'weekday', 'start_local', 'duration_min', 'name', 'capacity', 'booked', 'waitlist', 'price'];
 
 const json = (data, status = 200, maxAge = 0) => new Response(JSON.stringify(data), {
   status,
@@ -38,6 +42,20 @@ async function ingest(request, env) {
     return json({ error: 'expected {scraped_at, venues, rows}' }, 400);
   }
   const at = run.scraped_at;
+  // Compare the run with what's stored here rather than in SQL: one read of the
+  // coming week, where the statements below would each look up every session
+  // again (D1's free tier allows 5M row reads a day). They still check for
+  // themselves, so a row sent needlessly changes nothing.
+  const cutoff = new Date(new Date(at).getTime() + 15 * 60000).toISOString();
+  const { results: stored } = await env.DB.prepare(`
+    SELECT venue_id, session_id, ${FIELDS.join(', ')} FROM sessions WHERE date >= ?1
+  `).bind(cutoff.slice(0, 10)).all();
+  const keyOf = (r) => `${r.venue_id}|${r.session_id}`;
+  const current = new Map(stored.map((s) => [keyOf(s), s]));
+  const changed = run.rows.filter((r) => {
+    const s = current.get(keyOf(r));
+    return r.minutes_to_start >= -15 && !(s && FIELDS.every((f) => (r[f] ?? null) === s[f]));
+  });
   const stmts = [
     env.DB.prepare(`
       INSERT INTO venues (id, venue, site, platform, address, lat, lng, url, last_scraped_at, last_ok, last_error)
@@ -50,8 +68,8 @@ async function ingest(request, env) {
         last_scraped_at = excluded.last_scraped_at, last_ok = excluded.last_ok, last_error = excluded.last_error
     `).bind(at, JSON.stringify(run.venues)),
   ];
-  for (let i = 0; i < run.rows.length; i += CHUNK) {
-    const chunk = JSON.stringify(run.rows.slice(i, i + CHUNK));
+  for (let i = 0; i < changed.length; i += CHUNK) {
+    const chunk = JSON.stringify(changed.slice(i, i + CHUNK));
     // Runs every 15 minutes and most sessions don't change between runs, so
     // only write what changed (D1's free tier allows 100k row writes a day).
     // A snapshot is kept when the numbers differ from the session's current
@@ -89,14 +107,14 @@ async function ingest(request, env) {
   // so one failed page load doesn't wipe a day.
   // (last_seen only moves when a row changes, so match on session ids.)
   const venueDays = [...new Set(run.rows.map((r) => `${r.venue_id}|${r.date}`))];
-  const seen = run.rows.map((r) => `${r.venue_id}|${r.session_id}`);
-  const cutoff = new Date(new Date(at).getTime() + 15 * 60000).toISOString();
-  stmts.push(env.DB.prepare(`
-    DELETE FROM sessions
-    WHERE start_utc > ?1 AND date >= substr(?1, 1, 10)
-      AND (venue_id || '|' || date) IN (SELECT value FROM json_each(?2))
-      AND (venue_id || '|' || session_id) NOT IN (SELECT value FROM json_each(?3))
-  `).bind(cutoff, JSON.stringify(venueDays), JSON.stringify(seen)));
+  const listed = new Set(venueDays), seen = new Set(run.rows.map(keyOf));
+  const gone = stored.filter((s) => s.start_utc > cutoff && listed.has(`${s.venue_id}|${s.date}`) && !seen.has(keyOf(s)));
+  if (gone.length) {
+    stmts.push(env.DB.prepare(`
+      DELETE FROM sessions WHERE (venue_id, session_id) IN (SELECT value->>0, value->>1 FROM json_each(?1))
+    `).bind(JSON.stringify(gone.map((s) => [s.venue_id, s.session_id]))));
+  }
+  if (changed.length || gone.length) stmts.push(outdateDays(env, at));
   // Note which venues were read today, so averages can skip days a feed failed.
   const today = londonDate(new Date(at));
   const readToday = venueDays.filter((k) => k.endsWith(`|${today}`)).map((k) => k.split('|')[0]);
@@ -111,21 +129,22 @@ async function ingest(request, env) {
 // `?lite` leaves out the next-7-days stats, for pages that load the days anyway.
 async function venues(url, env) {
   const now = new Date();
-  const until = londonDate(new Date(now.getTime() + 6 * 86400e3));
   const { results: vs } = await env.DB.prepare(`SELECT * FROM venues ORDER BY venue, site`).all();
   const lite = url.searchParams.has('lite');
-  const { results: stats } = lite ? { results: [] } : await env.DB.prepare(`
-    SELECT venue_id,
-           count(*) AS sessions,
-           sum(capacity) AS capacity,
-           sum(min(booked, capacity)) AS booked,
-           sum(booked >= capacity) AS full_sessions,
-           min(CASE WHEN booked < capacity THEN start_utc END) AS next_open_utc
-    FROM sessions
-    WHERE start_utc >= ?1 AND date >= substr(?1, 1, 10) AND date <= ?2 AND capacity > 0
-    GROUP BY venue_id
-  `).bind(now.toISOString(), until).all();
-  const byId = Object.fromEntries(stats.map((s) => [s.venue_id, s]));
+  const byId = {};
+  if (!lite) {
+    for (const { sessions } of await sessionsOn(env, datesFrom(londonDate(now), 7))) {
+      for (const s of sessions) {
+        if (s.start_utc < now.toISOString()) continue;
+        const v = (byId[s.venue_id] ??= { venue_id: s.venue_id, sessions: 0, capacity: 0, booked: 0, full_sessions: 0, next_open_utc: null });
+        v.sessions += 1;
+        v.capacity += s.capacity;
+        v.booked += Math.min(s.booked, s.capacity);
+        if (s.booked >= s.capacity) v.full_sessions += 1;
+        else v.next_open_utc ??= s.start_utc; // sessions come in time order
+      }
+    }
+  }
   return json({
     now: now.toISOString(),
     venues: withNames(vs).map((v) => ({ ...v, region: regionOf(v.address), last_ok: !!v.last_ok, ...(lite ? {} : { upcoming: byId[v.id] ?? null }) })),
@@ -135,12 +154,8 @@ async function venues(url, env) {
 async function day(url, env) {
   const date = url.searchParams.get('date') ?? londonDate(new Date());
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return json({ error: 'date must be YYYY-MM-DD' }, 400);
-  const { results } = await env.DB.prepare(`
-    SELECT venue_id, session_id, start_utc, start_local, duration_min, name, capacity, booked, waitlist, price, last_seen
-    FROM sessions WHERE date = ?1 AND capacity > 0
-    ORDER BY start_utc, venue_id
-  `).bind(date).all();
-  return json({ date, sessions: results }, 200, 60);
+  const [found] = await sessionsOn(env, [date]);
+  return json(found, 200, 60);
 }
 
 async function pattern(id, env) {

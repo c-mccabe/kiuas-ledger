@@ -24,4 +24,4 @@ const rows = [...days].sort().map((d) => `('${d.replace('|', "','")}')`);
 for (let i = 0; i < rows.length; i += 500) {
   console.log(`INSERT INTO venue_days (venue_id, date) VALUES\n${rows.slice(i, i + 500).join(',\n')}\nON CONFLICT DO NOTHING;`);
 }
-console.log(`DELETE FROM cache WHERE key = 'history';`);
+console.log(`DELETE FROM cache WHERE key LIKE 'history%';`);

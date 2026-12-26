@@ -11,6 +11,7 @@
 import { REGIONS, regionOf } from './regions.js';
 import { fullName, withNames } from './names.js';
 import { historyJson } from './history.js';
+import { datesFrom, sessionsOn } from './days.js';
 
 const TZ = 'Europe/London';
 const DAYS_AHEAD = 7;
@@ -75,15 +76,11 @@ async function loadVenues(env) {
 const fmtPrice = (p) => `£${Number.isInteger(p) ? p : p.toFixed(2)}`;
 
 async function loadUpcoming(env, ids) {
-  const now = new Date();
-  const until = londonDate(new Date(now.getTime() + (DAYS_AHEAD - 1) * 86400e3));
-  const where = ids ? `AND venue_id IN (SELECT value FROM json_each(?3))` : '';
-  const stmt = env.DB.prepare(`
-    SELECT venue_id, start_utc, date, start_local, duration_min, name, capacity, booked, price
-    FROM sessions WHERE start_utc >= ?1 AND date >= substr(?1, 1, 10) AND date <= ?2 AND capacity > 0 ${where}
-    ORDER BY start_utc
-  `);
-  const { results } = await (ids ? stmt.bind(now.toISOString(), until, JSON.stringify(ids)) : stmt.bind(now.toISOString(), until)).all();
+  const now = new Date().toISOString();
+  const days = await sessionsOn(env, datesFrom(londonDate(new Date(now)), DAYS_AHEAD));
+  const results = days.flatMap(({ date, sessions }) => sessions
+    .filter((s) => s.start_utc >= now && (!ids || ids.includes(s.venue_id)))
+    .map((s) => ({ ...s, date })));
   return results
     .filter((s) => !MEMBERS.test(s.name ?? ''))
     .map((s) => ({ ...s, left: Math.max(0, s.capacity - s.booked) }));
