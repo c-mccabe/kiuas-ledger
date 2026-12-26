@@ -4,12 +4,15 @@
 //   POST /api/ingest                      one scraper run (bearer INGEST_TOKEN)
 //   GET  /api/venues                      venues + next-7-days stats
 //   GET  /api/day?date=YYYY-MM-DD         every session on a London date
+//   GET  /api/history                     how booked each sauna usually is
 //   GET  /api/venues/:id/pattern          avg fill by weekday x hour, past sessions
 //   GET  /api/curve?venue=..&session=..   booking curve of one session
 //   POST /api/e                           one analytics event from the page (no cookies)
 //   GET  /api/stats?days=30               usage summary (bearer STATS_TOKEN)
 
 import { regionOf } from './regions.js';
+import { withNames } from './names.js';
+import { COUNTED, historyJson } from './history.js';
 
 const TZ = 'Europe/London';
 const londonDate = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: TZ }).format(d);
@@ -90,20 +93,28 @@ async function ingest(request, env) {
   const cutoff = new Date(new Date(at).getTime() + 15 * 60000).toISOString();
   stmts.push(env.DB.prepare(`
     DELETE FROM sessions
-    WHERE start_utc > ?1
+    WHERE start_utc > ?1 AND date >= substr(?1, 1, 10)
       AND (venue_id || '|' || date) IN (SELECT value FROM json_each(?2))
       AND (venue_id || '|' || session_id) NOT IN (SELECT value FROM json_each(?3))
   `).bind(cutoff, JSON.stringify(venueDays), JSON.stringify(seen)));
+  // Note which venues were read today, so averages can skip days a feed failed.
+  const today = londonDate(new Date(at));
+  const readToday = venueDays.filter((k) => k.endsWith(`|${today}`)).map((k) => k.split('|')[0]);
+  stmts.push(env.DB.prepare(`
+    INSERT INTO venue_days (venue_id, date) SELECT value, ?1 FROM json_each(?2) WHERE true ON CONFLICT DO NOTHING
+  `).bind(today, JSON.stringify(readToday)));
   const results = await env.DB.batch(stmts);
   const written = results.reduce((n, r) => n + (r.meta?.rows_written ?? 0), 0);
   return json({ ok: true, venues: run.venues.length, rows: run.rows.length, rows_written: written });
 }
 
-async function venues(env) {
+// `?lite` leaves out the next-7-days stats, for pages that load the days anyway.
+async function venues(url, env) {
   const now = new Date();
   const until = londonDate(new Date(now.getTime() + 6 * 86400e3));
   const { results: vs } = await env.DB.prepare(`SELECT * FROM venues ORDER BY venue, site`).all();
-  const { results: stats } = await env.DB.prepare(`
+  const lite = url.searchParams.has('lite');
+  const { results: stats } = lite ? { results: [] } : await env.DB.prepare(`
     SELECT venue_id,
            count(*) AS sessions,
            sum(capacity) AS capacity,
@@ -111,13 +122,13 @@ async function venues(env) {
            sum(booked >= capacity) AS full_sessions,
            min(CASE WHEN booked < capacity THEN start_utc END) AS next_open_utc
     FROM sessions
-    WHERE start_utc >= ?1 AND date <= ?2 AND capacity > 0
+    WHERE start_utc >= ?1 AND date >= substr(?1, 1, 10) AND date <= ?2 AND capacity > 0
     GROUP BY venue_id
   `).bind(now.toISOString(), until).all();
   const byId = Object.fromEntries(stats.map((s) => [s.venue_id, s]));
   return json({
     now: now.toISOString(),
-    venues: vs.map((v) => ({ ...v, region: regionOf(v.address), last_ok: !!v.last_ok, upcoming: byId[v.id] ?? null })),
+    venues: withNames(vs).map((v) => ({ ...v, region: regionOf(v.address), last_ok: !!v.last_ok, ...(lite ? {} : { upcoming: byId[v.id] ?? null }) })),
   }, 200, 60);
 }
 
@@ -139,10 +150,10 @@ async function pattern(id, env) {
            avg(min(booked, capacity) * 1.0 / capacity) AS fill,
            avg(booked) AS people,
            count(*) AS sessions
-    FROM sessions
-    WHERE venue_id = ?1 AND start_utc < ?2 AND capacity > 0
+    FROM sessions s
+    WHERE s.venue_id = ?2 AND ${COUNTED}
     GROUP BY weekday, hour
-  `).bind(id, new Date().toISOString()).all();
+  `).bind(new Date().toISOString(), id).all();
   return json({ venue_id: id, cells: results }, 200, 300);
 }
 
@@ -235,7 +246,8 @@ export default {
       if (pathname === '/api/ingest' && request.method === 'POST') return await ingest(request, env);
       if (pathname === '/api/e' && request.method === 'POST') return await track(request, env);
       if (request.method !== 'GET') return json({ error: 'method not allowed' }, 405);
-      if (pathname === '/api/venues') return await venues(env);
+      if (pathname === '/api/venues') return await venues(url, env);
+      if (pathname === '/api/history') return new Response(await historyJson(env), { headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'public, max-age=900' } });
       if (pathname === '/api/day') return await day(url, env);
       if (pathname === '/api/curve') return await curve(url, env);
       if (pathname === '/api/stats') return await stats(url, request, env);

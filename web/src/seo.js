@@ -1,15 +1,16 @@
-// Server-rendered pages for search engines and link previews. The timetable
-// is drawn by app.js, so crawlers see little of it; these pages carry the same
-// data as plain HTML, one per sauna and one per region.
+// Server-rendered pages. The map and the Saunas page are drawn in the browser
+// (public/map.js, public/saunas.js); the server sends each with a plain-HTML
+// list in place, for search engines, link previews and slow connections.
 //
-//   /                 the timetable app (app.html) for all of London, with
-//                     region tabs and a server-rendered list of its saunas
-//   /areas/:slug      the same app filtered to one region
-//   /saunas           every sauna, grouped by area
-//   /saunas/:slug     one sauna: sessions with space this week, typical times
+//   /                 the map, for all of London
+//   /areas/:slug      the map for one region
+//   /saunas           every sauna and how busy it usually is
+//   /saunas/:slug     one sauna: this week's sessions, prices, busy times
 //   /sitemap.xml, /robots.txt
 
 import { REGIONS, regionOf } from './regions.js';
+import { fullName, withNames } from './names.js';
+import { historyJson } from './history.js';
 
 const TZ = 'Europe/London';
 const DAYS_AHEAD = 7;
@@ -19,21 +20,10 @@ const fmtDay = (d) => new Intl.DateTimeFormat('en-GB', { timeZone: TZ, weekday: 
 const fmtDayShort = (d) => new Intl.DateTimeFormat('en-GB', { timeZone: TZ, weekday: 'short', day: 'numeric', month: 'short' }).format(d);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
-const slugify = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-
-// Same rule as app.js: members-only slots aren't bookable by the public.
+// Same rule as map.js: members-only slots aren't bookable by the public.
 const MEMBERS = /\bmembers\b|\bprivate (booking|hire)\b/i;
 
-const SHORT = {
-  'Community Sauna Baths': 'Community Sauna',
-  'Druid Street Saunas': 'Druid Street',
-  'The Cabin Sauna': 'The Cabin',
-};
-
 const AREAS = REGIONS;
-
-const fullName = (v) => `${v.venue} ${v.site}`;
-const venueSlug = (v) => slugify(fullName(v));
 
 function bookingUrl(url, content) {
   try {
@@ -78,7 +68,7 @@ function html(body, request, env, status = 200) {
 
 async function loadVenues(env) {
   const { results } = await env.DB.prepare(`SELECT * FROM venues ORDER BY venue, site`).all();
-  return results.map((v) => ({ ...v, slug: venueSlug(v), area: regionOf(v.address) }));
+  return withNames(results).map((v) => ({ ...v, area: regionOf(v.address) }));
 }
 
 // Upcoming public sessions for the next week, optionally for some venues only.
@@ -90,24 +80,13 @@ async function loadUpcoming(env, ids) {
   const where = ids ? `AND venue_id IN (SELECT value FROM json_each(?3))` : '';
   const stmt = env.DB.prepare(`
     SELECT venue_id, start_utc, date, start_local, duration_min, name, capacity, booked, price
-    FROM sessions WHERE start_utc >= ?1 AND date <= ?2 AND capacity > 0 ${where}
+    FROM sessions WHERE start_utc >= ?1 AND date >= substr(?1, 1, 10) AND date <= ?2 AND capacity > 0 ${where}
     ORDER BY start_utc
   `);
   const { results } = await (ids ? stmt.bind(now.toISOString(), until, JSON.stringify(ids)) : stmt.bind(now.toISOString(), until)).all();
   return results
     .filter((s) => !MEMBERS.test(s.name ?? ''))
     .map((s) => ({ ...s, left: Math.max(0, s.capacity - s.booked) }));
-}
-
-async function loadPattern(env, id) {
-  const { results } = await env.DB.prepare(`
-    SELECT weekday, CAST(substr(start_local, 1, 2) AS INTEGER) AS hour,
-           avg(min(booked, capacity) * 1.0 / capacity) AS fill, count(*) AS sessions
-    FROM sessions
-    WHERE venue_id = ?1 AND start_utc < ?2 AND capacity > 0 AND coalesce(name, '') NOT LIKE '%members%' AND coalesce(name, '') NOT LIKE '%private booking%'
-    GROUP BY weekday, hour
-  `).bind(id, new Date().toISOString()).all();
-  return results;
 }
 
 function summarise(sessions) {
@@ -122,50 +101,12 @@ function summarise(sessions) {
 
 // ---- layout ---------------------------------------------------------------
 
-const PAGE_CSS = `
-.page { max-width: 980px; margin: 0 auto; padding: 0 28px 48px; }
-.crumbs { margin: 26px 0 0; font-size: 13.5px; color: var(--stone-3); }
-.crumbs a { color: inherit; }
-.page h1 { font-size: clamp(30px, 4.6vw, 46px); line-height: 1.04; letter-spacing: -0.03em; font-weight: 800; margin: 10px 0 12px; text-wrap: balance; }
-.page h2 { font-size: 20px; letter-spacing: -0.01em; margin: 34px 0 10px; }
-.page p { max-width: 68ch; }
-.page a { color: var(--plunge); text-underline-offset: 3px; }
-.page .btn { color: var(--plunge-ink); }
-.facts { display: flex; flex-wrap: wrap; gap: 8px 22px; padding: 0; list-style: none; color: var(--stone-2); }
-.facts b { color: var(--stone); }
-.dayblock { background: var(--paper); border-radius: 12px; padding: 12px 16px; margin-bottom: 8px; }
-.dayblock h3 { margin: 0 0 8px; font-size: 15px; }
-.chips { display: flex; flex-wrap: wrap; gap: 6px; }
-.chip { display: inline-flex; gap: 6px; align-items: baseline; padding: 5px 10px; border-radius: 8px; background: var(--h0); color: var(--stone); text-decoration: none; font-size: 14px; }
-.page a.chip { color: var(--stone); }
-.chip b { font-weight: 700; }
-.chip.full { background: var(--h5); color: var(--full-ink); }
-.chip.busy { background: var(--h2); }
-.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; padding: 0; list-style: none; }
-.cards li { background: var(--paper); border-radius: 12px; padding: 14px 16px; }
-.cards a.name { font-weight: 700; font-size: 16px; color: var(--stone); text-decoration: none; }
-.cards a.name:hover { text-decoration: underline; }
-.cards p { margin: 4px 0 0; color: var(--stone-2); font-size: 14px; }
-.muted { color: var(--stone-3); }
-.cta { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
-.ghost { display: inline-block; padding: 9px 16px; border-radius: 999px; background: var(--sunk); color: var(--stone) !important; text-decoration: none; font-weight: 600; }
-@media (max-width: 640px) { .page { padding-inline: 16px; } }
-`;
+const nav = (page) => `<header class="${page === 'map' ? 'panel ' : ''}top" id="nav"><a class="brand" href="/">Sauna Finder</a><nav aria-label="Main"><a href="/"${page === 'map' ? ' aria-current="page"' : ''}>Map</a><a href="/saunas"${page === 'saunas' ? ' aria-current="page"' : ''}>Saunas</a></nav></header>`;
 
-const MASTHEAD = `<header class="masthead">
-    <a class="wordmark" href="/" aria-label="Sauna Finder home">
-      <svg viewBox="0 0 32 32" aria-hidden="true">
-        <path class="steam" d="M12 7c-1.5-1.6 1.5-2.4 0-4M17 6c-1.5-1.6 1.5-2.4 0-4M22 7c-1.5-1.6 1.5-2.4 0-4" />
-        <ellipse class="s3" cx="16" cy="27" rx="13" ry="4" />
-        <ellipse class="s2" cx="14.5" cy="20.5" rx="9.5" ry="3.8" />
-        <ellipse class="s1" cx="17" cy="14.5" rx="6.5" ry="3" />
-      </svg>
-      <span>Sauna Finder</span>
-    </a>
-  </header>`;
+const MAPLIBRE = 'https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl';
 
 // <head> tags shared by every page, including the injected ones on /.
-export function headTags({ site, path, title, description, jsonld = [] }) {
+function headTags({ site, path, title, description, jsonld = [] }) {
   const url = `${site}${path}`;
   return `
   <link rel="canonical" href="${esc(url)}">
@@ -182,41 +123,46 @@ export function headTags({ site, path, title, description, jsonld = [] }) {
   ${jsonld.map((d) => `<script type="application/ld+json">${JSON.stringify(d).replace(/</g, '\\u003c')}</script>`).join('\n  ')}`;
 }
 
-function layout({ site, path, title, description, jsonld, body }) {
+function layout({ site, path, title, description, jsonld, cls, attrs = '', head = '', body }) {
   return `<!doctype html>
 <html lang="en-GB">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}">
-  <meta name="theme-color" content="#e8edee" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#111719" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><ellipse cx='16' cy='25' rx='13' ry='5' fill='%2322292d'/><ellipse cx='14' cy='17' rx='9' ry='4.5' fill='%234d585e'/><ellipse cx='17' cy='10' rx='6' ry='3.5' fill='%23db6a2c'/></svg>">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/style.css">
-  <style>${PAGE_CSS}</style>${headTags({ site, path, title, description, jsonld })}
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&display=swap">
+  ${head}<link rel="stylesheet" href="/site.css">${headTags({ site, path, title, description, jsonld })}
 </head>
-<body>
-  ${MASTHEAD}
-  <main class="page">${body}</main>
-  <footer class="foot">${footerLinks}</footer>
-  <script>
-    // Same cookieless page count as the timetable (see /api/e).
-    try { const q = new URLSearchParams(location.search); navigator.sendBeacon('/api/e', JSON.stringify({ t: 'pageview', p: location.pathname, r: document.referrer, u: q.get('utm_source') ?? q.get('ref') })); } catch {}
-  </script>
+<body class="${cls}"${attrs}>
+${body}
 </body>
 </html>`;
 }
 
+// A page of plain text and links.
+const textPage = (opts) => layout({
+  ...opts,
+  cls: 'textpage',
+  body: `  ${nav('')}
+  <main class="page">${opts.body}</main>
+  <footer class="foot">${footerLinks}</footer>
+  <script>
+    // Same cookieless page count as the map (see /api/e).
+    try { const q = new URLSearchParams(location.search); navigator.sendBeacon('/api/e', JSON.stringify({ t: 'pageview', p: location.pathname, r: document.referrer, u: q.get('utm_source') ?? q.get('ref') })); } catch {}
+  </script>`,
+});
+
+const WEEKDAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
 let footerLinks = '';
 function setFooter(venues) {
   const areas = Object.entries(AREAS).filter(([slug]) => venues.some((v) => v.area === slug));
   footerLinks = `
     <nav aria-label="Saunas by area"><p><b>Saunas by area:</b> ${areas.map(([slug, a]) => `<a href="/areas/${slug}">${esc(a.name)}</a>`).join(' · ')} · <a href="/saunas">All saunas</a></p></nav>
-    <p>Counts come from each sauna's public booking page, checked every 15 minutes. Book on the sauna's own site. Sauna Finder isn't affiliated with any of them.</p>`;
+    <p>Counts come from each sauna's public booking page, checked every 15 minutes. Book on the sauna's own site. Sauna Finder isn't affiliated with any of them. Members-only and private sessions are left out. Visits are counted without cookies.</p>`;
   return footerLinks;
 }
 
@@ -232,8 +178,8 @@ function chip(s, v) {
   const t = fmtTime(new Date(s.start_utc));
   const tip = esc(`${s.name ?? ''}${s.duration_min ? `, ${s.duration_min} min` : ''}`);
   if (s.left === 0) return `<span class="chip full" title="${tip}">${t} <b>Full</b></span>`;
-  const busy = s.booked / s.capacity >= 0.75 ? ' busy' : '';
-  return `<a class="chip${busy}" title="${tip}" href="${esc(bookingUrl(v.url, 'seo'))}" rel="nofollow noopener" target="_blank">${t} <b>${plural(s.left, 'spot')} left</b></a>`;
+  const busy = s.left <= 3 ? ' low' : '';
+  return `<a class="chip${busy}" title="${tip}" href="${esc(bookingUrl(v.url, 'seo'))}" rel="nofollow noopener" target="_blank">${t} <b>${s.left} left</b></a>`;
 }
 
 function nextLine(sum) {
@@ -251,7 +197,7 @@ async function venuePage(slug, request, env) {
   setFooter(venues);
   const v = venues.find((x) => x.slug === slug);
   if (!v) return notFound(request, env, venues);
-  const [sessions, cells] = await Promise.all([loadUpcoming(env, [v.id]), loadPattern(env, v.id)]);
+  const [sessions, past] = await Promise.all([loadUpcoming(env, [v.id]), historyJson(env).then((h) => JSON.parse(h).venues[v.id]).catch(() => null)]);
   const sum = summarise(sessions);
   const name = fullName(v);
   const area = AREAS[v.area];
@@ -274,12 +220,11 @@ async function venuePage(slug, request, env) {
 
   // Busiest and quietest times once enough past sessions exist.
   let usually = '';
-  const enough = cells.filter((c) => c.sessions >= 3);
+  const enough = past && !past.silent ? past.cells.filter((c) => c[4] >= 3).sort((a, b) => b[2] - a[2]) : [];
   if (enough.length >= 6) {
-    const byFill = [...enough].sort((a, b) => b.fill - a.fill);
-    const label = (c) => `${c.weekday}s around ${String(c.hour).padStart(2, '0')}:00`;
+    const label = (c) => `${WEEKDAYS[c[0]]}s around ${String(c[1]).padStart(2, '0')}:00`;
     usually = `<h2>When it's usually busy</h2>
-      <p>From past sessions, ${esc(shortName(v))} is busiest on ${label(byFill[0])} (${Math.round(byFill[0].fill * 100)}% booked on average) and quietest on ${label(byFill.at(-1))} (${Math.round(byFill.at(-1).fill * 100)}%).</p>`;
+      <p>${esc(v.name)} is ${Math.round(past.fill * 100)}% booked on average. It's busiest on ${label(enough[0])} (${Math.round(enough[0][2] * 100)}%) and quietest on ${label(enough.at(-1))} (${Math.round(enough.at(-1)[2] * 100)}%). <a href="/saunas#${v.id}">See every day and hour</a></p>`;
   }
 
   const nearby = venues.filter((x) => x.id !== v.id && x.lat != null && v.lat != null)
@@ -306,112 +251,88 @@ async function venuePage(slug, request, env) {
       : sum.open === sum.total ? `All ${plural(sum.total, 'public session')} at ${esc(name)} in the next week have space.`
       : `${sum.open} of the next ${plural(sum.total, 'public session')} at ${esc(name)} ${sum.open === 1 ? 'has' : 'have'} space.`} ${esc(nextLine(sum))}
       ${v.last_scraped_at ? `<span class="muted">Last checked ${esc(londonDate(new Date(v.last_scraped_at)) === londonDate(new Date()) ? 'today' : fmtDayShort(new Date(v.last_scraped_at)))} at ${esc(fmtTime(new Date(v.last_scraped_at)))}; rechecked every 15 minutes.</span>` : ''}</p>
-    <ul class="facts">
-      <li><b>Address</b> <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${v.venue} ${v.address}`)}" rel="nofollow noopener" target="_blank">${esc(v.address)}</a></li>
-      ${commonLen ? `<li><b>Sessions</b> usually ${commonLen} minutes</li>` : ''}
-      ${usualPrice ? `<li><b>Price</b> usually ${fmtPrice(usualPrice)} per person${prices.length > 1 ? ` (${fmtPrice(prices[0])} to ${fmtPrice(prices.at(-1))} across all sessions)` : ''}</li>` : ''}
-      ${usualCap ? `<li><b>Usually</b> ${usualCap} places per session</li>` : ''}
-      ${starts.length ? `<li><b>Start times</b> ${starts[0]} to ${starts.at(-1)}</li>` : ''}
-      ${pct != null ? `<li><b>This week</b> ${pct}% booked so far</li>` : ''}
-    </ul>
+    <dl class="about">
+      <dt>Address</dt><dd><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${v.venue} ${v.address}`)}" rel="nofollow noopener" target="_blank">${esc(v.address)}</a></dd>
+      ${commonLen ? `<dt>Sessions</dt><dd>usually ${commonLen} minutes</dd>` : ''}
+      ${usualPrice ? `<dt>Price</dt><dd>usually ${fmtPrice(usualPrice)} per person${prices.length > 1 ? ` (${fmtPrice(prices[0])} to ${fmtPrice(prices.at(-1))} across all sessions)` : ''}</dd>` : ''}
+      ${usualCap ? `<dt>Places</dt><dd>usually ${usualCap} per session</dd>` : ''}
+      ${starts.length ? `<dt>Start times</dt><dd>${starts[0]} to ${starts.at(-1)}</dd>` : ''}
+      ${pct != null ? `<dt>This week</dt><dd>${pct}% booked so far</dd>` : ''}
+    </dl>
     <div class="cta">
-      <a class="btn" href="${esc(bookingUrl(v.url, 'seo_venue'))}" rel="nofollow noopener" target="_blank">Book at ${esc(shortName(v))}</a>
-      <a class="ghost" href="${area ? `/areas/${v.area}` : '/'}?sauna=${encodeURIComponent(v.id)}">Compare with ${area ? `saunas in ${esc(area.name)}` : 'every London sauna'}</a>
+      <a class="btn" href="${esc(bookingUrl(v.url, 'seo_venue'))}" rel="nofollow noopener" target="_blank">Book at ${esc(v.name)}</a>
+      <a class="ghost" href="/#${v.id}">See it on the map</a>
     </div>
     <h2>Next 7 days</h2>
     ${days || '<p class="muted">No public sessions found for the next week.</p>'}
-    <p class="muted">Tap a time to book it on ${esc(shortName(v))}'s own site. Members-only slots are left out.</p>
+    <p class="muted">Tap a time to book it on ${esc(v.name)}'s own site. Members-only slots are left out.</p>
     ${usually}
     ${nearby.length ? `<h2>Saunas near ${esc(v.site)}</h2><ul class="cards">${nearby.map(({ x, d }) => `
-      <li><a class="name" href="/saunas/${x.slug}">${esc(fullName(x))}</a><p>${d.toFixed(1)} km away</p></li>`).join('')}</ul>` : ''}`;
-  return html(layout({ site, path: `/saunas/${v.slug}`, title, description, jsonld, body }), request, env);
+      <li><a href="/saunas/${x.slug}">${esc(fullName(x))}</a><p>${d.toFixed(1)} km away</p></li>`).join('')}</ul>` : ''}`;
+  return html(textPage({ site, path: `/saunas/${v.slug}`, title, description, jsonld, body }), request, env);
 }
 
-function venueCards(list, sessions) {
-  return `<ul class="cards">${list.map((v) => {
-    const sum = summarise(sessions.filter((s) => s.venue_id === v.id));
-    return `
-      <li><a class="name" href="/saunas/${v.slug}">${esc(fullName(v))}</a>
-        <p>${esc(v.address)}</p>
-        <p>${sum.today ? `<b>${plural(sum.today, 'session')} with space today.</b> ` : ''}${esc(nextLine(sum))}</p></li>`;
-  }).join('')}</ul>`;
-}
-
-// The timetable app (public/app.html) for one region, or all of London when
-// `slug` is null. The server fills in the head tags, the region switcher and
-// a plain-HTML list of the region's saunas for crawlers and no-JS visitors.
-async function appPage(slug, request, env) {
+// The map page, for one region or (slug null) all of London. map.js replaces
+// what's in #card.
+async function mapPage(slug, request, env) {
   const site = siteUrl(env);
   const venues = await loadVenues(env);
   setFooter(venues);
   const region = slug ? REGIONS[slug] : null;
   if (slug && !region) return notFound(request, env, venues);
   const list = slug ? venues.filter((v) => v.area === slug) : venues;
-  const shell = await env.ASSETS.fetch(new Request(new URL('/app', request.url)));
-  if (!shell.ok) return shell;
-  const sessions = await loadUpcoming(env, list.map((v) => v.id));
-  const today = list.filter((v) => sessions.some((s) => s.venue_id === v.id && s.left > 0 && s.date === londonDate(new Date())));
   const where = region ? region.name : 'London';
   const path = slug ? `/areas/${slug}` : '/';
   const title = region ? `Saunas in ${where} with space right now | Sauna Finder` : 'Live London sauna availability | Sauna Finder';
   const description = list.length
     ? `Live availability at ${plural(list.length, 'sauna')} in ${where}, checked every 15 minutes: ${list.map(fullName).join(', ')}.`
     : `Live sauna availability in ${where}, checked every 15 minutes.`;
-  const jsonld = region ? [breadcrumbs(site, [['Sauna Finder', '/'], [region.name, path]])] : [];
-
-  const tabs = `<a href="/"${slug ? '' : ' aria-current="page"'}>All</a>${Object.entries(REGIONS).map(([s2, r]) =>
-    `<a href="/areas/${s2}"${s2 === slug ? ' aria-current="page"' : ''}>${esc(r.short)}</a>`).join('')}`;
-  const others = Object.entries(REGIONS).filter(([s2]) => s2 !== slug);
-  const seo = `
-    <h2>${region ? `Saunas in ${esc(where)}` : 'Every sauna we check'}</h2>
-    <p>${list.length ? `${today.length} of the ${plural(list.length, 'sauna')} we check in ${esc(where)} ${today.length === 1 ? 'has' : 'have'} space today, read live from each sauna's own booking page every 15 minutes.` : `We don't check any saunas in ${esc(where)} yet. More are on the way.`}</p>
-    ${list.length ? venueCards(list, sessions) : ''}
-    <p class="muted">Other parts of London: ${others.map(([s2, r]) => `<a href="/areas/${s2}">${esc(r.name)}</a>`).join(' · ')}</p>`;
-
-  const out = new HTMLRewriter()
-    .on('title', { element: (el) => el.setInnerContent(title) })
-    .on('meta[name="description"]', { element: (el) => el.setAttribute('content', description) })
-    .on('head', { element: (el) => el.append(headTags({ site, path, title, description, jsonld }), { html: true }) })
-    .on('body', {
-      element: (el) => {
-        if (slug) el.setAttribute('data-region', slug);
-        el.setAttribute('data-where', region ? `in ${region.name}` : 'in London');
-      },
-    })
-    .on('#regions', { element: (el) => el.setInnerContent(tabs, { html: true }) })
-    .on('#headline', { element: (el) => el.setInnerContent(`Checking saunas in ${esc(where)}…`, { html: true }) })
-    .on('#seo', { element: (el) => el.setInnerContent(seo, { html: true }) })
-    .transform(shell);
-  const headers = new Headers(out.headers);
-  headers.set('Cache-Control', 'public, max-age=300');
-  for (const [k, val] of Object.entries(robotsHeader(request, env))) headers.set(k, val);
-  return new Response(out.body, { status: 200, headers });
+  const body = `<div id="map"></div>
+<div id="hud">
+  ${nav('map')}
+  <section class="panel" id="when" aria-label="When and how many"></section>
+</div>
+<section class="panel" id="card" aria-label="Saunas">
+  <div class="ch"><div><h1>Saunas in ${esc(where)}</h1><p>Checking for space…</p></div></div>
+  <div class="scroll list ssr">${list.map((v) => `<a href="/saunas/${v.slug}"><b>${esc(fullName(v))}</b><small>${esc(v.address)}</small></a>`).join('')}</div>
+</section>
+<script src="${MAPLIBRE}.js" integrity="sha384-SYKAG6cglRMN0RVvhNeBY0r3FYKNOJtznwA0v7B5Vp9tr31xAHsZC0DqkQ/pZDmj" crossorigin="anonymous"></script>
+<script type="module" src="/map.js"></script>`;
+  return html(layout({
+    site, path, title, description, body,
+    jsonld: region ? [breadcrumbs(site, [['Sauna Finder', '/'], [region.name, path]])] : [],
+    cls: 'mappage',
+    attrs: region ? ` data-region="${slug}" data-where="${esc(where)}"` : '',
+    head: `<link rel="stylesheet" href="${MAPLIBRE}.css" integrity="sha384-MinO0mNliZ3vwppuPOUnGa+iq619pfMhLVUXfC4LHwSCvF9H+6P/KO4Q7qBOYV5V" crossorigin="anonymous">\n  `,
+  }), request, env);
 }
 
-async function allSaunasPage(request, env) {
+// Every sauna and how busy it usually is. saunas.js replaces what's in #rows.
+async function saunasPage(request, env) {
   const site = siteUrl(env);
   const venues = await loadVenues(env);
   setFooter(venues);
   const sessions = await loadUpcoming(env);
-  const title = `Live availability at every London sauna we track | Sauna Finder`;
-  const description = `${plural(venues.length, 'London sauna')} with live session availability, grouped by area. Updated every 15 minutes.`;
+  const title = 'How busy every London sauna gets | Sauna Finder';
+  const description = `${plural(venues.length, 'London sauna')} with live availability, how booked each one usually is, and the quietest times to go. Checked every 15 minutes.`;
   const groups = Object.entries(AREAS).map(([slug, a]) => [slug, a, venues.filter((v) => v.area === slug)]).filter(([, , l]) => l.length);
-  const body = `
-    <p class="crumbs"><a href="/">Sauna Finder</a></p>
-    <h1>London saunas, checked live</h1>
-    <p>Sauna Finder is a live check of ${plural(venues.length, 'London sauna')}: every 15 minutes it reads each one's booking page and shows which sessions still have space. Pick one to see its week, or <a href="/">compare them all on one timetable</a>.</p>
-    ${groups.map(([slug, a, list]) => `<h2><a href="/areas/${slug}">${esc(a.name)}</a></h2>${venueCards(list, sessions)}`).join('')}`;
   const jsonld = [
     breadcrumbs(site, [['Sauna Finder', '/'], ['Saunas', '/saunas']]),
     { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: venues.map((v, i) => ({ '@type': 'ListItem', position: i + 1, url: `${site}/saunas/${v.slug}`, name: fullName(v) })) },
   ];
-  return html(layout({ site, path: '/saunas', title, description, jsonld, body }), request, env);
+  const body = `${nav('saunas')}
+<main><section id="list"><div id="rows"><div class="lh"><h1>Saunas</h1></div>
+  ${groups.map(([, a, list]) => `<h2>${esc(a.name)}</h2><div class="rowsv ssr">${list.map((v) => `<a href="/saunas/${v.slug}"><span class="nm"><b>${esc(fullName(v))}</b><small>${esc(nextLine(summarise(sessions.filter((s) => s.venue_id === v.id))))}</small></span></a>`).join('')}</div>`).join('')}
+</div><footer class="foot">${footerLinks}</footer></section><section id="detail" aria-live="polite"></section></main>
+<div id="tip" role="status" hidden></div>
+<script type="module" src="/saunas.js"></script>`;
+  return html(layout({ site, path: '/saunas', title, description, jsonld, body, cls: 'listpage' }), request, env);
 }
 
 function notFound(request, env, venues) {
   setFooter(venues);
   const body = `<h1>No sauna here</h1><p>That page doesn't exist. Try <a href="/saunas">the list of London saunas</a>.</p>`;
-  const res = layout({ site: siteUrl(env), path: '/saunas', title: 'Not found | Sauna Finder', description: 'Page not found.', body });
+  const res = textPage({ site: siteUrl(env), path: '/saunas', title: 'Not found | Sauna Finder', description: 'Page not found.', body });
   return html(res.replace('<meta name="description"', '<meta name="robots" content="noindex">\n  <meta name="description"'), request, env, 404);
 }
 
@@ -441,14 +362,14 @@ function robots(request, env) {
 export async function handle(request, env) {
   const { pathname } = new URL(request.url);
   try {
-    if (pathname === '/') return await appPage(null, request, env);
+    if (pathname === '/') return await mapPage(null, request, env);
     if (pathname === '/sitemap.xml') return await sitemap(request, env);
     if (pathname === '/robots.txt') return robots(request, env);
-    if (pathname === '/saunas' || pathname === '/saunas/') return await allSaunasPage(request, env);
+    if (pathname === '/saunas' || pathname === '/saunas/') return await saunasPage(request, env);
     let m = pathname.match(/^\/saunas\/([a-z0-9-]+)\/?$/);
     if (m) return await venuePage(m[1], request, env);
     m = pathname.match(/^\/areas\/([a-z0-9-]+)\/?$/);
-    if (m) return await appPage(m[1], request, env);
+    if (m) return await mapPage(m[1], request, env);
     if (['/all', '/all/', '/app', '/app.html'].includes(pathname)) return Response.redirect(new URL('/' + new URL(request.url).search, request.url), 301);
     return env.ASSETS.fetch(request);
   } catch (err) {
@@ -457,4 +378,3 @@ export async function handle(request, env) {
   }
 }
 
-const shortName = (v) => SHORT[v.venue] ?? v.venue;
