@@ -103,7 +103,7 @@ Notes:
 
 `web/` is a Cloudflare Pages site with a D1 (SQLite) database, live at https://sauna-finder.pages.dev.
 
-- **What it shows.** `/` is a full-screen map of sauna names: black has space, grey doesn't. The bar picks a day, start hour or range of hours, and group size. The card lists saunas with space, or the chosen sauna's sessions with spots left, price and a booking link. `/saunas` shows how booked each sauna usually is: overall, by weekday and hour, and week by week. Saunas can be starred, which is kept in the browser's `localStorage`.
+- **What it shows.** `/` is a full-screen map of sauna names: black has space, grey doesn't. The bar picks a day and group size, and charts how many saunas have space at each hour. The card lists every sauna open that day, full ones last; choosing one shows all its sessions, one per row, with spots left, price and a booking link. `/saunas` shows how booked each sauna usually is: overall, by weekday and hour, and week by week. Saunas can be starred, which is kept in the browser's `localStorage`.
 - **Booking links** carry `utm_source=saunafinder&utm_medium=referral&utm_campaign=sauna_finder`. `utm_content` is `session` for a session block or `venue` for the "Book at" button, so each venue can see the traffic we send.
 - **Data flow.** After each scrape, `src/push.mjs` POSTs `out/run.json` to `/api/ingest` using the `PUSH_URL` and `PUSH_TOKEN` repo secrets. The token must match the Pages secret `INGEST_TOKEN`. The CSVs in git stay the archive of record.
 - **Code.** `functions/api/[[path]].js` hands every `/api/*` request to `src/worker.js`. `sessions` holds the latest numbers for each session and stops updating 15 minutes after the session starts. `snapshots` holds every observation (`/api/curve`).
