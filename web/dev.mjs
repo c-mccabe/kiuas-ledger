@@ -9,6 +9,7 @@ import { extname, join, normalize } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { DatabaseSync } from 'node:sqlite';
 import { handle } from './src/seo.js';
+import { handleMcp } from './src/mcp.js';
 import worker from './src/worker.js';
 
 const HERE = fileURLToPath(new URL('.', import.meta.url)), PUBLIC = join(HERE, 'public'), FILE = join(HERE, '.wrangler/dev.sqlite');
@@ -53,12 +54,12 @@ const asset = (path) => {
   return f.startsWith(PUBLIC) && existsSync(f) ? new Response(readFileSync(f), { headers: { 'Content-Type': TYPES[extname(f)] ?? 'text/plain', 'Cache-Control': 'no-store' } }) : new Response('Not found', { status: 404 });
 };
 const env = { DB, INGEST_TOKEN: 'local', STATS_TOKEN: 'local', SITE_URL: LIVE, ASSETS: { fetch: async (r) => asset(new URL(r.url).pathname) } };
-const PAGES = /^\/($|all$|app$|privacy\/?$|support\/?$|areas\/|saunas($|\/)|robots\.txt$|sitemap\.xml$)/; // matches functions/
+const PAGES = /^\/($|all$|app$|privacy\/?$|support\/?$|agents\/?$|areas\/|saunas($|\/)|robots\.txt$|sitemap\.xml$)/; // matches functions/
 createServer(async (req, res) => {
   const chunks = [];
   for await (const c of req) chunks.push(c);
   const request = new Request(`http://localhost:${PORT}${req.url}`, { method: req.method, headers: req.headers, body: chunks.length ? Buffer.concat(chunks) : undefined });
   const path = new URL(request.url).pathname;
-  const out = path.startsWith('/api/') ? await worker.fetch(request, env) : PAGES.test(path) ? await handle(request, env) : asset(path);
+  const out = path === '/mcp' ? await handleMcp(request, env) : path.startsWith('/api/') ? await worker.fetch(request, env) : PAGES.test(path) ? await handle(request, env) : asset(path);
   res.writeHead(out.status, Object.fromEntries(out.headers)).end(Buffer.from(await out.arrayBuffer()));
 }).listen(PORT, '127.0.0.1', () => console.log(`http://localhost:${PORT}`));
