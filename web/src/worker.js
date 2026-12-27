@@ -192,6 +192,8 @@ async function curve(url, env) {
 const EVENT_TYPES = new Set(['pageview', 'book_click', 'venue_open', 'filter']);
 const BOT = /bot|crawl|spider|slurp|preview|headless|lighthouse|monitor|curl|wget|python|node-fetch/i;
 const clip = (v, n = 120) => (v == null ? null : String(v).slice(0, n));
+// Campaign tags are typed by hand, so "Instagram" and "instagram " count as one.
+const tag = (v) => clip(v == null ? null : String(v).trim().toLowerCase(), 60) || null;
 
 async function sha256hex(text) {
   const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
@@ -215,10 +217,10 @@ async function track(request, env) {
   if (referrer && referrer === new URL(request.url).hostname) referrer = null;
 
   await env.DB.prepare(`
-    INSERT INTO events (ts, day, visitor, type, venue_id, detail, path, referrer, utm_source, country, device)
-    VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11)
+    INSERT INTO events (ts, day, visitor, type, venue_id, detail, path, referrer, utm_source, utm_medium, utm_campaign, utm_content, country, device)
+    VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12, ?13, ?14)
   `).bind(
-    now.toISOString(), day, visitor, e.t, clip(e.v, 60), clip(e.d), clip(e.p, 200), referrer, clip(e.u, 60),
+    now.toISOString(), day, visitor, e.t, clip(e.v, 60), clip(e.d), clip(e.p, 200), referrer, tag(e.u), tag(e.um), tag(e.uc), tag(e.ux),
     request.cf?.country ?? null, /Mobi|Android|iPhone/i.test(ua) ? 'mobile' : 'desktop',
   ).run();
   return new Response(null, { status: 204 });
@@ -230,7 +232,7 @@ async function stats(url, request, env) {
   const days = Math.min(365, Math.max(1, Number(url.searchParams.get('days')) || 30));
   const since = londonDate(new Date(Date.now() - (days - 1) * 86400e3));
   const q = (sql) => env.DB.prepare(sql).bind(since).all().then((r) => r.results);
-  const [totals, daily, venues, referrers, sources, countries, devices, filters] = await Promise.all([
+  const [totals, daily, venues, referrers, campaigns, pages, countries, devices, filters] = await Promise.all([
     q(`SELECT count(DISTINCT visitor || day) AS visitors,
               sum(type = 'pageview') AS pageviews,
               sum(type = 'book_click') AS book_clicks,
@@ -246,8 +248,20 @@ async function stats(url, request, env) {
        FROM events WHERE day >= ?1 AND venue_id IS NOT NULL GROUP BY venue_id ORDER BY book_clicks DESC, opens DESC`),
     q(`SELECT coalesce(referrer, '(direct)') AS name, count(DISTINCT visitor || day) AS visitors
        FROM events WHERE day >= ?1 AND type = 'pageview' GROUP BY name ORDER BY visitors DESC LIMIT 20`),
-    q(`SELECT utm_source AS name, count(DISTINCT visitor || day) AS visitors
-       FROM events WHERE day >= ?1 AND type = 'pageview' AND utm_source IS NOT NULL GROUP BY name ORDER BY visitors DESC LIMIT 20`),
+    // Tags are only on the landing URL, so each visitor's day goes to the first
+    // tagged link they followed, along with any booking clicks after it.
+    q(`WITH landed AS (
+         SELECT day, visitor, min(id) AS id, path, utm_source, utm_medium, utm_campaign, utm_content
+         FROM events WHERE day >= ?1 AND type = 'pageview' AND utm_source IS NOT NULL GROUP BY day, visitor),
+       clicks AS MATERIALIZED (SELECT id, day, visitor FROM events WHERE day >= ?1 AND type = 'book_click')
+       SELECT utm_source AS source, utm_medium AS medium, utm_campaign AS campaign, utm_content AS content, path AS landing,
+              count(DISTINCT l.visitor || l.day) AS visitors, count(c.id) AS book_clicks,
+              count(DISTINCT CASE WHEN c.id IS NOT NULL THEN l.visitor || l.day END) AS clicking_visitors
+       FROM landed l LEFT JOIN clicks c ON c.visitor = l.visitor AND c.day = l.day AND c.id > l.id
+       GROUP BY source, medium, campaign, content, landing ORDER BY visitors DESC, book_clicks DESC LIMIT 50`),
+    q(`SELECT path AS name, count(DISTINCT CASE WHEN type = 'pageview' THEN visitor || day END) AS visitors,
+              sum(type = 'pageview') AS pageviews, sum(type = 'book_click') AS book_clicks
+       FROM events WHERE day >= ?1 AND path IS NOT NULL GROUP BY name ORDER BY visitors DESC, book_clicks DESC LIMIT 50`),
     q(`SELECT coalesce(country, '??') AS name, count(DISTINCT visitor || day) AS visitors
        FROM events WHERE day >= ?1 GROUP BY name ORDER BY visitors DESC LIMIT 15`),
     q(`SELECT device AS name, count(DISTINCT visitor || day) AS visitors
@@ -255,7 +269,7 @@ async function stats(url, request, env) {
     q(`SELECT detail AS name, count(*) AS uses
        FROM events WHERE day >= ?1 AND type = 'filter' GROUP BY name ORDER BY uses DESC LIMIT 20`),
   ]);
-  return json({ since, days, totals: totals[0], daily, venues, referrers, sources, countries, devices, filters });
+  return json({ since, days, totals: totals[0], daily, venues, referrers, campaigns, pages, countries, devices, filters });
 }
 
 export default {
