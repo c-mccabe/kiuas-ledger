@@ -101,9 +101,9 @@ jobs:
           exit 1
 
   # The three weeks after the coming one, about nine times a day (the cron
-  # Worker's archive slot). They change little, and Community Sauna Baths alone
-  # needs over 100 page loads for them, so they don't fit the 15-minute run. A
-  # job of its own, so neither holds up the other. Never commits data.
+  # Worker's archive slot). They change little, so they don't need the
+  # 15-minute run. A job of its own, so neither holds up the other. Never commits
+  # data.
   later:
     if: github.event_name == 'workflow_dispatch' && inputs.archive != 'false'
     concurrency:
