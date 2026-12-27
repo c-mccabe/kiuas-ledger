@@ -4,7 +4,7 @@ const HOURS = Array.from({ length: 16 }, (_, i) => i + 6); // 06:00 to 21:00 sta
 const phone = () => innerWidth < 900;
 // /areas/<slug> shows one part of London.
 const { region, where } = document.body.dataset;
-const S = { date: null, need: 1, sel: null, pick: null, list: true, venues: [], days: {}, dates: [], silent: new Set() };
+const S = { date: null, need: 1, sel: null, pick: null, venues: [], days: {}, dates: [], silent: new Set() };
 
 // --- data -------------------------------------------------------------------
 async function load() {
@@ -40,10 +40,12 @@ function drawWhen() {
 // --- card --------------------------------------------------------------------
 const tops = {};
 function drawCard() {
+  if (drag?.on) { redraw = true; return; } // a redraw would drop the finger's target
   const el = $('#card'), v = S.sel && venueById(S.sel), now = `${v?.id ?? ''} ${S.date}`, was = el.dataset.for;
   if (was) tops[was] = $('.scroll', el)?.scrollTop ?? 0;
   el.dataset.for = now;
-  el.innerHTML = v ? venueCard(v) : listCard();
+  el.innerHTML = (v ? venueCard(v) : listCard()) + `<button class="grab" data-grab="1" aria-expanded="${snap !== 'low'}" aria-label="${v ? 'Session times' : 'List of saunas'}"></button>`;
+  place();
   const box = $('.scroll', el);
   if (!box) return;
   // Redraws keep their place, and closing a sauna goes back to where the list was.
@@ -54,9 +56,8 @@ function listCard() {
   const rows = S.venues.map((v) => ({ v, day: all(v.id), f: free(v.id) })).filter((x) => x.day.length)
     .sort((a, b) => Boolean(b.f.length) - Boolean(a.f.length) || starred(b.v.id) - starred(a.v.id) || (a.f[0] ?? a.day[0]).at - (b.f[0] ?? b.day[0]).at || b.f.length - a.f.length);
   const n = rows.filter((x) => x.f.length).length;
-  const head = `<div class="ch"><div><h1>${n ? `${plural(n, 'sauna')} with space` : 'No saunas with space'}</h1><p>${region ? `${esc(where)}, ${dayWord()}` : dayWord().replace(/^./, (c) => c.toUpperCase())}${S.need > 1 ? `, for ${S.need}` : ''}${region ? '<br><a href="/">See all of London</a>' : ''}</p></div>${phone() && rows.length ? `<button class="soft" data-list="1" aria-expanded="${S.list}">${S.list ? 'Hide list' : 'Show list'}</button>` : ''}</div>`;
+  const head = `<div class="ch"><div><h1>${n ? `${plural(n, 'sauna')} with space` : 'No saunas with space'}</h1><p>${region ? `${esc(where)}, ${dayWord()}` : dayWord().replace(/^./, (c) => c.toUpperCase())}${S.need > 1 ? `, for ${S.need}` : ''}${region ? '<br><a href="/">See all of London</a>' : ''}</p></div></div>`;
   if (!rows.length) return `${head}<p class="note">Try another day.</p>`;
-  if (phone() && !S.list) return head;
   return `${head}<div class="scroll list">${rows.map(({ v, f }) => {
     const p = f.map((s) => s.price).filter((x) => x > 0);
     return `<button data-sel="${v.id}"${f.length ? '' : ' class="gone"'}><span><b>${esc(v.name)} ${star(v)}</b><small>${f.length ? `${f[0].start_local}${f.length > 1 ? ` and ${f.length - 1} more` : ''}` : 'Full'}</small></span><span class="p">${p.length ? `${new Set(p).size > 1 ? 'from ' : ''}${money(Math.min(...p))}` : ''}</span></button>`;
@@ -80,10 +81,79 @@ function venueCard(v) {
     <p>${cur ? `Opens their site. ${cur.book_url ? 'Check it shows' : 'Choose'} ${dayWord()}, ${cur.start_local}${cur.book_url ? '' : ' there'}.` : `<a href="/saunas#${v.id}">See when it's usually busy</a>`}</p></div>`;
 }
 
+// --- sheet (phones) -------------------------------------------------------------
+// On phones the card is a sheet, as in the iPhone app: drag it, or tap its heading.
+// Low shows only the heading, full reaches up to the day bar.
+let snap = 'low', before = 'low', drag = null, redraw = false;
+function heights() {
+  const card = $('#card'), head = $('.ch', card);
+  const room = $('#map').getBoundingClientRect().bottom - $('#when').getBoundingClientRect().bottom - 8;
+  const low = head ? head.offsetTop + head.offsetHeight + parseFloat(getComputedStyle(card).paddingBottom) : 0;
+  return { low, mid: Math.max(low, Math.min(room, Math.max(300, room * 0.56))), full: Math.max(low, room) };
+}
+function place() {
+  const el = $('#card');
+  if (!phone() || !$('.ch', el)) { el.style.height = ''; return; }
+  const h = heights();
+  el.dataset.snap = snap;
+  el.style.height = `${h[snap]}px`;
+  document.body.style.setProperty('--low', `${h.low}px`);
+  $('.grab', el)?.setAttribute('aria-expanded', snap !== 'low');
+}
+function setSnap(to) { snap = to; place(); }
+
+const card = $('#card');
+card.addEventListener('touchstart', (e) => {
+  if (drag?.on) return;
+  drag = null;
+  if (!phone() || e.touches.length > 1 || !$('.grab', card)) return;
+  // Fully up, the list scrolls, and only a pull down from its top moves the sheet.
+  const box = snap === 'full' && e.target.closest('.scroll');
+  if (box && box.scrollTop > 0) return;
+  const { clientX: x, clientY: y } = e.touches[0];
+  drag = { box, x, y, lastY: y, lastT: e.timeStamp, speed: 0, from: card.offsetHeight, h: heights(), on: false, held: false };
+}, { passive: true });
+card.addEventListener('touchmove', (e) => {
+  if (!drag) return;
+  const { clientX: x, clientY: y } = e.touches[0], dy = y - drag.y;
+  if (!drag.on) {
+    if (drag.box && (dy < 0 || !e.cancelable)) { drag = null; return; }
+    // The browser starts scrolling unless the first move is stopped.
+    if (drag.box && dy > 0) { e.preventDefault(); drag.held = true; }
+    if (Math.abs(dy) < 6 || Math.abs(dy) < Math.abs(x - drag.x)) return;
+    drag.on = true; drag.y += Math.sign(dy) * 6;
+    card.classList.add('drag');
+  }
+  if (e.cancelable) e.preventDefault();
+  const dt = e.timeStamp - drag.lastT;
+  if (dt > 0) drag.speed = 0.6 * ((y - drag.lastY) / dt) + 0.4 * drag.speed;
+  drag.lastY = y; drag.lastT = e.timeStamp;
+  card.style.height = `${Math.min(drag.h.full, Math.max(drag.h.low, drag.from - (y - drag.y)))}px`;
+}, { passive: false });
+function drop(e) {
+  const d = drag;
+  drag = null;
+  if (!d) return;
+  if (!d.on) {
+    // A tap that wobbled: its click was stopped along with the scroll.
+    if (d.held && e.type === 'touchend') { e.preventDefault(); e.target.closest('button, a')?.click(); }
+    return;
+  }
+  if (e.cancelable) e.preventDefault();
+  card.classList.remove('drag');
+  // A flick carries on; a finger that stopped first doesn't.
+  const speed = e.timeStamp - d.lastT > 80 ? 0 : d.speed, end = d.from - (d.lastY - d.y) - speed * 180;
+  setSnap(['low', 'mid', 'full'].reduce((a, b) => (Math.abs(d.h[b] - end) < Math.abs(d.h[a] - end) ? b : a)));
+  if (redraw) { redraw = false; drawCard(); }
+}
+card.addEventListener('touchend', drop, { passive: false });
+card.addEventListener('touchcancel', drop);
+addEventListener('resize', place);
+
 // --- map ----------------------------------------------------------------------
 let map;
 const marks = new Map();
-const pad = () => (phone() ? { top: 190, bottom: S.sel || S.list ? Math.min(400, Math.round(innerHeight * 0.46)) + 30 : 120, left: 30, right: 30 } : { top: 150, bottom: 40, left: 420, right: 70 });
+const pad = (at = snap === 'full' ? 'mid' : snap) => (phone() ? { top: 190, bottom: Math.round(heights()[at]) + 30, left: 30, right: 30 } : { top: 150, bottom: 40, left: 420, right: 70 });
 const around = (vs) => { const x = vs.map((v) => v.lng), y = vs.map((v) => v.lat); return [[Math.min(...x) - 0.004, Math.min(...y) - 0.003], [Math.max(...x) + 0.004, Math.max(...y) + 0.003]]; };
 async function initMap() {
   const style = await get('https://tiles.openfreemap.org/styles/positron');
@@ -99,7 +169,7 @@ async function initMap() {
     // Place names sit behind the sauna names, so keep them quiet.
     if (l.type === 'symbol' && src === 'place') l.paint['text-color'] = '#8b8f92';
   }
-  map = new maplibregl.Map({ container: 'map', style, attributionControl: { compact: false }, dragRotate: false, pitchWithRotate: false, bounds: region && S.venues.length ? around(S.venues) : phone() ? [[-0.125, 51.462], [0.005, 51.555]] : [[-0.16, 51.447], [0.02, 51.592]], fitBoundsOptions: { padding: pad(), maxZoom: 13.5 } });
+  map = new maplibregl.Map({ container: 'map', style, attributionControl: { compact: false }, dragRotate: false, pitchWithRotate: false, bounds: region && S.venues.length ? around(S.venues) : phone() ? [[-0.125, 51.462], [0.005, 51.555]] : [[-0.16, 51.447], [0.02, 51.592]], fitBoundsOptions: { padding: pad('low'), maxZoom: 13.5 } });
   map.touchZoomRotate.disableRotation();
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right');
   map.on('move', tidy);
@@ -152,7 +222,11 @@ function draw() {
   if (key && !document.contains(f)) $(`#when [data-${key[0]}="${CSS.escape(key[1])}"], #card [data-${key[0]}="${CSS.escape(key[1])}"]`)?.focus({ preventScroll: true });
 }
 function select(id, via) {
-  S.sel = S.sel === id ? null : id; S.pick = null;
+  const had = S.sel;
+  S.sel = had === id ? null : id; S.pick = null;
+  // A sauna needs room for its times. Closing it puts the sheet back where it was.
+  if (S.sel && !had) before = snap;
+  if (!S.sel) snap = before; else if (snap === 'low') snap = 'mid';
   if (S.sel) track('venue_open', id, via);
   history.replaceState(null, '', S.sel ? `#${S.sel}` : location.pathname);
   draw();
@@ -162,6 +236,7 @@ document.addEventListener('click', (e) => {
   const out = e.target.closest('[data-book]');
   if (out) return track('book_click', out.dataset.book, out.dataset.kind);
   const b = e.target.closest('button');
+  if (phone() && (b?.dataset.grab || (!b && e.target.closest('#card .ch') && !e.target.closest('a')))) return setSnap(snap === 'low' ? 'mid' : 'low');
   if (!b) return;
   const d = b.dataset;
   if (d.sel) return select(d.sel, b.classList.contains('mk') ? 'map' : 'list');
@@ -171,7 +246,6 @@ document.addEventListener('click', (e) => {
   if (d.need) S.need = Math.min(8, Math.max(1, S.need + Number(d.need)));
   if (d.need) track('filter', null, `people=${S.need}`);
   if (d.pick) S.pick = S.pick === d.pick ? null : d.pick;
-  if (d.list) S.list = !S.list;
   if (Object.keys(d).length) draw();
 });
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && S.sel) select(S.sel); });
@@ -186,10 +260,10 @@ try {
   S.date = S.dates.find((d) => S.venues.filter((v) => all(v.id, d).some(open)).length >= Math.min(5, S.venues.length / 3)) ?? S.dates[0];
   // /#<id>, or /?sauna=<id> from older links.
   const want = location.hash.slice(1) || landing.get('sauna');
-  if (venueById(want)) { S.sel = want; track('venue_open', want, 'link'); }
+  if (venueById(want)) { S.sel = want; snap = 'mid'; track('venue_open', want, 'link'); }
   draw();
   get('/api/history').then((h) => { S.silent = new Set(Object.keys(h.venues).filter((k) => h.venues[k].silent)); drawCard(); }).catch(() => {});
-  await initMap(); drawPins(); document.fonts.ready.then(tidy);
+  await initMap(); drawPins(); document.fonts.ready.then(() => { place(); tidy(); });
   if (S.sel) reveal(S.sel);
   // Saunas are rechecked every 15 minutes. Refresh a page left open, or come back to.
   let at = Date.now();
