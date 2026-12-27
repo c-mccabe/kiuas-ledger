@@ -15,7 +15,8 @@ export async function scrape({ company, include }, { dates }) {
     const d = await getJson(url);
     for (const o of d.results) {
       const name = o.name_override || o.activity_name;
-      if (!o.effectif || o.manager_only || (keep && !keep.test(name))) continue;
+      // A cancelled class stays listed, with `available` off.
+      if (!o.effectif || o.manager_only || (o.available === false && !o.full) || (keep && !keep.test(name))) continue;
       out.push(session({
         id: String(o.id),
         start: new Date(o.date_start),
