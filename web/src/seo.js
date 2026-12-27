@@ -148,10 +148,7 @@ const textPage = (opts) => layout({
   body: `  ${nav('')}
   <main class="page">${opts.body}</main>
   <footer class="foot">${footerLinks}</footer>
-  <script>
-    // Same cookieless page count as the map (see /api/e).
-    try { const q = new URLSearchParams(location.search); navigator.sendBeacon('/api/e', JSON.stringify({ t: 'pageview', p: location.pathname, r: document.referrer, u: q.get('utm_source') ?? q.get('ref') })); } catch {}
-  </script>`,
+  <script type="module" src="/page.js"></script>`,
 });
 
 const WEEKDAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
@@ -177,7 +174,7 @@ function chip(s, v) {
   const tip = esc(`${s.name ?? ''}${s.duration_min ? `, ${s.duration_min} min` : ''}`);
   if (s.left === 0) return `<span class="chip full" title="${tip}">${t} <b>Full</b></span>`;
   const busy = s.left <= 3 ? ' low' : '';
-  return `<a class="chip${busy}" title="${tip}" href="${esc(bookingUrl(s.book_url ?? v.url, 'seo'))}" rel="nofollow noopener" target="_blank">${t} <b>${s.left} left</b></a>`;
+  return `<a class="chip${busy}" title="${tip}" href="${esc(bookingUrl(s.book_url ?? v.url, 'seo'))}" data-book="${v.id}" data-kind="${s.book_url ? 'session' : 'venue'}" rel="nofollow noopener" target="_blank">${t} <b>${s.left} left</b></a>`;
 }
 
 function nextLine(sum) {
@@ -258,7 +255,7 @@ async function venuePage(slug, request, env) {
       ${pct != null ? `<dt>This week</dt><dd>${pct}% booked so far</dd>` : ''}
     </dl>
     <div class="cta">
-      <a class="btn" href="${esc(bookingUrl(v.url, 'seo_venue'))}" rel="nofollow noopener" target="_blank">Book at ${esc(v.name)}</a>
+      <a class="btn" href="${esc(bookingUrl(v.url, 'seo_venue'))}" data-book="${v.id}" data-kind="venue" rel="nofollow noopener" target="_blank">Book at ${esc(v.name)}</a>
       <a class="ghost" href="/#${v.id}">See it on the map</a>
     </div>
     <h2>Next 7 days</h2>

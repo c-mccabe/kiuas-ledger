@@ -35,6 +35,6 @@ export function bookingUrl(url, content) {
 // Cookieless usage counting: one small beacon per event, see /api/e.
 export const landing = new URLSearchParams(location.search);
 export function track(t, v, d) {
-  const body = JSON.stringify({ t, v, d, p: location.pathname, r: document.referrer, u: landing.get('utm_source') ?? landing.get('ref') });
+  const body = JSON.stringify({ t, v, d, p: location.pathname, r: document.referrer, u: landing.get('utm_source') ?? landing.get('ref'), um: landing.get('utm_medium') ?? undefined, uc: landing.get('utm_campaign') ?? undefined, ux: landing.get('utm_content') ?? undefined });
   try { if (!navigator.sendBeacon?.('/api/e', body)) fetch('/api/e', { method: 'POST', body, keepalive: true }); } catch {}
 }

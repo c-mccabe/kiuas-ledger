@@ -186,7 +186,7 @@ try {
   S.date = S.dates.find((d) => S.venues.filter((v) => all(v.id, d).some(open)).length >= Math.min(5, S.venues.length / 3)) ?? S.dates[0];
   // /#<id>, or /?sauna=<id> from older links.
   const want = location.hash.slice(1) || landing.get('sauna');
-  if (venueById(want)) S.sel = want;
+  if (venueById(want)) { S.sel = want; track('venue_open', want, 'link'); }
   draw();
   get('/api/history').then((h) => { S.silent = new Set(Object.keys(h.venues).filter((k) => h.venues[k].silent)); drawCard(); }).catch(() => {});
   await initMap(); drawPins(); document.fonts.ready.then(tidy);

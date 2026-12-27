@@ -97,4 +97,5 @@ track('pageview');
 try {
   [S.venues, S.h] = await Promise.all([loadVenues(), get('/api/history')]);
   route();
+  if (S.sel && S.sel === location.hash.slice(1)) track('venue_open', S.sel, 'link');
 } catch (e) { console.warn(e); $('#rows').innerHTML = '<p class="note">The saunas couldn\'t be loaded. Reload the page to try again.</p>'; }

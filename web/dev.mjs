@@ -52,7 +52,7 @@ const asset = (path) => {
   if (!extname(f)) f += '.html';
   return f.startsWith(PUBLIC) && existsSync(f) ? new Response(readFileSync(f), { headers: { 'Content-Type': TYPES[extname(f)] ?? 'text/plain', 'Cache-Control': 'no-store' } }) : new Response('Not found', { status: 404 });
 };
-const env = { DB, INGEST_TOKEN: 'local', SITE_URL: LIVE, ASSETS: { fetch: async (r) => asset(new URL(r.url).pathname) } };
+const env = { DB, INGEST_TOKEN: 'local', STATS_TOKEN: 'local', SITE_URL: LIVE, ASSETS: { fetch: async (r) => asset(new URL(r.url).pathname) } };
 const PAGES = /^\/($|all$|app$|areas\/|saunas($|\/)|robots\.txt$|sitemap\.xml$)/; // matches functions/
 createServer(async (req, res) => {
   const chunks = [];
