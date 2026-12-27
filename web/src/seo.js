@@ -160,7 +160,7 @@ function setFooter(venues) {
   footerLinks = `
     ${areas.length ? `<nav aria-label="Saunas by area"><p><b>Saunas by area:</b> ${areas.map(([slug, a]) => `<a href="/areas/${slug}">${esc(a.name)}</a>`).join(' · ')} · <a href="/saunas">All saunas</a></p></nav>` : ''}
     <p>Counts come from each sauna's public booking page, checked every 15 minutes. Book on the sauna's own site. Sauna Finder isn't affiliated with any of them. Members-only and private sessions are left out. Visits are counted without cookies.</p>
-    <p><a href="/agents">Ask your AI assistant</a> · <a href="/privacy">Privacy</a> · <a href="/support">Support</a></p>`;
+    <p><a href="/privacy">Privacy</a> · <a href="/support">Support</a></p>`;
   return footerLinks;
 }
 
