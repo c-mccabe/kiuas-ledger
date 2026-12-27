@@ -52,8 +52,10 @@ jobs:
           site=https://sauna-finder.pages.dev
           same() { for f in common.js map.js saunas.js page.js site.css; do curl -fsS "$site/$f" | cmp -s - "$f" || { echo "$f is not the new one yet"; return 1; }; done; }
           for i in $(seq 12); do same && break; [ "$i" = 12 ] && exit 1; sleep 10; done
-          for p in / /saunas /areas/east /privacy /support /stats '/api/venues?lite' /api/day /api/history; do
+          for p in / /saunas /areas/east /privacy /support /agents /stats '/api/venues?lite' /api/day /api/history; do
             curl -fsSL -o /dev/null -w "%{http_code} $p\n" "$site$p"
           done
           page=$(curl -fsS "$site/sitemap.xml" | grep -o '/saunas/[a-z0-9-]*' | head -1)
           curl -fsS "$site$page" | grep -q data-book && echo "200 $page, with booking links"
+          curl -fsS "$site/mcp" -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' \
+            -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"find_sessions","arguments":{"days":7,"limit":1}}}' | grep -q 'sessions_found' && echo "200 /mcp, answering questions"

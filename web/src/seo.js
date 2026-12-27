@@ -6,6 +6,7 @@
 //   /areas/:slug      the map for one region
 //   /saunas           every sauna and how busy it usually is
 //   /saunas/:slug     one sauna: this week's sessions, prices, busy times
+//   /privacy, /support, /agents   plain text, from about.js
 //   /sitemap.xml, /robots.txt
 
 import { REGIONS, regionOf } from './regions.js';
@@ -16,18 +17,18 @@ import { PAGES } from './about.js';
 
 const TZ = 'Europe/London';
 const DAYS_AHEAD = 7;
-const londonDate = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: TZ }).format(d);
+export const londonDate = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: TZ }).format(d);
 const fmtTime = (d) => new Intl.DateTimeFormat('en-GB', { timeZone: TZ, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(d);
 const fmtDay = (d) => new Intl.DateTimeFormat('en-GB', { timeZone: TZ, weekday: 'long', day: 'numeric', month: 'long' }).format(d);
 const fmtDayShort = (d) => new Intl.DateTimeFormat('en-GB', { timeZone: TZ, weekday: 'short', day: 'numeric', month: 'short' }).format(d);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
 // Same rule as map.js: members-only slots aren't bookable by the public.
-const MEMBERS = /\bmembers\b|\bprivate (booking|hire)\b/i;
+export const MEMBERS = /\bmembers\b|\bprivate (booking|hire)\b/i;
 
 const AREAS = REGIONS;
 
-function bookingUrl(url, content) {
+export function bookingUrl(url, content) {
   try {
     const u = new URL(url);
     u.searchParams.set('utm_source', 'saunafinder');
@@ -40,7 +41,7 @@ function bookingUrl(url, content) {
   }
 }
 
-function km(a, b) {
+export function km(a, b) {
   const r = Math.PI / 180;
   const x = (b.lng - a.lng) * r * Math.cos(((a.lat + b.lat) / 2) * r);
   const y = (b.lat - a.lat) * r;
@@ -68,7 +69,7 @@ function html(body, request, env, status = 200) {
 
 // ---- data -----------------------------------------------------------------
 
-async function loadVenues(env) {
+export async function loadVenues(env) {
   const { results } = await env.DB.prepare(`SELECT * FROM venues ORDER BY venue, site`).all();
   return withNames(results).map((v) => ({ ...v, area: regionOf(v.address) }));
 }
@@ -159,7 +160,7 @@ function setFooter(venues) {
   footerLinks = `
     ${areas.length ? `<nav aria-label="Saunas by area"><p><b>Saunas by area:</b> ${areas.map(([slug, a]) => `<a href="/areas/${slug}">${esc(a.name)}</a>`).join(' · ')} · <a href="/saunas">All saunas</a></p></nav>` : ''}
     <p>Counts come from each sauna's public booking page, checked every 15 minutes. Book on the sauna's own site. Sauna Finder isn't affiliated with any of them. Members-only and private sessions are left out. Visits are counted without cookies.</p>
-    <p><a href="/privacy">Privacy</a> · <a href="/support">Support</a></p>`;
+    <p><a href="/agents">Ask your AI assistant</a> · <a href="/privacy">Privacy</a> · <a href="/support">Support</a></p>`;
   return footerLinks;
 }
 
@@ -333,7 +334,7 @@ function notFound(request, env, venues) {
   return html(res.replace('<meta name="description"', '<meta name="robots" content="noindex">\n  <meta name="description"'), request, env, 404);
 }
 
-// Privacy and support. They still open when the database can't be read, just
+// Privacy, support and connecting an AI assistant. They still open when the database can't be read, just
 // without the footer's area links.
 async function aboutPage(path, request, env) {
   setFooter(await loadVenues(env).catch(() => []));

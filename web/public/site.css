@@ -139,3 +139,4 @@ h3{font-size:17px;font-weight:600;margin:36px 0 14px}
 /* Privacy and support start with the heading, with no breadcrumb above it. */
 .page > h1:first-child { margin-top: 32px; }
 .page > h1:first-child ~ p { margin-bottom: 10px; }
+.page pre{overflow-x:auto;margin:12px 0;padding:14px 16px;border-radius:12px;background:var(--soft);font-size:14px}.page ul,.page ol{max-width:68ch}
