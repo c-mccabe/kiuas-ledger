@@ -22,7 +22,7 @@ const OUT_FILE = join(ROOT, 'out', 'run.json');
 
 // Platforms where a day can come back empty although sessions exist: a page that
 // didn't load, or (Acuity) a day that is sold out.
-const CAN_MISS_DAYS = new Set(['periode', 'wunderbook', 'acuity']);
+const CAN_MISS_DAYS = new Set(['wunderbook', 'acuity']);
 
 const COLUMNS = [
   'scraped_at_utc', 'venue', 'site', 'platform', 'session_id', 'date', 'weekday', 'start_local',
