@@ -99,7 +99,7 @@ function summarise(sessions) {
 
 // ---- layout ---------------------------------------------------------------
 
-const nav = (page) => `<header class="${page === 'map' ? 'panel ' : ''}top" id="nav"><a class="brand" href="/">Sauna Finder</a><nav aria-label="Main"><a href="/"${page === 'map' ? ' aria-current="page"' : ''}>Map</a><a href="/saunas"${page === 'saunas' ? ' aria-current="page"' : ''}>Saunas</a></nav></header>`;
+const nav = (page) => `<header class="${page === 'map' ? 'panel ' : ''}top" id="nav"><a class="brand" href="/"><img src="/icon.svg" alt="" width="34" height="34">Sauna Finder</a><nav aria-label="Main"><a href="/"${page === 'map' ? ' aria-current="page"' : ''}>Map</a><a href="/saunas"${page === 'saunas' ? ' aria-current="page"' : ''}>Saunas</a></nav></header>`;
 
 const MAPLIBRE = 'https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl';
 
@@ -130,7 +130,8 @@ function layout({ site, path, title, description, jsonld, cls, attrs = '', head 
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}">
   <meta name="theme-color" content="#ffffff">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><ellipse cx='16' cy='25' rx='13' ry='5' fill='%2322292d'/><ellipse cx='14' cy='17' rx='9' ry='4.5' fill='%234d585e'/><ellipse cx='17' cy='10' rx='6' ry='3.5' fill='%23db6a2c'/></svg>">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&display=swap">
   ${head}<link rel="stylesheet" href="/site.css">${headTags({ site, path, title, description, jsonld })}
@@ -148,10 +149,7 @@ const textPage = (opts) => layout({
   body: `  ${nav('')}
   <main class="page">${opts.body}</main>
   <footer class="foot">${footerLinks}</footer>
-  <script>
-    // Same cookieless page count as the map (see /api/e).
-    try { const q = new URLSearchParams(location.search); navigator.sendBeacon('/api/e', JSON.stringify({ t: 'pageview', p: location.pathname, r: document.referrer, u: q.get('utm_source') ?? q.get('ref') })); } catch {}
-  </script>`,
+  <script type="module" src="/page.js"></script>`,
 });
 
 const WEEKDAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
@@ -178,7 +176,7 @@ function chip(s, v) {
   const tip = esc(`${s.name ?? ''}${s.duration_min ? `, ${s.duration_min} min` : ''}`);
   if (s.left === 0) return `<span class="chip full" title="${tip}">${t} <b>Full</b></span>`;
   const busy = s.left <= 3 ? ' low' : '';
-  return `<a class="chip${busy}" title="${tip}" href="${esc(bookingUrl(v.url, 'seo'))}" rel="nofollow noopener" target="_blank">${t} <b>${s.left} left</b></a>`;
+  return `<a class="chip${busy}" title="${tip}" href="${esc(bookingUrl(s.book_url ?? v.url, 'seo'))}" data-book="${v.id}" data-kind="${s.book_url ? 'session' : 'venue'}" rel="nofollow noopener" target="_blank">${t} <b>${s.left} left</b></a>`;
 }
 
 function nextLine(sum) {
@@ -259,7 +257,7 @@ async function venuePage(slug, request, env) {
       ${pct != null ? `<dt>This week</dt><dd>${pct}% booked so far</dd>` : ''}
     </dl>
     <div class="cta">
-      <a class="btn" href="${esc(bookingUrl(v.url, 'seo_venue'))}" rel="nofollow noopener" target="_blank">Book at ${esc(v.name)}</a>
+      <a class="btn" href="${esc(bookingUrl(v.url, 'seo_venue'))}" data-book="${v.id}" data-kind="venue" rel="nofollow noopener" target="_blank">Book at ${esc(v.name)}</a>
       <a class="ghost" href="/#${v.id}">See it on the map</a>
     </div>
     <h2>Next 7 days</h2>

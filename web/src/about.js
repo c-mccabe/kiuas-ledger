@@ -25,7 +25,7 @@ export const PAGES = {
 <h2>The website</h2>
 <ul>
   <li><strong>Starred saunas</strong> are saved only in your browser.</li>
-  <li><strong>Visit counts:</strong> we count page views, saunas opened, filters used and booking links pressed. With each we store the time, the page, the site you came from, any campaign name in the link you followed, your country, and whether you're on a phone or a computer. We keep these counts with no set end date.</li>
+  <li><strong>Visit counts:</strong> we count page views, saunas opened, filters used and booking links pressed. With each we store the time, the page, the site you came from, any campaign tags in the link you followed, your country, and whether you're on a phone or a computer. We keep these counts with no set end date.</li>
   <li>To count each visitor once a day, we turn your IP address and browser type into a scrambled code that changes every day. We store the code but not the IP address, and the code can't link one day's visit to the next.</li>
   <li><strong>Other services:</strong> every page loads its typeface from <a href="https://policies.google.com/privacy">Google Fonts</a>. The map loads from <a href="https://openfreemap.org/privacy/">OpenFreeMap</a> and the unpkg code library. Each of them receives your IP address, as any website you load does.</li>
 </ul>

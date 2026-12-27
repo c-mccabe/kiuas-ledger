@@ -31,6 +31,8 @@
     td, th { padding: 6px 0; border-top: 1px solid var(--rule); text-align: left; }
     th { color: var(--stone-3); font-weight: 500; font-size: 12.5px; border-top: 0; }
     td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+    .panel:has(table) { overflow-x: auto; }
+    td + td, th + th { padding-left: 14px; }
     .muted { color: var(--stone-3); font-size: 13px; }
     form[hidden], .range[hidden] { display: none; }
     form { display: flex; gap: 8px; margin-top: 30px; }
@@ -106,9 +108,11 @@ function render(s) {
     <div class="panel"><h2>Visitors per day</h2>${bars(s.daily, 'visitors', '', s.since)}</div>
     <div class="panel"><h2>Booking clicks per day</h2>${bars(s.daily, 'book_clicks', 'clicks', s.since)}</div>
     <div class="panel"><h2>By sauna</h2>${table(s.venues, [['venue_id', 'Sauna'], ['opens', 'Opened', 1], ['session_clicks', 'Session clicks', 1], ['book_clicks', 'All booking clicks', 1]])}</div>
+    <div class="panel"><h2>Campaigns</h2>${table(s.campaigns, [['source', 'Source'], ['medium', 'Medium'], ['campaign', 'Campaign'], ['content', 'Content'], ['landing', 'Landed on'], ['visitors', 'Visitors', 1], ['clicking_visitors', 'Clicked to book', 1], ['book_clicks', 'Booking clicks', 1]])}
+      <p class="muted">From links tagged like /saunas?utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=january. A booking click counts for the first tagged link the visitor followed that day.</p></div>
+    <div class="panel"><h2>Pages</h2>${table(s.pages, [['name', 'Page'], ['visitors', 'Visitors', 1], ['pageviews', 'Views', 1], ['book_clicks', 'Booking clicks', 1]])}</div>
     <div class="grid2">
       <div class="panel"><h2>Where visitors came from</h2>${table(s.referrers, [['name', 'Referrer'], ['visitors', 'Visitors', 1]])}</div>
-      <div class="panel"><h2>Campaigns (utm_source or ?ref=)</h2>${table(s.sources, [['name', 'Source'], ['visitors', 'Visitors', 1]])}</div>
       <div class="panel"><h2>Devices</h2>${table(s.devices, [['name', 'Device'], ['visitors', 'Visitors', 1]])}</div>
       <div class="panel"><h2>Countries</h2>${table(s.countries, [['name', 'Country'], ['visitors', 'Visitors', 1]])}</div>
       <div class="panel"><h2>Filters used</h2>${table(s.filters, [['name', 'Filter'], ['uses', 'Uses', 1]])}</div>

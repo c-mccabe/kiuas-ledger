@@ -76,8 +76,8 @@ function venueCard(v) {
     }).join('')}</div>`;
   return `<div class="ch"><div><h1>${esc(v.name)}${starButton(v)}</h1><p>${esc(v.address)}</p></div><button class="x" data-close="1" aria-label="Back to all saunas"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button></div>
     <div class="scroll">${S.silent.has(v.id) && day.length ? '<p class="warn">This sauna\'s calendar has shown no bookings for weeks, so its spaces may be wrong.</p>' : ''}${body}</div>
-    <div class="cf"><a class="btn" href="${esc(bookingUrl(v.url, cur ? 'session' : 'venue'))}" data-book="${v.id}" data-kind="${cur ? 'session' : 'venue'}" target="_blank" rel="noopener">${cur ? `Book ${cur.start_local}${cur.price ? `, ${money(cur.price)}` : ''}` : 'Go to booking site'}</a>
-    <p>${cur ? `Opens their site. Choose ${dayWord()}, ${cur.start_local} there.` : `<a href="/saunas#${v.id}">See when it's usually busy</a>`}</p></div>`;
+    <div class="cf"><a class="btn" href="${esc(bookingUrl(cur?.book_url ?? v.url, cur ? 'session' : 'venue'))}" data-book="${v.id}" data-kind="${cur ? 'session' : 'venue'}" target="_blank" rel="noopener">${cur ? `Book ${cur.start_local}${cur.price ? `, ${money(cur.price)}` : ''}` : 'Go to booking site'}</a>
+    <p>${cur ? `Opens their site. ${cur.book_url ? 'Check it shows' : 'Choose'} ${dayWord()}, ${cur.start_local}${cur.book_url ? '' : ' there'}.` : `<a href="/saunas#${v.id}">See when it's usually busy</a>`}</p></div>`;
 }
 
 // --- map ----------------------------------------------------------------------
@@ -186,7 +186,7 @@ try {
   S.date = S.dates.find((d) => S.venues.filter((v) => all(v.id, d).some(open)).length >= Math.min(5, S.venues.length / 3)) ?? S.dates[0];
   // /#<id>, or /?sauna=<id> from older links.
   const want = location.hash.slice(1) || landing.get('sauna');
-  if (venueById(want)) S.sel = want;
+  if (venueById(want)) { S.sel = want; track('venue_open', want, 'link'); }
   draw();
   get('/api/history').then((h) => { S.silent = new Set(Object.keys(h.venues).filter((k) => h.venues[k].silent)); drawCard(); }).catch(() => {});
   await initMap(); drawPins(); document.fonts.ready.then(tidy);

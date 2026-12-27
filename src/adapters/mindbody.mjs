@@ -7,7 +7,7 @@
 // studios that also run yoga and pilates need `include` so only sauna sessions
 // are kept.
 
-import { USER_AGENT, londonMidnightIso, session } from '../lib.mjs';
+import { USER_AGENT, londonDate, londonMidnightIso, session } from '../lib.mjs';
 
 const API = 'https://prod-mkt-gateway.mindbody.io/v1/search/class_times';
 const PAGE = 100;
@@ -34,20 +34,24 @@ export async function scrape({ slug, include }, { dates }) {
     });
     const text = await res.text();
     if (!res.ok) throw new Error(`mindbody ${slug}: HTTP ${res.status} ${text.slice(0, 200)}`);
-    const { data } = JSON.parse(text);
-    for (const { id, attributes: a } of data) {
+    const { data, included = [] } = JSON.parse(text);
+    const slugs = new Map(included.filter((i) => i.type === 'course').map((i) => [i.id, i.attributes?.slug]));
+    for (const { id, attributes: a, relationships } of data) {
       if (!a.capacity || (keep && !keep.test(a.displayName ?? ''))) continue;
       // The cheapest drop-in that isn't an intro offer, e.g. off-peak sauna £12
       // where the general "studio or sauna" drop-in is £19.
       const drop = (a.purchaseOptions ?? []).filter((o) => o.isSingleSession && !o.isIntroOffer).map((o) => Number(o.pricing?.online));
+      const course = slugs.get(relationships?.course?.data?.id);
+      const start = new Date(a.startTime);
       out.push(session({
         id: String(JSON.parse(a.inventoryRefJson ?? '{}').mb_class_id ?? id),
-        start: new Date(a.startTime),
+        start,
         durationMin: a.duration ?? '',
         name: a.displayName.replace(/^(SAUNA|SPA)\s*[:-]\s*/i, ''),
         capacity: a.capacity,
         booked: a.capacity - Math.max(0, a.openings ?? a.webOpenings ?? 0),
         price: drop.length ? Math.min(...drop) : null,
+        url: course ? `https://www.mindbodyonline.com/explore/fitness/classes/${course}#${id}-${londonDate(start)}` : null,
       }));
     }
     if (data.length < PAGE) break;

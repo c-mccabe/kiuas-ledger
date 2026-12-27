@@ -23,7 +23,7 @@ const londonDate = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: TZ }).for
 const CHUNK = 400;
 
 // What a session row holds besides its key and first/last_seen.
-const FIELDS = ['start_utc', 'date', 'weekday', 'start_local', 'duration_min', 'name', 'capacity', 'booked', 'waitlist', 'price'];
+const FIELDS = ['start_utc', 'date', 'weekday', 'start_local', 'duration_min', 'name', 'capacity', 'booked', 'waitlist', 'price', 'book_url'];
 
 const json = (data, status = 200, maxAge = 0) => new Response(JSON.stringify(data), {
   status,
@@ -43,13 +43,14 @@ async function ingest(request, env) {
   }
   const at = run.scraped_at;
   // Compare the run with what's stored here rather than in SQL: one read of the
-  // coming week, where the statements below would each look up every session
+  // days it covers, where the statements below would each look up every session
   // again (D1's free tier allows 5M row reads a day). They still check for
   // themselves, so a row sent needlessly changes nothing.
   const cutoff = new Date(new Date(at).getTime() + 15 * 60000).toISOString();
+  const dates = [...new Set([...(run.dates ?? []), ...run.rows.map((r) => r.date)])].sort();
   const { results: stored } = await env.DB.prepare(`
-    SELECT venue_id, session_id, ${FIELDS.join(', ')} FROM sessions WHERE date >= ?1
-  `).bind(cutoff.slice(0, 10)).all();
+    SELECT venue_id, session_id, ${FIELDS.join(', ')} FROM sessions WHERE date >= ?1 AND date <= ?2
+  `).bind([cutoff.slice(0, 10), dates[0] ?? ''].sort()[1], dates.at(-1) ?? '').all();
   const keyOf = (r) => `${r.venue_id}|${r.session_id}`;
   const current = new Map(stored.map((s) => [keyOf(s), s]));
   const changed = run.rows.filter((r) => {
@@ -87,36 +88,40 @@ async function ingest(request, env) {
     // Stop updating a session once it has started, so it keeps its final numbers.
     stmts.push(env.DB.prepare(`
       INSERT INTO sessions (venue_id, session_id, start_utc, date, weekday, start_local, duration_min, name,
-                            capacity, booked, waitlist, price, first_seen, last_seen)
+                            capacity, booked, waitlist, price, book_url, first_seen, last_seen)
       SELECT r->>'venue_id', r->>'session_id', r->>'start_utc', r->>'date', r->>'weekday', r->>'start_local',
-             r->>'duration_min', r->>'name', r->>'capacity', r->>'booked', r->>'waitlist', r->>'price', ?1, ?1
+             r->>'duration_min', r->>'name', r->>'capacity', r->>'booked', r->>'waitlist', r->>'price', r->>'book_url', ?1, ?1
       FROM (SELECT value AS r FROM json_each(?2)) WHERE (r->>'minutes_to_start') >= -15
       ON CONFLICT (venue_id, session_id) DO UPDATE SET
         start_utc = excluded.start_utc, date = excluded.date, weekday = excluded.weekday,
         start_local = excluded.start_local, duration_min = excluded.duration_min, name = excluded.name,
         capacity = excluded.capacity, booked = excluded.booked, waitlist = excluded.waitlist,
-        price = excluded.price, last_seen = excluded.last_seen
+        price = excluded.price, book_url = excluded.book_url, last_seen = excluded.last_seen
       WHERE sessions.capacity IS NOT excluded.capacity OR sessions.booked IS NOT excluded.booked
          OR sessions.waitlist IS NOT excluded.waitlist OR sessions.start_utc IS NOT excluded.start_utc
          OR sessions.name IS NOT excluded.name OR sessions.duration_min IS NOT excluded.duration_min
-         OR sessions.price IS NOT excluded.price
+         OR sessions.price IS NOT excluded.price OR sessions.book_url IS NOT excluded.book_url
     `).bind(at, chunk));
   }
   // Drop upcoming sessions that this run no longer lists (cancelled, or wrongly
   // recorded before), but only on venue-days the run actually returned rows for,
-  // so one failed page load doesn't wipe a day.
+  // so one failed page load doesn't wipe a day. For the venues in `complete` a
+  // later day without rows really is empty, e.g. closed since it was first listed.
   // (last_seen only moves when a row changes, so match on session ids.)
   const venueDays = [...new Set(run.rows.map((r) => `${r.venue_id}|${r.date}`))];
-  const listed = new Set(venueDays), seen = new Set(run.rows.map(keyOf));
-  const gone = stored.filter((s) => s.start_utc > cutoff && listed.has(`${s.venue_id}|${s.date}`) && !seen.has(keyOf(s)));
+  const today = londonDate(new Date(at));
+  const listed = new Set(venueDays), complete = new Set(run.complete), seen = new Set(run.rows.map(keyOf));
+  const gone = stored.filter((s) => s.start_utc > cutoff && !seen.has(keyOf(s))
+    && (listed.has(`${s.venue_id}|${s.date}`) || (s.date > today && complete.has(s.venue_id))));
   if (gone.length) {
     stmts.push(env.DB.prepare(`
       DELETE FROM sessions WHERE (venue_id, session_id) IN (SELECT value->>0, value->>1 FROM json_each(?1))
     `).bind(JSON.stringify(gone.map((s) => [s.venue_id, s.session_id]))));
   }
-  if (changed.length || gone.length) stmts.push(outdateDays(env, at));
+  // A session moved to another day outdates both days.
+  const outdated = new Set([...changed, ...gone, ...changed.map((r) => current.get(keyOf(r))).filter(Boolean)].map((s) => s.date));
+  if (outdated.size) stmts.push(outdateDays(env, at, [...outdated]));
   // Note which venues were read today, so averages can skip days a feed failed.
-  const today = londonDate(new Date(at));
   const readToday = venueDays.filter((k) => k.endsWith(`|${today}`)).map((k) => k.split('|')[0]);
   stmts.push(env.DB.prepare(`
     INSERT INTO venue_days (venue_id, date) SELECT value, ?1 FROM json_each(?2) WHERE true ON CONFLICT DO NOTHING
@@ -187,6 +192,8 @@ async function curve(url, env) {
 const EVENT_TYPES = new Set(['pageview', 'book_click', 'venue_open', 'filter']);
 const BOT = /bot|crawl|spider|slurp|preview|headless|lighthouse|monitor|curl|wget|python|node-fetch/i;
 const clip = (v, n = 120) => (v == null ? null : String(v).slice(0, n));
+// Campaign tags are typed by hand, so "Instagram" and "instagram " count as one.
+const tag = (v) => clip(v == null ? null : String(v).trim().toLowerCase(), 60) || null;
 
 async function sha256hex(text) {
   const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
@@ -210,10 +217,10 @@ async function track(request, env) {
   if (referrer && referrer === new URL(request.url).hostname) referrer = null;
 
   await env.DB.prepare(`
-    INSERT INTO events (ts, day, visitor, type, venue_id, detail, path, referrer, utm_source, country, device)
-    VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11)
+    INSERT INTO events (ts, day, visitor, type, venue_id, detail, path, referrer, utm_source, utm_medium, utm_campaign, utm_content, country, device)
+    VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12, ?13, ?14)
   `).bind(
-    now.toISOString(), day, visitor, e.t, clip(e.v, 60), clip(e.d), clip(e.p, 200), referrer, clip(e.u, 60),
+    now.toISOString(), day, visitor, e.t, clip(e.v, 60), clip(e.d), clip(e.p, 200), referrer, tag(e.u), tag(e.um), tag(e.uc), tag(e.ux),
     request.cf?.country ?? null, /Mobi|Android|iPhone/i.test(ua) ? 'mobile' : 'desktop',
   ).run();
   return new Response(null, { status: 204 });
@@ -225,7 +232,7 @@ async function stats(url, request, env) {
   const days = Math.min(365, Math.max(1, Number(url.searchParams.get('days')) || 30));
   const since = londonDate(new Date(Date.now() - (days - 1) * 86400e3));
   const q = (sql) => env.DB.prepare(sql).bind(since).all().then((r) => r.results);
-  const [totals, daily, venues, referrers, sources, countries, devices, filters] = await Promise.all([
+  const [totals, daily, venues, referrers, campaigns, pages, countries, devices, filters] = await Promise.all([
     q(`SELECT count(DISTINCT visitor || day) AS visitors,
               sum(type = 'pageview') AS pageviews,
               sum(type = 'book_click') AS book_clicks,
@@ -241,8 +248,20 @@ async function stats(url, request, env) {
        FROM events WHERE day >= ?1 AND venue_id IS NOT NULL GROUP BY venue_id ORDER BY book_clicks DESC, opens DESC`),
     q(`SELECT coalesce(referrer, '(direct)') AS name, count(DISTINCT visitor || day) AS visitors
        FROM events WHERE day >= ?1 AND type = 'pageview' GROUP BY name ORDER BY visitors DESC LIMIT 20`),
-    q(`SELECT utm_source AS name, count(DISTINCT visitor || day) AS visitors
-       FROM events WHERE day >= ?1 AND type = 'pageview' AND utm_source IS NOT NULL GROUP BY name ORDER BY visitors DESC LIMIT 20`),
+    // Tags are only on the landing URL, so each visitor's day goes to the first
+    // tagged link they followed, along with any booking clicks after it.
+    q(`WITH landed AS (
+         SELECT day, visitor, min(id) AS id, path, utm_source, utm_medium, utm_campaign, utm_content
+         FROM events WHERE day >= ?1 AND type = 'pageview' AND utm_source IS NOT NULL GROUP BY day, visitor),
+       clicks AS MATERIALIZED (SELECT id, day, visitor FROM events WHERE day >= ?1 AND type = 'book_click')
+       SELECT utm_source AS source, utm_medium AS medium, utm_campaign AS campaign, utm_content AS content, path AS landing,
+              count(DISTINCT l.visitor || l.day) AS visitors, count(c.id) AS book_clicks,
+              count(DISTINCT CASE WHEN c.id IS NOT NULL THEN l.visitor || l.day END) AS clicking_visitors
+       FROM landed l LEFT JOIN clicks c ON c.visitor = l.visitor AND c.day = l.day AND c.id > l.id
+       GROUP BY source, medium, campaign, content, landing ORDER BY visitors DESC, book_clicks DESC LIMIT 50`),
+    q(`SELECT path AS name, count(DISTINCT CASE WHEN type = 'pageview' THEN visitor || day END) AS visitors,
+              sum(type = 'pageview') AS pageviews, sum(type = 'book_click') AS book_clicks
+       FROM events WHERE day >= ?1 AND path IS NOT NULL GROUP BY name ORDER BY visitors DESC, book_clicks DESC LIMIT 50`),
     q(`SELECT coalesce(country, '??') AS name, count(DISTINCT visitor || day) AS visitors
        FROM events WHERE day >= ?1 GROUP BY name ORDER BY visitors DESC LIMIT 15`),
     q(`SELECT device AS name, count(DISTINCT visitor || day) AS visitors
@@ -250,7 +269,7 @@ async function stats(url, request, env) {
     q(`SELECT detail AS name, count(*) AS uses
        FROM events WHERE day >= ?1 AND type = 'filter' GROUP BY name ORDER BY uses DESC LIMIT 20`),
   ]);
-  return json({ since, days, totals: totals[0], daily, venues, referrers, sources, countries, devices, filters });
+  return json({ since, days, totals: totals[0], daily, venues, referrers, campaigns, pages, countries, devices, filters });
 }
 
 export default {

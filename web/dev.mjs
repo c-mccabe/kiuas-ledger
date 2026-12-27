@@ -46,13 +46,13 @@ if (isNew) {
   db.exec(execFileSync('node', [join(HERE, 'backfill-venue-days.mjs')], { maxBuffer: 1e8 }).toString());
 }
 
-const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png' };
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.svg': 'image/svg+xml' };
 const asset = (path) => {
   let f = join(PUBLIC, normalize(path));
   if (!extname(f)) f += '.html';
   return f.startsWith(PUBLIC) && existsSync(f) ? new Response(readFileSync(f), { headers: { 'Content-Type': TYPES[extname(f)] ?? 'text/plain', 'Cache-Control': 'no-store' } }) : new Response('Not found', { status: 404 });
 };
-const env = { DB, INGEST_TOKEN: 'local', SITE_URL: LIVE, ASSETS: { fetch: async (r) => asset(new URL(r.url).pathname) } };
+const env = { DB, INGEST_TOKEN: 'local', STATS_TOKEN: 'local', SITE_URL: LIVE, ASSETS: { fetch: async (r) => asset(new URL(r.url).pathname) } };
 const PAGES = /^\/($|all$|app$|privacy\/?$|support\/?$|areas\/|saunas($|\/)|robots\.txt$|sitemap\.xml$)/; // matches functions/
 createServer(async (req, res) => {
   const chunks = [];

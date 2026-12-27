@@ -29,6 +29,7 @@ export async function scrape({ clubId }, { dates }) {
         capacity: s.booking_spaces,
         booked: Math.min(s.booking_spaces, (s.booking_count ?? 0) + (s.event_bookings_count ?? 0)),
         price: Number(s.price),
+        url: `https://lowlu.com/book?${new URLSearchParams({ clubId, date, sessionId: s.id })}`,
       }));
     }
   }
