@@ -71,6 +71,8 @@ export const PAGES = {
 <p>The numbers come from each sauna's public booking page, which we check about every 15 minutes during the day, and less often for dates more than a week away, so a place can go in between. The sauna's own site is always right.</p>
 <h3>Why is a sauna missing?</h3>
 <p>We can only show saunas whose public booking page lets us see how many places are left. If you know one we've missed, let us know.</p>
+<h3>Can I ask my AI assistant instead?</h3>
+<p>Yes, if it supports MCP. See <a href="/agents">how to connect it</a>.</p>
 <h3>Is Sauna Finder run by the saunas?</h3>
 <p>No. It's independent and isn't affiliated with any of them.</p>`,
   },  '/agents': {
