@@ -2,8 +2,8 @@
 // privacy text true: it covers what /api/e stores (worker.js), what the pages
 // load from other sites (seo.js, map.js) and the iPhone app.
 
-// Public address for questions. /support must not go live while this is empty.
-const CONTACT = '';
+// Public address for questions, shown on /support.
+const CONTACT = 'conormccabe3@gmail.com';
 
 export const PAGES = {
   '/privacy': {
@@ -49,7 +49,7 @@ export const PAGES = {
 <p>For the Sauna Finder website and iPhone app.</p>
 
 <h2>Contact</h2>
-<p>Questions, bugs or ideas: ${CONTACT ? `email <a href="mailto:${CONTACT}">${CONTACT}</a>.` : '<mark>[contact address to be added before this page goes live]</mark>'}</p>
+<p>Questions, bugs or ideas: email <a href="mailto:${CONTACT}">${CONTACT}</a>.</p>
 
 <h2>Common questions</h2>
 <h3>How do I book?</h3>
