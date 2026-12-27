@@ -37,6 +37,7 @@ export async function scrape({ host, categories, exclude, serviceCapacity }, { d
           capacity,
           booked: Math.max(0, capacity - t.slotsAvailable),
           price: Number(type.price),
+          url: `https://${host}/schedule/${business.ownerKey}/appointment/${id}/calendar/any/datetime/${encodeURIComponent(t.time.replace(/([+-]\d\d)(\d\d)$/, '$1:$2'))}`,
         }));
       }
     }

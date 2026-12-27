@@ -3,6 +3,7 @@
 // `lat`/`lng` are postcode centroids (postcodes.io) unless noted.
 
 const CSB = 'SH0vNlUuu9dpOHIFCYOQ'; // Community Sauna Baths' Periode merchant id
+const PULSE_PREFIX = '^sauna & plunge\\s*\\|\\s*'; // every Pulse session name starts with it
 const CSB_BOOK = 'https://www.community-sauna.co.uk/book';
 
 export const VENUES = [
@@ -10,13 +11,13 @@ export const VENUES = [
     id: 'druid-street', venue: 'Druid Street Saunas', site: 'Bermondsey', platform: 'bookee',
     address: '132 Druid St, London SE1 2HH', lat: 51.49911, lng: -0.07368,
     url: 'https://www.druidstreetsaunas.co.uk/schedule',
-    config: { urlPrefix: 'druidstreetsaunas', regionId: 2161 },
+    config: { urlPrefix: 'druidstreetsaunas', regionId: 2161, page: 'https://www.druidstreetsaunas.co.uk/schedule' },
   },
   {
     id: 'sauna-social-club-peckham', venue: 'Sauna Social Club', site: 'Peckham', platform: 'bookee',
     address: 'Brayards Rd, London SE15 2AG', lat: 51.46894, lng: -0.06097,
     url: 'https://www.saunasocialclub.co.uk/book',
-    config: { urlPrefix: 'saunasocialclub', regionId: 1383 },
+    config: { urlPrefix: 'saunasocialclub', regionId: 1383, page: 'https://www.saunasocialclub.co.uk/book' },
   },
 
   {
@@ -49,20 +50,20 @@ export const VENUES = [
     id: 'arc-canary-wharf', venue: 'Arc', site: 'Canary Wharf', platform: 'marianatek',
     address: '1 Crossrail Place, London E14 5AR', lat: 51.50613, lng: -0.01782,
     url: 'https://www.arc-community.com/book-now',
-    config: { tenant: 'arc', region: '48541', location: '48717' },
+    config: { tenant: 'arc', region: '48541', location: '48717', page: 'https://www.arc-community.com/book-now' },
   },
   {
-    id: 'hotdrop-battersea', venue: 'Hotdrop', site: 'Battersea', platform: 'arketa',
-    // Coordinates from Arketa's own location record.
+    id: 'hotdrop-battersea', venue: 'Hotdrop', site: 'Battersea', platform: 'hotdrop',
+    // Coordinates from the location record of its former booking system, Arketa.
     address: "66 Queen's Circus, London SW8 4LL", lat: 51.47754, lng: -0.14769,
     url: 'https://hotdropsauna.uk/book',
-    config: { hostId: 'NrCKCtOazfUlmPpjh1VLVgScSph2' },
+    config: {},
   },
   {
     id: 'sauna-and-plunge-shoreditch', venue: 'Sauna & Plunge', site: 'Shoreditch', platform: 'momence',
     address: '81 Great Eastern St, London EC2A 3HU', lat: 51.52524, lng: -0.08235,
     url: 'https://saunaandplunge.life/book-now/',
-    config: { boardId: 79524, serviceId: 110021, durationMin: 30 },
+    config: { hostId: 99521, boardId: 79524, serviceId: 110021, durationMin: 30 },
   },
 
   {
@@ -84,10 +85,11 @@ export const VENUES = [
     config: { hostId: 130322, include: 'sauna' },
   },
   {
-    id: 'innervisions-south-bermondsey', venue: 'Innervisions Alchemy', site: 'South Bermondsey', platform: 'momence-schedule',
+    id: 'innervisions-south-bermondsey', venue: 'Innervisions Alchemy', site: 'South Bermondsey', platform: 'bookasession',
     address: 'Unit 1, Ilderton Wharf, Rollins Street, London SE15 1EP', lat: 51.48367, lng: -0.05035,
-    url: 'https://www.innervisionsalchemy.co.uk/book-sauna',
-    config: { hostId: 117308, include: 'sauna' },
+    url: 'https://bookasession.org/innervisions-alchemy',
+    // The sauna, not the studio. Each start time is sold as 60, 90 or 120 minutes.
+    config: { slug: 'innervisions-alchemy', locationIds: ['2fec66e1-fb09-4787-a9b2-c8d8da56fc72'], durationMin: 60, paged: true },
   },
 
   {
@@ -103,16 +105,16 @@ export const VENUES = [
     config: { profileId: '68b04a47252948e23c0661b4' },
   },
   {
-    id: 'pulse-fulham', venue: 'Pulse Club', site: 'Fulham', platform: 'legitfit',
+    id: 'pulse-fulham', venue: 'Pulse Club', site: 'Fulham', platform: 'momence-schedule',
     address: '340 North End Rd, London SW6 1NB', lat: 51.48173, lng: -0.19987,
-    url: 'https://legitfit.com/p/timetable/pulseclubfulham',
-    config: { profileId: 'pulseclubfulham' },
+    url: 'https://www.pulseclubsauna.com/book?club=fulham',
+    config: { hostId: 363096, locationIds: [327852], strip: PULSE_PREFIX },
   },
   {
-    id: 'pulse-putney', venue: 'Pulse Club', site: 'Putney', platform: 'legitfit',
+    id: 'pulse-putney', venue: 'Pulse Club', site: 'Putney', platform: 'momence-schedule',
     address: '228 Upper Richmond Rd, London SW15 6TG', lat: 51.46143, lng: -0.21898,
-    url: 'https://legitfit.com/p/timetable/pulseclubputney',
-    config: { profileId: 'pulseclubputney' },
+    url: 'https://www.pulseclubsauna.com/book?club=putney',
+    config: { hostId: 363096, locationIds: [327853], strip: PULSE_PREFIX },
   },
   {
     id: 'arvo-walthamstow', venue: 'Arvo', site: 'Walthamstow', platform: 'bookasession',

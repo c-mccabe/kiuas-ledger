@@ -1,21 +1,28 @@
 // Snapshots how full upcoming sessions are at every venue in venues.mjs and
 // appends one row per session to data/snapshots-YYYY-MM.csv.
 //
-// Env: DAYS_AHEAD (default 7), ONLY (comma-separated substrings of "venue site"
-// to run a subset, e.g. ONLY=pulse,arc).
+// Env: DAYS_AHEAD (default 7), DAYS_FROM (default 0: today) to skip the first
+// days, so DAYS_FROM=7 DAYS_AHEAD=28 covers the three weeks after the coming
+// one, and ONLY (comma-separated substrings of "venue site" to run a subset,
+// e.g. ONLY=pulse,arc).
 
 import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { closeBrowser, datesAhead, londonDate, londonTime, londonWeekday } from './lib.mjs';
+import { closeBrowser, datesAhead, fromLondon, londonDate, londonTime, londonWeekday } from './lib.mjs';
 import { VENUES } from './venues.mjs';
 
 const DAYS_AHEAD = Number(process.env.DAYS_AHEAD ?? 7);
+const DAYS_FROM = Number(process.env.DAYS_FROM ?? 0);
 const ONLY = (process.env.ONLY ?? '').toLowerCase().split(',').filter(Boolean);
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_DIR = join(ROOT, 'data');
 // Full results of this run, for src/push.mjs to send to the web backend. Not committed.
 const OUT_FILE = join(ROOT, 'out', 'run.json');
+
+// Platforms where a day can come back empty although sessions exist: a page that
+// didn't load, or (Acuity) a day that is sold out.
+const CAN_MISS_DAYS = new Set(['periode', 'wunderbook', 'acuity']);
 
 const COLUMNS = [
   'scraped_at_utc', 'venue', 'site', 'platform', 'session_id', 'date', 'weekday', 'start_local',
@@ -41,7 +48,9 @@ function addMissingColumns(file) {
 
 async function main() {
   const now = new Date();
-  const dates = datesAhead(now, DAYS_AHEAD);
+  const dates = datesAhead(now, DAYS_AHEAD).slice(DAYS_FROM);
+  // Some adapters ask for `days` days from `now` rather than for the dates.
+  const from = DAYS_FROM ? fromLondon(dates[0], 0) : now;
   const venues = VENUES.filter((v) => !ONLY.length || ONLY.some((o) => `${v.venue} ${v.site}`.toLowerCase().includes(o)));
   const adapters = Object.fromEntries(await Promise.all(
     [...new Set(venues.map((v) => v.platform))].map(async (p) => [p, await import(`./adapters/${p}.mjs`)]),
@@ -50,7 +59,7 @@ async function main() {
   const results = await Promise.all(venues.map(async (v) => {
     const t0 = Date.now();
     try {
-      const sessions = await adapters[v.platform].scrape(v.config, { now, days: DAYS_AHEAD, dates });
+      const sessions = await adapters[v.platform].scrape(v.config, { now: from, days: dates.length, dates });
       return { v, sessions, ms: Date.now() - t0 };
     } catch (err) {
       return { v, error: err, ms: Date.now() - t0 };
@@ -58,14 +67,14 @@ async function main() {
   }));
   await closeBrowser();
 
-  const lastDay = dates.at(-1);
+  const firstDay = dates[0], lastDay = dates.at(-1);
   const rows = [];
   for (const { v, sessions = [] } of results) {
     for (const s of sessions) {
       const date = londonDate(s.start);
       // Keep only sessions from now (or just started) up to the end of the window.
       const minutes = Math.round((s.start - now) / 60000);
-      if (minutes < -120 || date > lastDay) continue;
+      if (minutes < -120 || date > lastDay || (DAYS_FROM && date < firstDay)) continue;
       rows.push({
         venue_id: v.id,
         start_utc: s.start.toISOString(),
@@ -85,6 +94,7 @@ async function main() {
         waitlist: s.waitlist,
         minutes_to_start: minutes,
         price: s.price ?? '',
+        book_url: s.url ?? null, // for the site only; not a CSV column
       });
     }
   }
@@ -114,7 +124,11 @@ async function main() {
   mkdirSync(dirname(OUT_FILE), { recursive: true });
   writeFileSync(OUT_FILE, JSON.stringify({
     scraped_at: now.toISOString(),
-    venues: results.map(({ v, error }) => {
+    dates,
+    // Venues whose days without sessions really have none.
+    complete: results.filter(({ v, error }) => !error && !CAN_MISS_DAYS.has(v.platform) && rows.some((r) => r.venue_id === v.id)).map(({ v }) => v.id),
+    // `venues` carries each sauna's health, which the run that starts today decides.
+    venues: DAYS_FROM ? [] : results.map(({ v, error }) => {
       const { config, ...meta } = v;
       return { ...meta, ok: !error, error: error ? String(error.message ?? error).slice(0, 300) : null };
     }),
@@ -122,7 +136,7 @@ async function main() {
       venue_id: r.venue_id, session_id: String(r.session_id), start_utc: r.start_utc, date: r.date,
       weekday: r.weekday, start_local: r.start_local, duration_min: r.duration_min === '' ? null : r.duration_min,
       name: r.name, capacity: r.capacity, booked: r.booked, waitlist: r.waitlist === '' ? null : r.waitlist,
-      minutes_to_start: r.minutes_to_start, price: r.price === '' ? null : r.price,
+      minutes_to_start: r.minutes_to_start, price: r.price === '' ? null : r.price, book_url: r.book_url,
     })),
   }));
 

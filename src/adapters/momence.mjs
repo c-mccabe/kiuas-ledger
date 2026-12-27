@@ -4,9 +4,11 @@
 // (occupiedByExistingReservations, with numberOfAttendees) and whether it is
 // taken. We sum attendees per start time. No auth needed.
 
+// config: { hostId, boardId, serviceId, durationMin }
+
 import { getJson, londonMidnightIso, session } from '../lib.mjs';
 
-export async function scrape({ boardId, serviceId, durationMin }, { dates }) {
+export async function scrape({ hostId, boardId, serviceId, durationMin }, { dates }) {
   const services = await getJson(`https://momence.com/_api/primary/plugin/appointment-boards/${boardId}/services`);
   const svc = services.find((s) => s.appointmentService.id === serviceId)?.appointmentService;
   if (!svc) throw new Error(`service ${serviceId} not on board ${boardId}`);
@@ -38,6 +40,8 @@ export async function scrape({ boardId, serviceId, durationMin }, { dates }) {
       capacity,
       booked,
       price: svc.priceInCurrency,
+      // Opens with the time filled in, after a question about extra places.
+      url: `https://momence.com/appointments/${hostId}?${new URLSearchParams({ boardId, serviceId, date: slot.value, time: slot.value })}`,
     }));
   }
   return rows;

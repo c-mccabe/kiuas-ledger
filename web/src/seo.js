@@ -177,7 +177,7 @@ function chip(s, v) {
   const tip = esc(`${s.name ?? ''}${s.duration_min ? `, ${s.duration_min} min` : ''}`);
   if (s.left === 0) return `<span class="chip full" title="${tip}">${t} <b>Full</b></span>`;
   const busy = s.left <= 3 ? ' low' : '';
-  return `<a class="chip${busy}" title="${tip}" href="${esc(bookingUrl(v.url, 'seo'))}" rel="nofollow noopener" target="_blank">${t} <b>${s.left} left</b></a>`;
+  return `<a class="chip${busy}" title="${tip}" href="${esc(bookingUrl(s.book_url ?? v.url, 'seo'))}" rel="nofollow noopener" target="_blank">${t} <b>${s.left} left</b></a>`;
 }
 
 function nextLine(sum) {
