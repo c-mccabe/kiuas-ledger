@@ -1,0 +1,66 @@
+// The privacy and support pages, which the App Store listing links to. Keep the
+// privacy text true: it covers what /api/e stores (worker.js), what the pages
+// load from other sites (seo.js, map.js) and the iPhone app.
+
+// Public address for questions, shown on /support.
+const CONTACT = 'conormccabe3@gmail.com';
+
+export const PAGES = {
+  '/privacy': {
+    title: 'Privacy | Sauna Finder',
+    description: 'What the Sauna Finder website and iPhone app store, and what they don\'t.',
+    body: `<h1>Privacy</h1>
+<p>For the Sauna Finder website and iPhone app. Last updated 27 December 2026.</p>
+<p>Sauna Finder shows which London saunas have space. It has no accounts and no adverts, sets no cookies, and never sells data.</p>
+
+<h2>The iPhone app</h2>
+<ul>
+  <li>The app has no analytics or tracking.</li>
+  <li><strong>Location:</strong> the app asks for your approximate location only if you sort by "Nearest". It is used on your iPhone to work out distances, and is never sent to us.</li>
+  <li><strong>Starred saunas</strong> are saved only on your iPhone. Deleting the app deletes them.</li>
+  <li>The app asks our server for the list of saunas and their sessions. Those requests say which days you want, and nothing about you.</li>
+  <li>The map comes from Apple Maps, under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</li>
+</ul>
+
+<h2>The website</h2>
+<ul>
+  <li><strong>Starred saunas</strong> are saved only in your browser.</li>
+  <li><strong>Visit counts:</strong> we count page views, saunas opened, filters used and booking links pressed. With each we store the time, the page, the site you came from, any campaign tags in the link you followed, your country, and whether you're on a phone or a computer. We keep these counts with no set end date.</li>
+  <li>To count each visitor once a day, we turn your IP address and browser type into a scrambled code that changes every day. We store the code but not the IP address, and the code can't link one day's visit to the next.</li>
+  <li><strong>Other services:</strong> every page loads its typeface from <a href="https://policies.google.com/privacy">Google Fonts</a>. The map loads from <a href="https://openfreemap.org/privacy/">OpenFreeMap</a> and the unpkg code library. Each of them receives your IP address, as any website you load does.</li>
+</ul>
+
+<h2>Booking</h2>
+<p>You book on each sauna's own website, under its own privacy policy. Links from our website tell the sauna that you came from Sauna Finder, but not who you are. We never see your booking or payment details.</p>
+
+<h2>Hosting</h2>
+<p>The website and the server behind the app run on Cloudflare, which processes standard request information, such as IP addresses, to deliver and protect the service.</p>
+
+<h2>Questions</h2>
+<p>See the <a href="/support">support page</a> for how to contact us.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the date at the top will change with it.</p>`,
+  },
+  '/support': {
+    title: 'Support | Sauna Finder',
+    description: 'Help with the Sauna Finder website and iPhone app, and how to get in touch.',
+    body: `<h1>Support</h1>
+<p>For the Sauna Finder website and iPhone app.</p>
+
+<h2>Contact</h2>
+<p>Questions, bugs or ideas: email <a href="mailto:${CONTACT}">${CONTACT}</a>.</p>
+
+<h2>Common questions</h2>
+<h3>How do I book?</h3>
+<p>Choose a sauna and a time, then tap the Book button. It opens the sauna's own site, at your session where that's possible. Check the day and time there, then pay. Sauna Finder doesn't take bookings or payments.</p>
+<h3>I need to change or cancel a booking</h3>
+<p>Please contact the sauna directly. We can't see or change bookings.</p>
+<h3>Why does a session show space when it's full?</h3>
+<p>The numbers come from each sauna's public booking page, which we check about every 15 minutes during the day, and less often for dates more than a week away, so a place can go in between. The sauna's own site is always right.</p>
+<h3>Why is a sauna missing?</h3>
+<p>We can only show saunas whose public booking page lets us see how many places are left. If you know one we've missed, let us know.</p>
+<h3>Is Sauna Finder run by the saunas?</h3>
+<p>No. It's independent and isn't affiliated with any of them.</p>`,
+  },
+};
