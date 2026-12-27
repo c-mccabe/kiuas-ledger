@@ -15,7 +15,8 @@ export const PAGES = {
 
 <h2>The iPhone app</h2>
 <ul>
-  <li>The app has no analytics or tracking.</li>
+  <li><strong>Usage counts:</strong> the app tells our server when you open it, which sauna you view and when you tap Book. We store the time, the sauna, whether you looked at its sessions or its busy times, whether you tapped Book for a particular session, and whether it was the first time the app was opened that day or ever. We keep these counts with no set end date.</li>
+  <li>The counts don't include your name, IP address, location or any code for you or your iPhone, so we can't tell which ones came from the same person. To avoid counting you twice in a day, the app keeps the date it was last counted, only on your iPhone. You can turn the counts off in your iPhone's Settings, under Sauna Finder.</li>
   <li><strong>Location:</strong> the app asks for your approximate location only if you sort by "Nearest". It is used on your iPhone to work out distances, and is never sent to us.</li>
   <li><strong>Starred saunas</strong> are saved only on your iPhone. Deleting the app deletes them.</li>
   <li>The app asks our server for the list of saunas and their sessions. Those requests say which days you want, and nothing about you.</li>

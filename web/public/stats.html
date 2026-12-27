@@ -33,6 +33,8 @@
     td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
     .panel:has(table) { overflow-x: auto; }
     td + td, th + th { padding-left: 14px; }
+    .part { margin: 30px 0 12px; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; }
+    .part + .kpis { margin-top: 0; }
     .muted { color: var(--stone-3); font-size: 13px; }
     form[hidden], .range[hidden] { display: none; }
     form { display: flex; gap: 8px; margin-top: 30px; }
@@ -98,7 +100,9 @@ function table(rows, cols) {
 function render(s) {
   const t = s.totals ?? {};
   const ctr = t.visitors ? Math.round((t.clicking_visitors / t.visitors) * 100) : 0;
+  const a = s.app.daily.reduce((sum, d) => { for (const k in d) if (k !== 'day') sum[k] = (sum[k] ?? 0) + d[k]; return sum; }, {});
   out.innerHTML = `
+    <h2 class="part">Website</h2>
     <div class="kpis">
       <div class="kpi"><b>${fmt(t.visitors)}</b><span>visitors (unique per day)</span></div>
       <div class="kpi"><b>${fmt(t.pageviews)}</b><span>page views</span></div>
@@ -117,7 +121,18 @@ function render(s) {
       <div class="panel"><h2>Countries</h2>${table(s.countries, [['name', 'Country'], ['visitors', 'Visitors', 1]])}</div>
       <div class="panel"><h2>Filters used</h2>${table(s.filters, [['name', 'Filter'], ['uses', 'Uses', 1]])}</div>
     </div>
-    <p class="muted">No cookies are set. A visitor is a daily-rotating hash of IP and browser, so the same person counts once per day. Bots are excluded by user agent.</p>`;
+    <p class="muted">No cookies are set. A visitor is a daily-rotating hash of IP and browser, so the same person counts once per day. Bots are excluded by user agent.</p>
+    <h2 class="part">iPhone app</h2>
+    <div class="kpis">
+      <div class="kpi"><b>${fmt(a.people)}</b><span>people (each counted once a day)</span></div>
+      <div class="kpi"><b>${fmt(a.new_people)}</b><span>of them opening it for the first time</span></div>
+      <div class="kpi"><b>${fmt(a.opens)}</b><span>times opened</span></div>
+      <div class="kpi"><b>${fmt(a.book_clicks)}</b><span>taps on Book</span></div>
+    </div>
+    <div class="panel"><h2>People per day</h2>${bars(s.app.daily, 'people', '', s.since)}</div>
+    <div class="panel"><h2>Book taps per day</h2>${bars(s.app.daily, 'book_clicks', 'clicks', s.since)}</div>
+    <div class="panel"><h2>By sauna</h2>${table(s.app.venues, [['venue_id', 'Sauna'], ['opens', 'Viewed', 1], ['session_clicks', 'Session taps', 1], ['book_clicks', 'All Book taps', 1]])}</div>
+    <p class="muted">The app sends no code or ID, so its numbers can't show whether the person who viewed a sauna also tapped Book.</p>`;
 }
 
 function showLogin() {
