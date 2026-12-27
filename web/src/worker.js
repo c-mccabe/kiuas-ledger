@@ -23,7 +23,7 @@ const londonDate = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: TZ }).for
 const CHUNK = 400;
 
 // What a session row holds besides its key and first/last_seen.
-const FIELDS = ['start_utc', 'date', 'weekday', 'start_local', 'duration_min', 'name', 'capacity', 'booked', 'waitlist', 'price'];
+const FIELDS = ['start_utc', 'date', 'weekday', 'start_local', 'duration_min', 'name', 'capacity', 'booked', 'waitlist', 'price', 'book_url'];
 
 const json = (data, status = 200, maxAge = 0) => new Response(JSON.stringify(data), {
   status,
@@ -88,19 +88,19 @@ async function ingest(request, env) {
     // Stop updating a session once it has started, so it keeps its final numbers.
     stmts.push(env.DB.prepare(`
       INSERT INTO sessions (venue_id, session_id, start_utc, date, weekday, start_local, duration_min, name,
-                            capacity, booked, waitlist, price, first_seen, last_seen)
+                            capacity, booked, waitlist, price, book_url, first_seen, last_seen)
       SELECT r->>'venue_id', r->>'session_id', r->>'start_utc', r->>'date', r->>'weekday', r->>'start_local',
-             r->>'duration_min', r->>'name', r->>'capacity', r->>'booked', r->>'waitlist', r->>'price', ?1, ?1
+             r->>'duration_min', r->>'name', r->>'capacity', r->>'booked', r->>'waitlist', r->>'price', r->>'book_url', ?1, ?1
       FROM (SELECT value AS r FROM json_each(?2)) WHERE (r->>'minutes_to_start') >= -15
       ON CONFLICT (venue_id, session_id) DO UPDATE SET
         start_utc = excluded.start_utc, date = excluded.date, weekday = excluded.weekday,
         start_local = excluded.start_local, duration_min = excluded.duration_min, name = excluded.name,
         capacity = excluded.capacity, booked = excluded.booked, waitlist = excluded.waitlist,
-        price = excluded.price, last_seen = excluded.last_seen
+        price = excluded.price, book_url = excluded.book_url, last_seen = excluded.last_seen
       WHERE sessions.capacity IS NOT excluded.capacity OR sessions.booked IS NOT excluded.booked
          OR sessions.waitlist IS NOT excluded.waitlist OR sessions.start_utc IS NOT excluded.start_utc
          OR sessions.name IS NOT excluded.name OR sessions.duration_min IS NOT excluded.duration_min
-         OR sessions.price IS NOT excluded.price
+         OR sessions.price IS NOT excluded.price OR sessions.book_url IS NOT excluded.book_url
     `).bind(at, chunk));
   }
   // Drop upcoming sessions that this run no longer lists (cancelled, or wrongly

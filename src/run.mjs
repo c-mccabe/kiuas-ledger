@@ -94,6 +94,7 @@ async function main() {
         waitlist: s.waitlist,
         minutes_to_start: minutes,
         price: s.price ?? '',
+        book_url: s.url ?? null, // for the site only; not a CSV column
       });
     }
   }
@@ -135,7 +136,7 @@ async function main() {
       venue_id: r.venue_id, session_id: String(r.session_id), start_utc: r.start_utc, date: r.date,
       weekday: r.weekday, start_local: r.start_local, duration_min: r.duration_min === '' ? null : r.duration_min,
       name: r.name, capacity: r.capacity, booked: r.booked, waitlist: r.waitlist === '' ? null : r.waitlist,
-      minutes_to_start: r.minutes_to_start, price: r.price === '' ? null : r.price,
+      minutes_to_start: r.minutes_to_start, price: r.price === '' ? null : r.price, book_url: r.book_url,
     })),
   }));
 

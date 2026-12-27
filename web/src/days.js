@@ -15,7 +15,7 @@ export const outdateDays = (env, at, dates) => env.DB.prepare(`
   ON CONFLICT (key) DO UPDATE SET at = excluded.at`).bind(at, JSON.stringify(dates.map(stampOf)));
 
 const readDay = (env, date) => env.DB.prepare(`
-  SELECT venue_id, session_id, start_utc, start_local, duration_min, name, capacity, booked, waitlist, price, last_seen
+  SELECT venue_id, session_id, start_utc, start_local, duration_min, name, capacity, booked, waitlist, price, book_url, last_seen
   FROM sessions WHERE date = ?1 AND capacity > 0
   ORDER BY start_utc, venue_id
 `).bind(date);
