@@ -16,7 +16,7 @@ button,a{touch-action:manipulation}button:disabled{cursor:default}
 .btn:active,.soft:active{transform:scale(.97)}
 .panel{background:#fff;border-radius:18px;box-shadow:var(--shadow)}
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.brand{font-size:17px;font-weight:650;letter-spacing:-.02em;text-decoration:none;color:inherit;white-space:nowrap}
+.brand{display:flex;align-items:center;gap:8px;font-size:17px;font-weight:650;letter-spacing:-.02em;text-decoration:none;color:inherit;white-space:nowrap}
 .top nav{display:flex;gap:2px}.top nav a{padding:0 13px;height:44px;display:flex;align-items:center;border-radius:11px;text-decoration:none;color:var(--mute);font-weight:500}.top nav a[aria-current]{color:var(--ink);background:var(--soft)}
 
 /* map page */
@@ -24,7 +24,7 @@ button,a{touch-action:manipulation}button:disabled{cursor:default}
 #map{position:absolute!important;inset:0;isolation:isolate;font:inherit}
 .maplibregl-ctrl-group{border-radius:12px!important;box-shadow:var(--shadow)!important}.maplibregl-ctrl-group button{width:40px!important;height:40px!important}.maplibregl-ctrl-attrib{font-size:11px}
 #hud{position:absolute;top:18px;left:18px;right:18px;display:flex;gap:12px;align-items:flex-start;pointer-events:none}#hud>*{pointer-events:auto}
-#hud .top{width:350px;flex:none;padding:8px 8px 8px 20px;height:60px}
+#hud .top{width:350px;flex:none;padding:8px 8px 8px 14px;height:60px}
 #when{width:720px;padding:8px}
 .r1{display:flex;justify-content:space-between;gap:10px}
 .days{display:flex;gap:2px;flex:1}.days button{flex:1;display:grid;justify-items:center;padding:4px 0;border-radius:11px;line-height:1.2}.days span{font-size:13px;color:var(--mute)}.days b{font-size:16px}
@@ -96,7 +96,7 @@ h3{font-size:17px;font-weight:600;margin:36px 0 14px}
 @media(max-width:1130px) and (min-width:900px){#hud .top,#card{width:320px}}
 @media(max-width:899px){
  #hud{top:calc(8px + var(--st));left:8px;right:8px;flex-direction:column;gap:6px;align-items:stretch}
- #hud .top{width:auto;height:52px;padding:4px 4px 4px 16px}.panel{border-radius:16px}
+ #hud .top{width:auto;height:52px;padding:4px 4px 4px 10px}.panel{border-radius:16px}
  #when{width:auto;padding:6px}.r1{gap:4px}.days{gap:0}.people{padding-left:0}.people button{width:32px}.people span{min-width:28px;display:flex;align-items:center;justify-content:center}.people em{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.people svg{display:block}
  .r2{display:block}.r2 p{padding:0 6px}.r2 p span{display:inline}.hours span{height:36px;font-size:12px}
  .maplibregl-ctrl-bottom-right .maplibregl-ctrl-group{display:none}
