@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-12-30T11:46:19.392Z",
+  "scraped_at_utc": "2026-12-30T13:46:27.584Z",
   "days_ahead": 7,
   "venues": [
     {
@@ -7,11 +7,11 @@
       "site": "Bermondsey",
       "platform": "bookee",
       "ok": true,
-      "seconds": 6.3,
-      "sessions": 57,
-      "capacity": 985,
-      "booked": 139,
-      "fill": 14.1,
+      "seconds": 8.2,
+      "sessions": 55,
+      "capacity": 955,
+      "booked": 147,
+      "fill": 15.4,
       "raw_sessions": 60
     },
     {
@@ -19,11 +19,11 @@
       "site": "Peckham",
       "platform": "bookee",
       "ok": true,
-      "seconds": 8.2,
-      "sessions": 112,
-      "capacity": 2246,
-      "booked": 901,
-      "fill": 40.1,
+      "seconds": 9,
+      "sessions": 107,
+      "capacity": 2146,
+      "booked": 868,
+      "fill": 40.4,
       "raw_sessions": 112
     },
     {
@@ -31,11 +31,11 @@
       "site": "Hackney Wick",
       "platform": "periode",
       "ok": true,
-      "seconds": 46,
-      "sessions": 353,
-      "capacity": 6783,
-      "booked": 3471,
-      "fill": 51.2,
+      "seconds": 53.8,
+      "sessions": 339,
+      "capacity": 6562,
+      "booked": 3386,
+      "fill": 51.6,
       "raw_sessions": 369
     },
     {
@@ -43,11 +43,11 @@
       "site": "Stratford",
       "platform": "periode",
       "ok": true,
-      "seconds": 95.7,
-      "sessions": 86,
-      "capacity": 1754,
-      "booked": 501,
-      "fill": 28.6,
+      "seconds": 115.6,
+      "sessions": 80,
+      "capacity": 1658,
+      "booked": 462,
+      "fill": 27.9,
       "raw_sessions": 93
     },
     {
@@ -55,11 +55,11 @@
       "site": "Walthamstow",
       "platform": "periode",
       "ok": true,
-      "seconds": 102.2,
+      "seconds": 119.7,
       "sessions": 240,
       "capacity": 5000,
-      "booked": 2623,
-      "fill": 52.5,
+      "booked": 2681,
+      "fill": 53.6,
       "raw_sessions": 240
     },
     {
@@ -67,11 +67,11 @@
       "site": "Camberwell",
       "platform": "periode",
       "ok": true,
-      "seconds": 139.3,
-      "sessions": 281,
-      "capacity": 4447,
-      "booked": 3342,
-      "fill": 75.2,
+      "seconds": 169.4,
+      "sessions": 269,
+      "capacity": 4287,
+      "booked": 3237,
+      "fill": 75.5,
       "raw_sessions": 299
     },
     {
@@ -79,7 +79,7 @@
       "site": "Peckham",
       "platform": "periode",
       "ok": true,
-      "seconds": 149.9,
+      "seconds": 178.7,
       "sessions": 15,
       "capacity": 120,
       "booked": 36,
@@ -92,11 +92,11 @@
       "platform": "marianatek",
       "ok": true,
       "seconds": 1.7,
-      "sessions": 58,
-      "capacity": 2044,
-      "booked": 402,
-      "fill": 19.7,
-      "raw_sessions": 58
+      "sessions": 56,
+      "capacity": 1952,
+      "booked": 386,
+      "fill": 19.8,
+      "raw_sessions": 56
     },
     {
       "venue": "Hotdrop",
@@ -104,11 +104,11 @@
       "platform": "hotdrop",
       "ok": true,
       "seconds": 0.4,
-      "sessions": 40,
-      "capacity": 960,
-      "booked": 79,
-      "fill": 8.2,
-      "raw_sessions": 40
+      "sessions": 39,
+      "capacity": 936,
+      "booked": 73,
+      "fill": 7.8,
+      "raw_sessions": 39
     },
     {
       "venue": "Sauna & Plunge",
@@ -116,22 +116,22 @@
       "platform": "momence",
       "ok": true,
       "seconds": 0.9,
-      "sessions": 168,
-      "capacity": 1008,
-      "booked": 184,
-      "fill": 18.3,
-      "raw_sessions": 168
+      "sessions": 164,
+      "capacity": 984,
+      "booked": 191,
+      "fill": 19.4,
+      "raw_sessions": 164
     },
     {
       "venue": "Reset Sauna",
       "site": "Islington",
       "platform": "momence-schedule",
       "ok": true,
-      "seconds": 0.4,
-      "sessions": 67,
-      "capacity": 1320,
-      "booked": 120,
-      "fill": 9.1,
+      "seconds": 0.6,
+      "sessions": 66,
+      "capacity": 1300,
+      "booked": 135,
+      "fill": 10.4,
       "raw_sessions": 69
     },
     {
@@ -139,11 +139,11 @@
       "site": "Bethnal Green",
       "platform": "momence-schedule",
       "ok": true,
-      "seconds": 0.5,
+      "seconds": 0.6,
       "sessions": 33,
       "capacity": 424,
-      "booked": 47,
-      "fill": 11.1,
+      "booked": 48,
+      "fill": 11.3,
       "raw_sessions": 33
     },
     {
@@ -152,10 +152,10 @@
       "platform": "momence-schedule",
       "ok": true,
       "seconds": 0.4,
-      "sessions": 49,
-      "capacity": 490,
-      "booked": 91,
-      "fill": 18.6,
+      "sessions": 47,
+      "capacity": 470,
+      "booked": 87,
+      "fill": 18.5,
       "raw_sessions": 49
     },
     {
@@ -163,35 +163,35 @@
       "site": "South Bermondsey",
       "platform": "bookasession",
       "ok": true,
-      "seconds": 10.5,
-      "sessions": 103,
-      "capacity": 3502,
-      "booked": 329,
-      "fill": 9.4,
-      "raw_sessions": 103
+      "seconds": 11,
+      "sessions": 99,
+      "capacity": 3366,
+      "booked": 320,
+      "fill": 9.5,
+      "raw_sessions": 99
     },
     {
       "venue": "Saunos",
       "site": "Regent's Canal, Islington",
       "platform": "legitfit",
       "ok": true,
-      "seconds": 1,
-      "sessions": 107,
-      "capacity": 842,
-      "booked": 163,
-      "fill": 19.4,
-      "raw_sessions": 107
+      "seconds": 0.7,
+      "sessions": 106,
+      "capacity": 834,
+      "booked": 172,
+      "fill": 20.6,
+      "raw_sessions": 106
     },
     {
       "venue": "The Cabin Sauna",
       "site": "Clapham Common",
       "platform": "legitfit",
       "ok": true,
-      "seconds": 1,
-      "sessions": 78,
-      "capacity": 936,
-      "booked": 145,
-      "fill": 15.5,
+      "seconds": 0.7,
+      "sessions": 76,
+      "capacity": 912,
+      "booked": 147,
+      "fill": 16.1,
       "raw_sessions": 82
     },
     {
@@ -199,11 +199,11 @@
       "site": "Fulham",
       "platform": "momence-schedule",
       "ok": true,
-      "seconds": 0.4,
-      "sessions": 57,
-      "capacity": 912,
-      "booked": 73,
-      "fill": 8,
+      "seconds": 0.7,
+      "sessions": 56,
+      "capacity": 896,
+      "booked": 70,
+      "fill": 7.8,
       "raw_sessions": 57
     },
     {
@@ -214,8 +214,8 @@
       "seconds": 0.4,
       "sessions": 50,
       "capacity": 717,
-      "booked": 70,
-      "fill": 9.8,
+      "booked": 72,
+      "fill": 10,
       "raw_sessions": 50
     },
     {
@@ -223,11 +223,11 @@
       "site": "Walthamstow",
       "platform": "bookasession",
       "ok": true,
-      "seconds": 2.9,
+      "seconds": 1.9,
       "sessions": 24,
       "capacity": 384,
-      "booked": 69,
-      "fill": 18,
+      "booked": 70,
+      "fill": 18.2,
       "raw_sessions": 24
     },
     {
@@ -235,11 +235,11 @@
       "site": "Peckham",
       "platform": "bookasession",
       "ok": true,
-      "seconds": 3,
+      "seconds": 1.3,
       "sessions": 53,
       "capacity": 850,
-      "booked": 101,
-      "fill": 11.9,
+      "booked": 129,
+      "fill": 15.2,
       "raw_sessions": 53
     },
     {
@@ -247,11 +247,11 @@
       "site": "Stoke Newington",
       "platform": "mindbody",
       "ok": true,
-      "seconds": 1.9,
-      "sessions": 50,
-      "capacity": 250,
-      "booked": 10,
-      "fill": 4,
+      "seconds": 1.6,
+      "sessions": 48,
+      "capacity": 240,
+      "booked": 12,
+      "fill": 5,
       "raw_sessions": 52
     },
     {
@@ -259,11 +259,11 @@
       "site": "Shoreditch",
       "platform": "momence-schedule",
       "ok": true,
-      "seconds": 0.7,
-      "sessions": 66,
-      "capacity": 1930,
-      "booked": 198,
-      "fill": 10.3,
+      "seconds": 0.9,
+      "sessions": 64,
+      "capacity": 1870,
+      "booked": 214,
+      "fill": 11.4,
       "raw_sessions": 66
     },
     {
@@ -271,11 +271,11 @@
       "site": "Royal Docks",
       "platform": "acuity",
       "ok": true,
-      "seconds": 7.4,
+      "seconds": 5.9,
       "sessions": 49,
       "capacity": 596,
-      "booked": 45,
-      "fill": 7.6,
+      "booked": 49,
+      "fill": 8.2,
       "raw_sessions": 49
     },
     {
@@ -284,10 +284,10 @@
       "platform": "bsport",
       "ok": true,
       "seconds": 0.9,
-      "sessions": 118,
-      "capacity": 1204,
-      "booked": 43,
-      "fill": 3.6,
+      "sessions": 114,
+      "capacity": 1162,
+      "booked": 35,
+      "fill": 3,
       "raw_sessions": 118
     },
     {
@@ -298,8 +298,8 @@
       "seconds": 1,
       "sessions": 63,
       "capacity": 756,
-      "booked": 80,
-      "fill": 10.6,
+      "booked": 82,
+      "fill": 10.8,
       "raw_sessions": 63
     },
     {
@@ -310,8 +310,8 @@
       "seconds": 1,
       "sessions": 61,
       "capacity": 1586,
-      "booked": 423,
-      "fill": 26.7,
+      "booked": 439,
+      "fill": 27.7,
       "raw_sessions": 61
     },
     {
@@ -319,11 +319,11 @@
       "site": "Ilford",
       "platform": "lowlu",
       "ok": true,
-      "seconds": 1,
+      "seconds": 1.1,
       "sessions": 68,
       "capacity": 952,
-      "booked": 16,
-      "fill": 1.7,
+      "booked": 17,
+      "fill": 1.8,
       "raw_sessions": 68
     },
     {
@@ -331,11 +331,11 @@
       "site": "Teddington",
       "platform": "wunderbook",
       "ok": true,
-      "seconds": 46.6,
-      "sessions": 41,
-      "capacity": 226,
-      "booked": 176,
-      "fill": 77.9,
+      "seconds": 51.4,
+      "sessions": 39,
+      "capacity": 214,
+      "booked": 164,
+      "fill": 76.6,
       "raw_sessions": 42
     },
     {
@@ -343,11 +343,11 @@
       "site": "Hampton Court",
       "platform": "wunderbook",
       "ok": true,
-      "seconds": 47.8,
-      "sessions": 29,
-      "capacity": 174,
-      "booked": 120,
-      "fill": 69,
+      "seconds": 49,
+      "sessions": 27,
+      "capacity": 162,
+      "booked": 114,
+      "fill": 70.4,
       "raw_sessions": 30
     }
   ]
